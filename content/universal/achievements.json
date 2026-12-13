@@ -1,0 +1,3629 @@
+{
+ "schema": 1,
+ "rarities": [
+  "common",
+  "uncommon",
+  "rare",
+  "epic",
+  "legendary",
+  "mythic",
+  "transcendent"
+ ],
+ "categories": [
+  "Journey",
+  "Ramayana",
+  "Mahabharata",
+  "Difficulty",
+  "Mastery",
+  "Karma Chakra"
+ ],
+ "list": [
+  {
+   "id": "welcome",
+   "cat": "Journey",
+   "rarity": "common",
+   "n": "Welcome, Pathik",
+   "d": "Begin your journey in Kathayein. Claim it to open your first chapter.",
+   "reward": 3,
+   "art": {
+    "scene": "title",
+    "icon": "mudra"
+   },
+   "rule": {
+    "always": true
+   }
+  },
+  {
+   "id": "first",
+   "cat": "Journey",
+   "rarity": "common",
+   "n": "The First Step",
+   "d": "Complete any chapter.",
+   "art": {
+    "scene": "title",
+    "icon": "star"
+   },
+   "rule": {
+    "discCount": {
+     "prefix": "chapter-done:",
+     "gte": 1
+    }
+   }
+  },
+  {
+   "id": "offering",
+   "cat": "Journey",
+   "rarity": "common",
+   "n": "An Offering",
+   "d": "Open a chapter with a mudra.",
+   "art": {
+    "scene": "gurukul",
+    "icon": "mudra"
+   },
+   "rule": {
+    "unlocks": 1
+   }
+  },
+  {
+   "id": "ten",
+   "cat": "Journey",
+   "rarity": "uncommon",
+   "n": "Ten Palm Leaves",
+   "d": "Complete 10 chapters.",
+   "art": {
+    "scene": "tamasa",
+    "icon": "scroll"
+   },
+   "rule": {
+    "discCount": {
+     "prefix": "chapter-done:",
+     "gte": 10
+    }
+   }
+  },
+  {
+   "id": "thirty",
+   "cat": "Journey",
+   "rarity": "rare",
+   "n": "Keeper of Stories",
+   "d": "Complete 30 chapters.",
+   "art": {
+    "scene": "court",
+    "icon": "book"
+   },
+   "rule": {
+    "discCount": {
+     "prefix": "chapter-done:",
+     "gte": 30
+    }
+   },
+   "title": "Keeper of Stories"
+  },
+  {
+   "id": "hidden1",
+   "cat": "Journey",
+   "rarity": "uncommon",
+   "n": "Off the Path",
+   "d": "Complete a hidden mission.",
+   "art": {
+    "scene": "lankanight",
+    "icon": "eye"
+   },
+   "rule": {
+    "any": [
+     {
+      "discAny": {
+       "story": "ramayana",
+       "keys": [
+        "mission:ahalya",
+        "mission:kevat",
+        "mission:shabari",
+        "mission:mainaka",
+        "mission:trijata",
+        "mission:squirrel",
+        "mission:sanjeevani"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "mahabharata",
+       "keys": [
+        "mission:nagaloka",
+        "mission:ekalavya",
+        "mission:banner",
+        "mission:saugandhika",
+        "mission:vyuha"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "samudra_manthan",
+       "keys": [
+        "mission:sm_garland",
+        "mission:sm_humility",
+        "mission:sm_naga_promise",
+        "mission:sm_beyond",
+        "mission:sm_perfect",
+        "mission:sm_mountain",
+        "mission:sm_refuge",
+        "mission:sm_unclaimed",
+        "mission:sm_witness",
+        "mission:sm_identity",
+        "mission:sm_silence",
+        "mission:sm_reflection"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whatif",
+   "cat": "Journey",
+   "rarity": "uncommon",
+   "n": "What If",
+   "d": "Walk a path the epic did not take.",
+   "art": {
+    "scene": "ganga",
+    "icon": "star"
+   },
+   "rule": {
+    "discCount": {
+     "prefix": "whatif:",
+     "gte": 1
+    }
+   }
+  },
+  {
+   "id": "canon",
+   "cat": "Journey",
+   "rarity": "rare",
+   "n": "As the Rishis Told It",
+   "d": "Reach an ending told in the traditional text.",
+   "art": {
+    "scene": "tamasa",
+    "story": "ramayana",
+    "char": "valmiki"
+   },
+   "rule": {
+    "any": [
+     {
+      "discAny": {
+       "story": "ramayana",
+       "keys": [
+        "ending:burden"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "mahabharata",
+       "keys": [
+        "ending:dharma"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "samudra_manthan",
+       "keys": [
+        "ending:restoration"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "altend",
+   "cat": "Journey",
+   "rarity": "rare",
+   "n": "Another Telling",
+   "d": "Reach an ending the epic did not take.",
+   "art": {
+    "scene": "himalaya",
+    "icon": "key"
+   },
+   "rule": {
+    "any": [
+     {
+      "discAny": {
+       "story": "ramayana",
+       "keys": [
+        "ending:husband",
+        "ending:voice"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "mahabharata",
+       "keys": [
+        "ending:alone",
+        "ending:forgive"
+       ]
+      }
+     },
+     {
+      "discAny": {
+       "story": "samudra_manthan",
+       "keys": [
+        "ending:endured",
+        "ending:cooperation",
+        "ending:unfulfilled",
+        "ending:unchurned",
+        "ending:fall",
+        "ending:restraint",
+        "ending:price",
+        "ending:guardian",
+        "ending:witness",
+        "ending:rahu",
+        "ending:beyond",
+        "ending:balance",
+        "ending:reflection"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "silence",
+   "cat": "Journey",
+   "rarity": "common",
+   "n": "Silence Is a Choice",
+   "d": "Let a timed choice run out.",
+   "art": {
+    "scene": "ayodhya",
+    "icon": "sun"
+   },
+   "rule": {
+    "counter": "timeouts",
+    "gte": 1
+   }
+  },
+  {
+   "id": "level11",
+   "cat": "Journey",
+   "rarity": "uncommon",
+   "n": "Explorer",
+   "d": "Reach universal level 11.",
+   "art": {
+    "scene": "title",
+    "icon": "crown"
+   },
+   "rule": {
+    "level": 11
+   },
+   "title": "Explorer"
+  },
+  {
+   "id": "level21",
+   "cat": "Journey",
+   "rarity": "rare",
+   "n": "Story Seeker",
+   "d": "Reach universal level 21.",
+   "art": {
+    "scene": "title",
+    "icon": "crown"
+   },
+   "rule": {
+    "level": 21
+   },
+   "title": "Story Seeker"
+  },
+  {
+   "id": "level31",
+   "cat": "Journey",
+   "rarity": "epic",
+   "n": "Story Traveller",
+   "d": "Reach universal level 31.",
+   "art": {
+    "scene": "title",
+    "icon": "crown"
+   },
+   "rule": {
+    "level": 31
+   },
+   "title": "Story Traveller"
+  },
+  {
+   "id": "level41",
+   "cat": "Journey",
+   "rarity": "legendary",
+   "n": "Narrative Architect",
+   "d": "Reach universal level 41.",
+   "art": {
+    "scene": "title",
+    "icon": "crown"
+   },
+   "rule": {
+    "level": 41
+   },
+   "title": "Narrative Architect"
+  },
+  {
+   "id": "done-guided",
+   "cat": "Difficulty",
+   "rarity": "common",
+   "n": "Guided Pilgrim",
+   "d": "Finish a whole story on Guided.",
+   "art": {
+    "scene": "title",
+    "icon": "trophy"
+   },
+   "rule": {
+    "completedOn": "guided"
+   },
+   "title": "Guided Pilgrim"
+  },
+  {
+   "id": "done-assisted",
+   "cat": "Difficulty",
+   "rarity": "uncommon",
+   "n": "Steady Traveller",
+   "d": "Finish a whole story on Assisted.",
+   "art": {
+    "scene": "title",
+    "icon": "trophy"
+   },
+   "rule": {
+    "completedOn": "assisted"
+   },
+   "title": "Steady Traveller"
+  },
+  {
+   "id": "done-unassisted",
+   "cat": "Difficulty",
+   "rarity": "epic",
+   "n": "Unaided Wayfarer",
+   "d": "Finish a whole story on Unassisted.",
+   "art": {
+    "scene": "title",
+    "icon": "trophy"
+   },
+   "rule": {
+    "completedOn": "unassisted"
+   },
+   "title": "Unaided Wayfarer"
+  },
+  {
+   "id": "done-immersive",
+   "cat": "Difficulty",
+   "rarity": "mythic",
+   "n": "Witness of the Ages",
+   "d": "Finish a whole story on Immersive.",
+   "art": {
+    "scene": "kurunight",
+    "icon": "trophy"
+   },
+   "rule": {
+    "completedOn": "immersive"
+   },
+   "title": "Witness of the Ages"
+  },
+  {
+   "id": "ramayana-done",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "epic",
+   "n": "Ramayana Complete",
+   "d": "Reach any ending of the Ramayana.",
+   "art": {
+    "story": "ramayana",
+    "scene": "ramrajya",
+    "char": "rama"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "story-done"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-ends",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "legendary",
+   "n": "Every Ending",
+   "d": "See all 3 endings of the Ramayana.",
+   "art": {
+    "story": "ramayana",
+    "scene": "himalaya",
+    "char": "sita"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "ending:burden",
+      "ending:husband",
+      "ending:voice"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-hidden",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "legendary",
+   "n": "Nothing Hidden",
+   "d": "Complete all 7 hidden missions of the Ramayana.",
+   "art": {
+    "story": "ramayana",
+    "scene": "lankanight",
+    "char": "hanuman"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "mission:ahalya",
+      "mission:kevat",
+      "mission:shabari",
+      "mission:mainaka",
+      "mission:trijata",
+      "mission:squirrel",
+      "mission:sanjeevani"
+     ]
+    }
+   },
+   "title": "Seeker of Hidden Ways"
+  },
+  {
+   "id": "ramayana-chron",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "epic",
+   "n": "Chronicler",
+   "d": "Discover 75% of everything in the Ramayana.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "icon": "scroll"
+   },
+   "rule": {
+    "completion": {
+     "story": "ramayana",
+     "gte": 75
+    }
+   }
+  },
+  {
+   "id": "ramayana-mastery",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "transcendent",
+   "n": "Master of the Ramayana",
+   "d": "Discover 100% of the Ramayana.",
+   "art": {
+    "story": "ramayana",
+    "scene": "ramrajya",
+    "char": "rama"
+   },
+   "rule": {
+    "completion": {
+     "story": "ramayana",
+     "gte": 100
+    }
+   },
+   "title": "Master of the Ramayana"
+  },
+  {
+   "id": "ramayana-act1",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "uncommon",
+   "n": "Bāla Kāṇḍa",
+   "d": "Complete every chapter of the Bāla Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "char": "rama"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r0",
+      "chapter-done:r1",
+      "chapter-done:r2",
+      "chapter-done:r3",
+      "chapter-done:r4",
+      "chapter-done:r5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act2",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "common",
+   "n": "Ayodhyā Kāṇḍa",
+   "d": "Complete every chapter of the Ayodhyā Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "ayodhya",
+    "char": "rama"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r6",
+      "chapter-done:r7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act3",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "uncommon",
+   "n": "Araṇya Kāṇḍa",
+   "d": "Complete every chapter of the Araṇya Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "dandaka",
+    "char": "rama"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r8",
+      "chapter-done:r9",
+      "chapter-done:r10",
+      "chapter-done:r11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act4",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "common",
+   "n": "Kiṣkindhā Kāṇḍa",
+   "d": "Complete every chapter of the Kiṣkindhā Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "kishkindha",
+    "char": "hanuman"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r12",
+      "chapter-done:r13",
+      "chapter-done:r14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act5",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "common",
+   "n": "Sundara Kāṇḍa",
+   "d": "Complete every chapter of the Sundara Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "lankanight",
+    "char": "hanuman"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r15",
+      "chapter-done:r16",
+      "chapter-done:r17"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act6",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "uncommon",
+   "n": "Yuddha Kāṇḍa",
+   "d": "Complete every chapter of the Yuddha Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "setu",
+    "char": "rama"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r18",
+      "chapter-done:r19",
+      "chapter-done:r20",
+      "chapter-done:r21",
+      "chapter-done:r22"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-act7",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "common",
+   "n": "Uttara Kāṇḍa",
+   "d": "Complete every chapter of the Uttara Kāṇḍa.",
+   "art": {
+    "story": "ramayana",
+    "scene": "ramrajya",
+    "char": "shatrughna"
+   },
+   "rule": {
+    "disc": {
+     "story": "ramayana",
+     "keys": [
+      "chapter-done:r23",
+      "chapter-done:r24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramayana-sita",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "rare",
+   "n": "Beloved of Janaki",
+   "d": "Reach Sita +8 in one playthrough.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "char": "sita"
+   },
+   "rule": {
+    "peak": {
+     "story": "ramayana",
+     "attr": "sita",
+     "gte": 8
+    }
+   },
+   "title": "Beloved of Janaki"
+  },
+  {
+   "id": "ramayana-lakshmana",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "rare",
+   "n": "Shadow of Rama",
+   "d": "Reach Lakshmana +8 in one playthrough.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "char": "lakshmana"
+   },
+   "rule": {
+    "peak": {
+     "story": "ramayana",
+     "attr": "lakshmana",
+     "gte": 8
+    }
+   },
+   "title": "Shadow of Rama"
+  },
+  {
+   "id": "ramayana-hanuman",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "rare",
+   "n": "Ram Bhakt",
+   "d": "Reach Hanuman +6 in one playthrough.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "char": "hanuman"
+   },
+   "rule": {
+    "peak": {
+     "story": "ramayana",
+     "attr": "hanuman",
+     "gte": 6
+    }
+   },
+   "title": "Ram Bhakt"
+  },
+  {
+   "id": "ramayana-bharata",
+   "cat": "Ramayana",
+   "story": "ramayana",
+   "rarity": "rare",
+   "n": "Bharat Milap",
+   "d": "Reach Bharata +3 in one playthrough.",
+   "art": {
+    "story": "ramayana",
+    "scene": "tamasa",
+    "char": "bharata"
+   },
+   "rule": {
+    "peak": {
+     "story": "ramayana",
+     "attr": "bharata",
+     "gte": 3
+    }
+   },
+   "title": "Bharat Milap"
+  },
+  {
+   "id": "mahabharata-done",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "epic",
+   "n": "Mahabharata Complete",
+   "d": "Reach any ending of the Mahabharata.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "himalaya",
+    "char": "krishna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "story-done"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-ends",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "legendary",
+   "n": "Every Ending",
+   "d": "See all 3 endings of the Mahabharata.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "himalaya",
+    "char": "arjuna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "ending:dharma",
+      "ending:alone",
+      "ending:forgive"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-hidden",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "legendary",
+   "n": "Nothing Hidden",
+   "d": "Complete all 5 hidden missions of the Mahabharata.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "lankanight",
+    "char": "draupadi"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "mission:nagaloka",
+      "mission:ekalavya",
+      "mission:banner",
+      "mission:saugandhika",
+      "mission:vyuha"
+     ]
+    }
+   },
+   "title": "Finder of Secret Paths"
+  },
+  {
+   "id": "mahabharata-chron",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "epic",
+   "n": "Chronicler",
+   "d": "Discover 75% of everything in the Mahabharata.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "tamasa",
+    "icon": "scroll"
+   },
+   "rule": {
+    "completion": {
+     "story": "mahabharata",
+     "gte": 75
+    }
+   }
+  },
+  {
+   "id": "mahabharata-mastery",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "transcendent",
+   "n": "Master of the Mahabharata",
+   "d": "Discover 100% of the Mahabharata.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ramrajya",
+    "char": "krishna"
+   },
+   "rule": {
+    "completion": {
+     "story": "mahabharata",
+     "gte": 100
+    }
+   },
+   "title": "Master of the Mahabharata"
+  },
+  {
+   "id": "mahabharata-act1",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "uncommon",
+   "n": "Ādi Parva",
+   "d": "Complete every chapter of the Ādi Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ganga",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m1",
+      "chapter-done:m2",
+      "chapter-done:m3",
+      "chapter-done:m4",
+      "chapter-done:m5",
+      "chapter-done:m6",
+      "chapter-done:m7",
+      "chapter-done:m8",
+      "chapter-done:m9"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act2",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Sabhā Parva",
+   "d": "Complete every chapter of the Sabhā Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "hastinapura",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m10",
+      "chapter-done:m11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act3",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Vana Parva",
+   "d": "Complete every chapter of the Vana Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kamyaka",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m12",
+      "chapter-done:m13",
+      "chapter-done:m14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act4",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Virāṭa Parva",
+   "d": "Complete every chapter of the Virāṭa Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "virata",
+    "char": "arjuna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m15",
+      "chapter-done:m16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act5",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Udyoga Parva",
+   "d": "Complete every chapter of the Udyoga Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "hastinapura",
+    "char": "krishna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m17",
+      "chapter-done:m18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act6",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Bhīṣma Parva",
+   "d": "Complete every chapter of the Bhīṣma Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "arjuna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m19",
+      "chapter-done:m20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act7",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Droṇa Parva",
+   "d": "Complete every chapter of the Droṇa Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "krishna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m21",
+      "chapter-done:m22",
+      "chapter-done:m23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act8",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Karṇa Parva",
+   "d": "Complete every chapter of the Karṇa Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "arjuna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act9",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Śalya Parva",
+   "d": "Complete every chapter of the Śalya Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "bhima"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m25"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act10",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Sauptika Parva",
+   "d": "Complete every chapter of the Sauptika Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurunight",
+    "char": "arjuna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m26"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act11",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Strī Parva",
+   "d": "Complete every chapter of the Strī Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "krishna"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m27"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act12",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Śānti Parva",
+   "d": "Complete every chapter of the Śānti Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "kurukshetra",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m28"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act13",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Āśvamedhika Parva",
+   "d": "Complete every chapter of the Āśvamedhika Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "hastinapura",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m29"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-act14",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "common",
+   "n": "Mahāprasthānika Parva",
+   "d": "Complete every chapter of the Mahāprasthānika Parva.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "himalaya",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "disc": {
+     "story": "mahabharata",
+     "keys": [
+      "chapter-done:m30"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mahabharata-krishna",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "rare",
+   "n": "Sakha",
+   "d": "Reach Krishna +8 in one playthrough.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ganga",
+    "char": "krishna"
+   },
+   "rule": {
+    "peak": {
+     "story": "mahabharata",
+     "attr": "krishna",
+     "gte": 8
+    }
+   },
+   "title": "Sakha"
+  },
+  {
+   "id": "mahabharata-draupadi",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "rare",
+   "n": "Panchali’s Trust",
+   "d": "Reach Draupadi +8 in one playthrough.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ganga",
+    "char": "draupadi"
+   },
+   "rule": {
+    "peak": {
+     "story": "mahabharata",
+     "attr": "draupadi",
+     "gte": 8
+    }
+   },
+   "title": "Panchali’s Trust"
+  },
+  {
+   "id": "mahabharata-karna",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "rare",
+   "n": "Radheya’s Friend",
+   "d": "Reach Karna +5 in one playthrough.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ganga",
+    "char": "karna"
+   },
+   "rule": {
+    "peak": {
+     "story": "mahabharata",
+     "attr": "karna",
+     "gte": 5
+    }
+   },
+   "title": "Radheya’s Friend"
+  },
+  {
+   "id": "mahabharata-brothers",
+   "cat": "Mahabharata",
+   "story": "mahabharata",
+   "rarity": "rare",
+   "n": "Five as One",
+   "d": "Reach Brotherhood +10 in one playthrough.",
+   "art": {
+    "story": "mahabharata",
+    "scene": "ganga",
+    "char": "bhima"
+   },
+   "rule": {
+    "peak": {
+     "story": "mahabharata",
+     "attr": "brothers",
+     "gte": 10
+    }
+   },
+   "title": "Five as One"
+  },
+  {
+   "id": "samudra_manthan-done",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Samudra Manthan Complete",
+   "d": "Reach any ending of the Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "story-done"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-ends",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "Every Ending",
+   "d": "See all 14 endings of the Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "himalaya",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:restoration",
+      "ending:endured",
+      "ending:cooperation",
+      "ending:unfulfilled",
+      "ending:unchurned",
+      "ending:fall",
+      "ending:restraint",
+      "ending:price",
+      "ending:guardian",
+      "ending:witness",
+      "ending:rahu",
+      "ending:beyond",
+      "ending:balance",
+      "ending:reflection"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-hidden",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "Nothing Hidden",
+   "d": "Complete all 12 hidden missions of the Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "lankanight",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_garland",
+      "mission:sm_humility",
+      "mission:sm_naga_promise",
+      "mission:sm_beyond",
+      "mission:sm_perfect",
+      "mission:sm_mountain",
+      "mission:sm_refuge",
+      "mission:sm_unclaimed",
+      "mission:sm_witness",
+      "mission:sm_identity",
+      "mission:sm_silence",
+      "mission:sm_reflection"
+     ]
+    }
+   },
+   "title": "Finder of Secret Paths"
+  },
+  {
+   "id": "samudra_manthan-chron",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Chronicler",
+   "d": "Discover 75% of everything in the Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "tamasa",
+    "icon": "scroll"
+   },
+   "rule": {
+    "completion": {
+     "story": "samudra_manthan",
+     "gte": 75
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-mastery",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "transcendent",
+   "n": "Master of the Samudra Manthan",
+   "d": "Discover 100% of the Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "ramrajya",
+    "char": "indra"
+   },
+   "rule": {
+    "completion": {
+     "story": "samudra_manthan",
+     "gte": 100
+    }
+   },
+   "title": "Master of the Samudra Manthan"
+  },
+  {
+   "id": "samudra_manthan-act1",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act I — The Fall of Prosperity",
+   "d": "Complete every chapter of the Act I — The Fall of Prosperity.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c01",
+      "chapter-done:c02",
+      "chapter-done:c03",
+      "chapter-done:c04"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act2",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act II — An Alliance of Rivals",
+   "d": "Complete every chapter of the Act II — An Alliance of Rivals.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c05",
+      "chapter-done:c06",
+      "chapter-done:c07",
+      "chapter-done:c08"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act3",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act III — The Instruments of Creation",
+   "d": "Complete every chapter of the Act III — The Instruments of Creation.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "mandara",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c09",
+      "chapter-done:c10",
+      "chapter-done:c11",
+      "chapter-done:c12"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act4",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act IV — The Ocean Awakens",
+   "d": "Complete every chapter of the Act IV — The Ocean Awakens.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c13",
+      "chapter-done:c14",
+      "chapter-done:c15",
+      "chapter-done:c16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act5",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act V — Halahala",
+   "d": "Complete every chapter of the Act V — Halahala.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c17",
+      "chapter-done:c18",
+      "chapter-done:c19",
+      "chapter-done:c20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act6",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act VI — The Treasures of the Ocean",
+   "d": "Complete every chapter of the Act VI — The Treasures of the Ocean.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c21",
+      "chapter-done:c22",
+      "chapter-done:c23",
+      "chapter-done:c24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act7",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act VII — The Pursuit of Immortality",
+   "d": "Complete every chapter of the Act VII — The Pursuit of Immortality.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c25",
+      "chapter-done:c26",
+      "chapter-done:c27",
+      "chapter-done:c28"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-act8",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "Act VIII — The Balance of the Universe",
+   "d": "Complete every chapter of the Act VIII — The Balance of the Universe.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c29",
+      "chapter-done:c30",
+      "chapter-done:c31",
+      "chapter-done:c32"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samudra_manthan-coop",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "One Rope, Two Peoples",
+   "d": "Reach Alliance Cooperation +85 in one playthrough.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "peak": {
+     "story": "samudra_manthan",
+     "attr": "coop",
+     "gte": 85
+    }
+   },
+   "title": "One Rope, Two Peoples"
+  },
+  {
+   "id": "samudra_manthan-rel_nagas",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "Friend of the Nagas",
+   "d": "Reach Trust of the Nagas +90 in one playthrough.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "peak": {
+     "story": "samudra_manthan",
+     "attr": "rel_nagas",
+     "gte": 90
+    }
+   },
+   "title": "Friend of the Nagas"
+  },
+  {
+   "id": "samudra_manthan-rel_asuras",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "Trusted Across the Line",
+   "d": "Reach Trust of the Asuras +85 in one playthrough.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "mahabali"
+   },
+   "rule": {
+    "peak": {
+     "story": "samudra_manthan",
+     "attr": "rel_asuras",
+     "gte": 85
+    }
+   },
+   "title": "Trusted Across the Line"
+  },
+  {
+   "id": "flawless",
+   "cat": "Mastery",
+   "rarity": "rare",
+   "n": "Flawless",
+   "d": "Win 10 mini-games on the first try.",
+   "art": {
+    "scene": "mithila",
+    "icon": "bow"
+   },
+   "rule": {
+    "counter": "firstTry",
+    "gte": 10
+   }
+  },
+  {
+   "id": "guru",
+   "cat": "Mastery",
+   "rarity": "epic",
+   "n": "The Guru’s Pride",
+   "d": "Win 30 mini-games on the first try.",
+   "art": {
+    "scene": "gurukul",
+    "story": "ramayana",
+    "char": "vasishtha"
+   },
+   "rule": {
+    "counter": "firstTry",
+    "gte": 30
+   },
+   "title": "Pride of the Guru"
+  },
+  {
+   "id": "abhyasa",
+   "cat": "Mastery",
+   "rarity": "common",
+   "n": "Abhyasa",
+   "d": "Try a mini-game again after failing, five times.",
+   "art": {
+    "scene": "gurukul",
+    "icon": "chakra"
+   },
+   "rule": {
+    "counter": "retries",
+    "gte": 5
+   }
+  },
+  {
+   "id": "exceptional",
+   "cat": "Mastery",
+   "rarity": "rare",
+   "n": "Beyond Expectation",
+   "d": "Achieve an Exceptional Success in 5 mini-games.",
+   "art": {
+    "scene": "kurukshetra",
+    "icon": "star"
+   },
+   "rule": {
+    "counter": "exceptional",
+    "gte": 5
+   }
+  },
+  {
+   "id": "everyroad",
+   "cat": "Mastery",
+   "rarity": "rare",
+   "n": "Every Road",
+   "d": "Discover every choice in a single chapter.",
+   "art": {
+    "scene": "kamyaka",
+    "icon": "eye"
+   },
+   "rule": {
+    "any": [
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r0:c:0",
+        "choice:r0:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r1:b:0",
+        "choice:r1:b:1",
+        "choice:r1:b:2",
+        "choice:r1:e:0",
+        "choice:r1:e:1",
+        "choice:r1:e:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r2:b:0",
+        "choice:r2:b:1",
+        "choice:r2:c2:0",
+        "choice:r2:c2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r3:c:0",
+        "choice:r3:c:1",
+        "choice:r3:e:0",
+        "choice:r3:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r4:d2:0",
+        "choice:r4:d2:1",
+        "choice:r4:e:0",
+        "choice:r4:e:1",
+        "choice:r4:e:2",
+        "choice:r4:f:0",
+        "choice:r4:f:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r5:c:0",
+        "choice:r5:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r6:b:0",
+        "choice:r6:b:1",
+        "choice:r6:b:2",
+        "choice:r6:c:0",
+        "choice:r6:c:1",
+        "choice:r6:d:0",
+        "choice:r6:d:1",
+        "choice:r6:f:0",
+        "choice:r6:f:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r7:f1:0",
+        "choice:r7:f1:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r8:b:0",
+        "choice:r8:b:1",
+        "choice:r8:c:0",
+        "choice:r8:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r9:b:0",
+        "choice:r9:b:1",
+        "choice:r9:c:0",
+        "choice:r9:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r10:c:0",
+        "choice:r10:c:1",
+        "choice:r10:e:0",
+        "choice:r10:e:1",
+        "choice:r10:h:0",
+        "choice:r10:h:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r11:b:0",
+        "choice:r11:b:1",
+        "choice:r11:i:0",
+        "choice:r11:i:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r12:b:0",
+        "choice:r12:b:1",
+        "choice:r12:d:0",
+        "choice:r12:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r13:b:0",
+        "choice:r13:b:1",
+        "choice:r13:c:0",
+        "choice:r13:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r14:b:0",
+        "choice:r14:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r15:a:0",
+        "choice:r15:a:1",
+        "choice:r15:b:0",
+        "choice:r15:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r16:b:0",
+        "choice:r16:b:1",
+        "choice:r16:c:0",
+        "choice:r16:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r17:a:0",
+        "choice:r17:a:1",
+        "choice:r17:c:0",
+        "choice:r17:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r18:b:0",
+        "choice:r18:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r19:c:0",
+        "choice:r19:c:1",
+        "choice:r19:d:0",
+        "choice:r19:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r20:a:0",
+        "choice:r20:a:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r21:c1:0",
+        "choice:r21:c1:1",
+        "choice:r21:e:0",
+        "choice:r21:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r22:e:0",
+        "choice:r22:e:1",
+        "choice:r22:f:0",
+        "choice:r22:f:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r23:d:0",
+        "choice:r23:d:1",
+        "choice:r23:d:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "ramayana",
+       "keys": [
+        "choice:r24:d1:0",
+        "choice:r24:d1:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m1:c:0",
+        "choice:m1:c:1",
+        "choice:m1:d:0",
+        "choice:m1:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m2:b:0",
+        "choice:m2:b:1",
+        "choice:m2:c2:0",
+        "choice:m2:c2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m3:b:0",
+        "choice:m3:b:1",
+        "choice:m3:c2:0",
+        "choice:m3:c2:1",
+        "choice:m3:e:0",
+        "choice:m3:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m4:c:0",
+        "choice:m4:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m5:a2:0",
+        "choice:m5:a2:1",
+        "choice:m5:b:0",
+        "choice:m5:b:1",
+        "choice:m5:c2:0",
+        "choice:m5:c2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m6:c:0",
+        "choice:m6:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m7:c:0",
+        "choice:m7:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m8:b2:0",
+        "choice:m8:b2:1",
+        "choice:m8:e:0",
+        "choice:m8:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m9:b2:0",
+        "choice:m9:b2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m10:a2:0",
+        "choice:m10:a2:1",
+        "choice:m10:b:0",
+        "choice:m10:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m11:b:1",
+        "choice:m11:c:1",
+        "choice:m11:e:0",
+        "choice:m11:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m12:b:0",
+        "choice:m12:b:1",
+        "choice:m12:c:0",
+        "choice:m12:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m13:b:0",
+        "choice:m13:b:1",
+        "choice:m13:d:0",
+        "choice:m13:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m14:c:0",
+        "choice:m14:c:1",
+        "choice:m14:c:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m16:b:0",
+        "choice:m16:b:1",
+        "choice:m16:d2:0",
+        "choice:m16:d2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m17:b:0",
+        "choice:m17:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m18:b:0",
+        "choice:m18:b:1",
+        "choice:m18:d:0",
+        "choice:m18:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m19:a2:0",
+        "choice:m19:a2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m20:b:0",
+        "choice:m20:b:1",
+        "choice:m20:c:0",
+        "choice:m20:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m21:b:0",
+        "choice:m21:b:1",
+        "choice:m21:e:0",
+        "choice:m21:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m22:a:0",
+        "choice:m22:a:1",
+        "choice:m22:c:0",
+        "choice:m22:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m23:a2:0",
+        "choice:m23:a2:1",
+        "choice:m23:c:0",
+        "choice:m23:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m24:b:0",
+        "choice:m24:b:1",
+        "choice:m24:c:0",
+        "choice:m24:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m25:b:0",
+        "choice:m25:b:1",
+        "choice:m25:c:0",
+        "choice:m25:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m26:b:0",
+        "choice:m26:b:1",
+        "choice:m26:e:0",
+        "choice:m26:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m27:b:0",
+        "choice:m27:b:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m29:c:0",
+        "choice:m29:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "mahabharata",
+       "keys": [
+        "choice:m30:b:0",
+        "choice:m30:b:1",
+        "choice:m30:d:0",
+        "choice:m30:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c01:c:0",
+        "choice:c01:c:1",
+        "choice:c01:c:2",
+        "choice:c01:c2:0",
+        "choice:c01:c2:1",
+        "choice:c01:c2:2",
+        "choice:c01:wi2:0",
+        "choice:c01:wi2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c02:n2:0",
+        "choice:c02:n2:1",
+        "choice:c02:n2:2",
+        "choice:c02:b:2",
+        "choice:c02:b:3"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c03:m2:0",
+        "choice:c03:m2:1",
+        "choice:c03:m2:2",
+        "choice:c03:h:0",
+        "choice:c03:h:1",
+        "choice:c03:h:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c04:b:0",
+        "choice:c04:b:1",
+        "choice:c04:b:2",
+        "choice:c04:f:0",
+        "choice:c04:f:1",
+        "choice:c04:f:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c05:c:0",
+        "choice:c05:c:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c06:v2:0",
+        "choice:c06:v2:1",
+        "choice:c06:v2:2",
+        "choice:c06:c:0",
+        "choice:c06:c:1",
+        "choice:c06:c:3"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c07:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c08:c:0",
+        "choice:c08:c:1",
+        "choice:c08:c:2",
+        "choice:c08:c:3",
+        "choice:c08:q:0",
+        "choice:c08:q:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c09:b:1",
+        "choice:c09:e:0",
+        "choice:c09:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c10:b:0",
+        "choice:c10:b:1",
+        "choice:c10:b:3",
+        "choice:c10:d:0",
+        "choice:c10:d:1",
+        "choice:c10:d:3"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c11:v2:0",
+        "choice:c11:v2:1",
+        "choice:c11:v2:2",
+        "choice:c11:h:0",
+        "choice:c11:h:1",
+        "choice:c11:h:2",
+        "choice:c11:wr2:0",
+        "choice:c11:wr2:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c12:c:0",
+        "choice:c12:c:1",
+        "choice:c12:c:3"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c13:d:0",
+        "choice:c13:d:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c14:x:0",
+        "choice:c14:x:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c15:b:0",
+        "choice:c15:b:1",
+        "choice:c15:b:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c16:a:0",
+        "choice:c16:a:3",
+        "choice:c16:u:0",
+        "choice:c16:u:1",
+        "choice:c16:x:0",
+        "choice:c16:x:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c17:u:0",
+        "choice:c17:u:1",
+        "choice:c17:x:0",
+        "choice:c17:x:1",
+        "choice:c17:c:0",
+        "choice:c17:c:1",
+        "choice:c17:c:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c18:a:2",
+        "choice:c18:a:3",
+        "choice:c18:d:0",
+        "choice:c18:d:1",
+        "choice:c18:d:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c19:d:0",
+        "choice:c19:d:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c20:d1:0",
+        "choice:c20:d1:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c21:u:0",
+        "choice:c21:u:1",
+        "choice:c21:x:0",
+        "choice:c21:x:1",
+        "choice:c21:d:0",
+        "choice:c21:d:1",
+        "choice:c21:d:2",
+        "choice:c21:d:3"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c22:u:0",
+        "choice:c22:u:1",
+        "choice:c22:x:0",
+        "choice:c22:x:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c23:u:0",
+        "choice:c23:u:1",
+        "choice:c23:x:0",
+        "choice:c23:x:1",
+        "choice:c23:c:0",
+        "choice:c23:c:1",
+        "choice:c23:e:0",
+        "choice:c23:e:1",
+        "choice:c23:e:2",
+        "choice:c23:e:3",
+        "choice:c23:h:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c24:u:0",
+        "choice:c24:u:1",
+        "choice:c24:x:0",
+        "choice:c24:x:1",
+        "choice:c24:b:1",
+        "choice:c24:b:2",
+        "choice:c24:b:3",
+        "choice:c24:f:0",
+        "choice:c24:f:2"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c25:a:0",
+        "choice:c25:a:1",
+        "choice:c25:u:0",
+        "choice:c25:u:1",
+        "choice:c25:x:0",
+        "choice:c25:x:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c26:b:4",
+        "choice:c26:m1:0",
+        "choice:c26:m1:2",
+        "choice:c26:v:0",
+        "choice:c26:v:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c27:n0:0",
+        "choice:c27:n0:1",
+        "choice:c27:c:0",
+        "choice:c27:c:3",
+        "choice:c27:nf:0"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c28:as:0",
+        "choice:c28:as:1",
+        "choice:c28:dv:0",
+        "choice:c28:dv:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c29:v1:0",
+        "choice:c29:v1:1",
+        "choice:c29:v1:2",
+        "choice:c29:e:0",
+        "choice:c29:e:1"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c30:b:0"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c31:n1:0",
+        "choice:c31:n1:1",
+        "choice:c31:n1:2",
+        "choice:c31:o1:0",
+        "choice:c31:o1:1",
+        "choice:c31:d:0"
+       ]
+      }
+     },
+     {
+      "disc": {
+       "story": "samudra_manthan",
+       "keys": [
+        "choice:c32:b:0"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dharmatma",
+   "cat": "Mastery",
+   "rarity": "rare",
+   "n": "Dharmatma",
+   "d": "Reach Dharma +15 in one playthrough.",
+   "art": {
+    "scene": "ramrajya",
+    "story": "mahabharata",
+    "char": "yudhishthira"
+   },
+   "rule": {
+    "any": [
+     {
+      "peak": {
+       "story": "ramayana",
+       "attr": "dharma",
+       "gte": 15
+      }
+     },
+     {
+      "peak": {
+       "story": "mahabharata",
+       "attr": "dharma",
+       "gte": 15
+      }
+     },
+     {
+      "peak": {
+       "story": "samudra_manthan",
+       "attr": "dharma",
+       "gte": 15
+      }
+     }
+    ]
+   },
+   "title": "Dharmatma"
+  },
+  {
+   "id": "spin1",
+   "cat": "Karma Chakra",
+   "rarity": "common",
+   "n": "The Wheel Turns",
+   "d": "Spin the Karma Chakra.",
+   "art": {
+    "scene": "title",
+    "icon": "chakra",
+    "chakra": true
+   },
+   "rule": {
+    "counter": "spins",
+    "gte": 1
+   }
+  },
+  {
+   "id": "again",
+   "cat": "Karma Chakra",
+   "rarity": "uncommon",
+   "n": "Twice Blessed",
+   "d": "Land on “Spin again”.",
+   "art": {
+    "scene": "title",
+    "icon": "chakra",
+    "chakra": true
+   },
+   "rule": {
+    "counter": "hitAgain",
+    "gte": 1
+   }
+  },
+  {
+   "id": "hit10",
+   "cat": "Karma Chakra",
+   "rarity": "rare",
+   "n": "Fortune’s Favour",
+   "d": "Land on 10 mudras.",
+   "art": {
+    "scene": "ramrajya",
+    "icon": "sun",
+    "chakra": true
+   },
+   "rule": {
+    "counter": "hit10",
+    "gte": 1
+   }
+  },
+  {
+   "id": "streak7",
+   "cat": "Karma Chakra",
+   "rarity": "epic",
+   "n": "Seven Dawns",
+   "d": "Spin on seven days in a row.",
+   "art": {
+    "scene": "tamasa",
+    "icon": "sun",
+    "chakra": true
+   },
+   "rule": {
+    "streak": 7
+   },
+   "title": "Keeper of Seven Dawns"
+  },
+  {
+   "id": "daily3",
+   "cat": "Karma Chakra",
+   "rarity": "uncommon",
+   "n": "Three Mornings",
+   "d": "Claim the Daily Reward three days in a row.",
+   "art": {
+    "scene": "tamasa",
+    "icon": "sun"
+   },
+   "rule": {
+    "daily": 3
+   }
+  },
+  {
+   "id": "daily7",
+   "cat": "Karma Chakra",
+   "rarity": "rare",
+   "n": "A Full Week",
+   "d": "Claim the Daily Reward seven days in a row.",
+   "art": {
+    "scene": "gurukul",
+    "icon": "sun"
+   },
+   "rule": {
+    "daily": 7
+   }
+  },
+  {
+   "id": "daily30",
+   "cat": "Karma Chakra",
+   "rarity": "legendary",
+   "n": "Thirty Sunrises",
+   "d": "Claim the Daily Reward thirty days in a row.",
+   "art": {
+    "scene": "ramrajya",
+    "icon": "sun"
+   },
+   "rule": {
+    "daily": 30
+   },
+   "title": "Devotee of Dawn"
+  },
+  {
+   "id": "spins30",
+   "cat": "Karma Chakra",
+   "rarity": "epic",
+   "n": "Turning of the Ages",
+   "d": "Spin the Karma Chakra 30 times.",
+   "art": {
+    "scene": "court",
+    "icon": "chakra",
+    "chakra": true
+   },
+   "rule": {
+    "counter": "spins",
+    "gte": 30
+   }
+  },
+  {
+   "id": "rich",
+   "cat": "Karma Chakra",
+   "rarity": "rare",
+   "n": "Kubera’s Treasury",
+   "d": "Hold 20 mudras at once.",
+   "art": {
+    "scene": "ramrajya",
+    "icon": "mudra",
+    "chakra": true
+   },
+   "rule": {
+    "counter": "maxMudras",
+    "gte": 20
+   }
+  },
+  {
+   "id": "sm-first",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "common",
+   "n": "Into the Ocean of Milk",
+   "d": "Begin a playthrough of Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "vasuki"
+   },
+   "rule": {
+    "discAny": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin:indra",
+      "origin:mahabali",
+      "origin:vasuki",
+      "origin:narada",
+      "origin:svarbhanu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-trad",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "As the Bhagavata Tells It",
+   "d": "Reach the traditional ending: the Restoration of Swarga.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "lakshmi"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:restoration"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-as-indra",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Ocean through Indra’s Eyes",
+   "d": "Finish Samudra Manthan as Indra.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin-done:indra"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-as-mahabali",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Ocean through Mahabali’s Eyes",
+   "d": "Finish Samudra Manthan as Mahabali.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin-done:mahabali"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-as-vasuki",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Ocean through Vasuki’s Eyes",
+   "d": "Finish Samudra Manthan as Vasuki.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin-done:vasuki"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-as-narada",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "The Ocean through Narada’s Eyes",
+   "d": "Finish Samudra Manthan as Narada.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "narada"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin-done:narada"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-as-svarbhanu",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "The Ocean through Svarbhanu’s Eyes",
+   "d": "Finish Samudra Manthan as Svarbhanu.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "svarbhanu"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "origin-done:svarbhanu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-narada",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "The Witness Walks with You",
+   "d": "Unlock Narada as a playable origin.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "archive",
+    "char": "narada"
+   },
+   "rule": {
+    "discAny": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_witness",
+      "ending:witness"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-svarbhanu",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "The Third Shadow",
+   "d": "Unlock Svarbhanu as a playable origin.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "archive",
+    "char": "svarbhanu"
+   },
+   "rule": {
+    "discAny": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_identity",
+      "ending:rahu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-chronicle",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "mythic",
+   "n": "Keeper of the Emergence Chronicle",
+   "d": "Record every entry in the Emergence Chronicle.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "icon": "star"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chronicle:halahala",
+      "chronicle:surabhi",
+      "chronicle:uchchaihshravas",
+      "chronicle:airavata",
+      "chronicle:kaustubha",
+      "chronicle:padmaraga",
+      "chronicle:parijata",
+      "chronicle:apsaras",
+      "chronicle:lakshmi",
+      "chronicle:varuni",
+      "chronicle:dhanvantari",
+      "chronicle:amrit",
+      "chronicle:kalpavriksha",
+      "chronicle:chandra"
+     ]
+    }
+   },
+   "title": "Keeper of the Chronicle"
+  },
+  {
+   "id": "sm-mandara",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "The Mountain Moves",
+   "d": "Complete the Mandara Expedition.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "mandara",
+    "char": "garuda"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c09",
+      "chapter-done:c10"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-alliance",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "uncommon",
+   "n": "An Alliance of Rivals",
+   "d": "Seal the alliance between Devas and Asuras.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "battle",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chapter-done:c07"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-negotiator",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Silver Tongue",
+   "d": "Win the Council of Rivals with exceptional terms.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "battle",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "stage:c07:c2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-perfect",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "The Perfect Rotation",
+   "d": "Five flawless turns of the churning in a row.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "icon": "chakra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_perfect"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-refuge",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "No One Left Behind",
+   "d": "Protect every designated group during the Halahala crisis.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "halahala",
+    "char": "shiva"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_refuge"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-rivalry",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Beyond Rivalry",
+   "d": "Keep Alliance Cooperation above 85 through five turns, with no promise broken.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "mahabali"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_beyond"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-whatif",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Ocean Remembers Otherwise",
+   "d": "Discover a What-if path in Samudra Manthan.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "archive",
+    "icon": "key"
+   },
+   "rule": {
+    "discAny": {
+     "story": "samudra_manthan",
+     "keys": [
+      "whatif:c01:wi",
+      "whatif:c01:wi2",
+      "whatif:c01:wiGo",
+      "whatif:c08:q",
+      "whatif:c08:qEnd",
+      "whatif:c11:wr",
+      "whatif:c11:wr2",
+      "whatif:c11:wr3",
+      "whatif:c13:e2",
+      "whatif:c16:fall",
+      "whatif:c17:fall",
+      "whatif:c21:fall",
+      "whatif:c22:fall",
+      "whatif:c23:fall",
+      "whatif:c23:d",
+      "whatif:c23:lost2",
+      "whatif:c23:h2",
+      "whatif:c24:fall",
+      "whatif:c25:fall",
+      "whatif:c27:nw",
+      "whatif:c27:f",
+      "whatif:c27:r",
+      "whatif:c28:sa",
+      "whatif:c29:va",
+      "whatif:c29:va2",
+      "whatif:c29:early",
+      "whatif:c30:d1",
+      "whatif:c31:p1",
+      "whatif:c32:refl",
+      "whatif:c32:beyond",
+      "whatif:c32:restraint",
+      "whatif:c32:e_balance",
+      "whatif:c32:e_rahu",
+      "whatif:c32:e_witness",
+      "whatif:c32:e_guardian",
+      "whatif:c32:e_coop",
+      "whatif:c32:e_endured",
+      "whatif:c32:e_price",
+      "whatif:c32:e_unfulfilled",
+      "whatif:c32:e_beyond"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-fail",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Unturned Tide",
+   "d": "Reach an ending in which the churning failed.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swargafall",
+    "icon": "drop"
+   },
+   "rule": {
+    "discAny": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:fall",
+      "ending:unchurned"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-four",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "transcendent",
+   "n": "Every Way of Seeing",
+   "d": "Finish Samudra Manthan on all four difficulties.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kailash",
+    "char": "brahma"
+   },
+   "rule": {
+    "all": [
+     {
+      "storyOn": {
+       "story": "samudra_manthan",
+       "difficulty": "guided"
+      }
+     },
+     {
+      "storyOn": {
+       "story": "samudra_manthan",
+       "difficulty": "assisted"
+      }
+     },
+     {
+      "storyOn": {
+       "story": "samudra_manthan",
+       "difficulty": "unassisted"
+      }
+     },
+     {
+      "storyOn": {
+       "story": "samudra_manthan",
+       "difficulty": "immersive"
+      }
+     }
+    ]
+   },
+   "title": "All-seeing"
+  },
+  {
+   "id": "sm-reflection",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "mythic",
+   "n": "The Impossible Reflection",
+   "d": "Find the Fragment of Reflection.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "archive",
+    "icon": "gem"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_reflection"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-balance",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "transcendent",
+   "n": "The Balance of All Realms",
+   "d": "Reach the Immersive ultimate ending.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kailash",
+    "char": "vishnu"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:balance"
+     ]
+    }
+   },
+   "title": "Balancer of Realms"
+  },
+  {
+   "id": "sm-kurma",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Foundation",
+   "d": "Witness Kurma bear the mountain.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "vishnu"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "stage:c15:c"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-neelkanth",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Neelkanth",
+   "d": "Witness the poison held in Shiva’s throat.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "halahala",
+    "char": "shiva"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chronicle:halahala"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-lakshmi",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Fortune Returns",
+   "d": "Witness Lakshmi rise from the ocean.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "lakshmi"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chronicle:lakshmi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-amrit",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "The Nectar Rises",
+   "d": "Witness Dhanvantari bring the Amrit.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "char": "dhanvantari"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "chronicle:amrit"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-rahu",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "Between the Sun and the Moon",
+   "d": "Witness the revelation of Rahu.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "surya"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "stage:c29:trad"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-garland",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "rare",
+   "n": "The Forgotten Garland",
+   "d": "Find what the garland left behind.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "durvasa"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_garland"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-humility",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "A King’s Humility",
+   "d": "Choose restraint again and again as a king.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "swarga",
+    "char": "indra"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_humility"
+     ]
+    }
+   },
+   "title": "The Humble King"
+  },
+  {
+   "id": "sm-nagas",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "A Promise Kept in Poison",
+   "d": "Keep your promise to the Nagas.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "naga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_naga_promise"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-silence",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "The Silence of the Ocean",
+   "d": "Hear the whole ocean hold its breath.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "icon": "conch"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "mission:sm_silence"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-peace",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "legendary",
+   "n": "A Negotiated Peace",
+   "d": "Share the Amrit between Devas and Asuras.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "battle",
+    "icon": "pot"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "stage:c27:nw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-beyond",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Beyond the Desire for Amrit",
+   "d": "Let the nectar go.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "kshira",
+    "icon": "lotus"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:beyond"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm-guardian",
+   "cat": "Samudra Manthan",
+   "story": "samudra_manthan",
+   "rarity": "epic",
+   "n": "Guardian of the Nagas",
+   "d": "Reach Vasuki’s own ending.",
+   "art": {
+    "story": "samudra_manthan",
+    "scene": "naga",
+    "char": "vasuki"
+   },
+   "rule": {
+    "disc": {
+     "story": "samudra_manthan",
+     "keys": [
+      "ending:guardian"
+     ]
+    }
+   }
+  }
+ ]
+}

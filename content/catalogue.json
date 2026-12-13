@@ -1,0 +1,334 @@
+{
+ "schema": 1,
+ "appName": "Kathayein",
+ "categories": [
+  {
+   "id": "hindu-epics",
+   "n": "Hindu Mythological Epics"
+  },
+  {
+   "id": "mythological",
+   "n": "Hindu Mythological Stories"
+  },
+  {
+   "id": "bollywood",
+   "n": "Bollywood"
+  },
+  {
+   "id": "hollywood",
+   "n": "Hollywood"
+  },
+  {
+   "id": "original",
+   "n": "Original Stories"
+  },
+  {
+   "id": "master",
+   "n": "Master Storyline"
+  }
+ ],
+ "stories": [
+  {
+   "id": "ramayana",
+   "status": "playable",
+   "files": [
+    "content/stories/ramayana/story.json"
+   ],
+   "category": "hindu-epics",
+   "title": "Ramayana",
+   "dev": "रामायण",
+   "blurb": "Walk the path of Rama through all seven kandas — from Valmiki’s first verse to the war of Lanka, the weight of a crown, and the song of Luv and Kusha.",
+   "primaryGenre": "Mythological Epic",
+   "cover": [
+    "rama",
+    "sita",
+    "hanuman"
+   ],
+   "coverScene": "ramrajya",
+   "coverPortraits": {
+    "rama": {
+     "skin": "#3f6fc2",
+     "hair": "#19120d",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#e9a72c",
+     "accent": "#f6dc8a",
+     "halo": "#f2c56a",
+     "item": "bow",
+     "extra": [
+      "kundala"
+     ]
+    },
+    "sita": {
+     "skin": "#efc79c",
+     "hair": "#19120d",
+     "crown": "tiara",
+     "tilak": "bindi",
+     "garment": "#c2304a",
+     "accent": "#f2b33d",
+     "halo": "#f4b0c0",
+     "item": "lotus",
+     "fem": true,
+     "extra": [
+      "nath"
+     ]
+    },
+    "hanuman": {
+     "face": "monkey",
+     "skin": "#d9762f",
+     "muzzle": "#f0c08a",
+     "hair": "#7a3a12",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#e8452c",
+     "accent": "#f2b33d",
+     "halo": "#f2a33d",
+     "item": "mace",
+     "extra": [
+      "kundala"
+     ]
+    }
+   },
+   "availability": {
+    "type": "open"
+   },
+   "version": "3.0.0",
+   "pack": "content/stories/ramayana/story.json",
+   "sizeKB": 153,
+   "totals": {
+    "discoverables": 440,
+    "chapters": 25,
+    "endings": 3,
+    "acts": 7
+   }
+  },
+  {
+   "id": "mahabharata",
+   "status": "playable",
+   "files": [
+    "content/stories/mahabharata/story.json"
+   ],
+   "category": "hindu-epics",
+   "title": "Mahabharata",
+   "dev": "महाभारत",
+   "blurb": "Live the great war of the Bharatas through all eighteen parvas — a vow, a game of dice, thirteen years of exile, the Gita on the battlefield, and the last climb to heaven.",
+   "primaryGenre": "Mythological Epic",
+   "cover": [
+    "krishna",
+    "arjuna",
+    "draupadi"
+   ],
+   "coverScene": "kurukshetra",
+   "coverPortraits": {
+    "krishna": {
+     "skin": "#3f6fc2",
+     "hair": "#19120d",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#f2c23d",
+     "accent": "#f6e2b0",
+     "halo": "#7fc3c9",
+     "item": "flute",
+     "extra": [
+      "feather",
+      "kundala"
+     ]
+    },
+    "arjuna": {
+     "skin": "#a7774a",
+     "hair": "#19120d",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#e9e3d2",
+     "accent": "#f2b33d",
+     "halo": "#7fc3c9",
+     "item": "bow",
+     "extra": [
+      "kundala"
+     ]
+    },
+    "draupadi": {
+     "skin": "#8a5a36",
+     "hair": "#19120d",
+     "crown": "tiara",
+     "tilak": "bindi",
+     "garment": "#b8202e",
+     "accent": "#f2b33d",
+     "halo": "#e8452c",
+     "item": "lotus",
+     "fem": true,
+     "extra": [
+      "nath",
+      "loosehair"
+     ]
+    }
+   },
+   "availability": {
+    "type": "open"
+   },
+   "version": "3.0.0",
+   "pack": "content/stories/mahabharata/story.json",
+   "sizeKB": 169,
+   "totals": {
+    "discoverables": 448,
+    "chapters": 30,
+    "endings": 3,
+    "acts": 14
+   }
+  },
+  {
+   "id": "samudra_manthan",
+   "status": "playable",
+   "files": [
+    "content/stories/samudra-manthan/story.json"
+   ],
+   "category": "mythological",
+   "title": "Samudra Manthan",
+   "titleHi": "समुद्र मंथन",
+   "dev": "Samudra Manthan · समुद्र मंथन",
+   "blurb": "The heavens have lost their fortune. Devas and Asuras — rivals for ages — must pull on the same serpent to churn the ocean of milk. Hold the alliance together long enough, and the ocean will give up its treasures. Then decide what immortality is worth.",
+   "primaryGenre": "Resource Management",
+   "cover": [
+    "indra",
+    "vasuki",
+    "mahabali"
+   ],
+   "coverScene": "kshira",
+   "coverPortraits": {
+    "indra": {
+     "skin": "#e8b98a",
+     "hair": "#19120d",
+     "beard": "mustache",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#2f5fa8",
+     "accent": "#f2c23d",
+     "halo": "#ffe08a",
+     "item": "sword",
+     "extra": [
+      "kundala"
+     ]
+    },
+    "vasuki": {
+     "skin": "#5f9a7a",
+     "hair": "#123a2a",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#1f6a52",
+     "accent": "#bfe8c8",
+     "halo": "#4fb08a",
+     "item": "lotus",
+     "extra": [
+      "serpent",
+      "kundala"
+     ]
+    },
+    "mahabali": {
+     "skin": "#8a5a3e",
+     "hair": "#19120d",
+     "beard": "mustache",
+     "crown": "mukut",
+     "tilak": "tripundra",
+     "garment": "#8a1f24",
+     "accent": "#e0a03a",
+     "halo": "#d06a3a",
+     "item": "mace",
+     "extra": [
+      "kundala",
+      "broad"
+     ]
+    }
+   },
+   "availability": {
+    "type": "open"
+   },
+   "version": "1.0.0",
+   "pack": "content/stories/samudra-manthan/story.json",
+   "sizeKB": 182,
+   "totals": {
+    "discoverables": 681,
+    "chapters": 32,
+    "endings": 14,
+    "acts": 8
+   }
+  },
+  {
+   "id": "battles_mahabharat",
+   "status": "preview",
+   "files": [
+    "content/stories/battles-of-mahabharat/story.json",
+    "content/stories/battles-of-mahabharat/acts/act01.json"
+   ],
+   "category": "hindu-epics",
+   "title": "Battles of Mahabharat",
+   "titleHi": "महाभारत के महासंग्राम",
+   "dev": "Battles of Mahabharat · महाभारत के महासंग्राम",
+   "blurb": "From the reign of Shantanu to the day the Pandavas set out on their last journey: every documented battle, duel and campaign of the Mahabharata, fought on the field and decided in the tent before it.",
+   "primaryGenre": "Tactical Warfare",
+   "cover": [
+    "bhishma",
+    "shantanu",
+    "amba"
+   ],
+   "coverScene": "battle",
+   "coverPortraits": {
+    "bhishma": {
+     "skin": "#e3b27c",
+     "hair": "#3a332c",
+     "beard": "long-dark",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#e6e0cf",
+     "accent": "#d9b46a",
+     "halo": "#dfe6d8",
+     "item": "bow",
+     "extra": [
+      "kundala",
+      "stern"
+     ]
+    },
+    "shantanu": {
+     "skin": "#e3b27c",
+     "hair": "#19120d",
+     "beard": "short",
+     "crown": "mukut",
+     "tilak": "namam",
+     "garment": "#7a1f2a",
+     "accent": "#f2b33d",
+     "halo": "#d9a24a",
+     "item": "bow",
+     "extra": [
+      "kundala"
+     ]
+    },
+    "amba": {
+     "skin": "#efc79c",
+     "hair": "#19120d",
+     "crown": "tiara",
+     "tilak": "bindi",
+     "garment": "#9a1a2a",
+     "accent": "#f2b33d",
+     "halo": "#e8452c",
+     "item": "garland",
+     "fem": true,
+     "extra": [
+      "nath",
+      "stern"
+     ]
+    }
+   },
+   "availability": {
+    "type": "open"
+   },
+   "version": "0.1.0",
+   "pack": "content/stories/battles-of-mahabharat/story.json",
+   "sizeKB": 83,
+   "totals": {
+    "discoverables": 160,
+    "chapters": 2,
+    "endings": 2,
+    "acts": 1
+   }
+  }
+ ]
+}

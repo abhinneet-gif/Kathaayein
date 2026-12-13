@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "id": "fractured-reality",
+ "title": "The Fractured Reality",
+ "status": "infrastructure-only",
+ "_note": "Optional overarching storyline. Structure, discovery and UI hooks exist; no chapters are authored yet, so it stays hidden.",
+ "visibleWhen": {
+  "multiverse": "first-fracture"
+ },
+ "acts": [],
+ "characters": {},
+ "items": {}
+}

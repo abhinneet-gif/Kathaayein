@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "_note": "The universal currency (working name in the spec: Reality Shards) is named Mudras in Kathayein. All values are provisional and fictional — no real-money value.",
+ "universal": {
+  "id": "mudras",
+  "n": "Mudras",
+  "one": "Mudra",
+  "start": 0,
+  "earn": {
+   "achievement": {
+    "common": 1,
+    "uncommon": 2,
+    "rare": 3,
+    "epic": 5,
+    "legendary": 8,
+    "mythic": 12,
+    "transcendent": 20
+   },
+   "achievementOverrides": "an achievement may set its own \"reward\"",
+   "daily": "see dailyReward",
+   "chakra": "see chakra"
+  },
+  "spend": {
+   "chapterUnlock": 3
+  },
+  "forbidden": [
+   "reverse decisions",
+   "reroll outcomes",
+   "resurrect characters",
+   "change active difficulty",
+   "buy success",
+   "real-world goods",
+   "withdrawal"
+  ],
+  "_rules": "Mudras are earned only from achievements (claimed in Achievements), the Daily Reward (claimed on Home) and the Karma Chakra (spun in the Chakra). Completing chapters, levelling up or story events never award mudras."
+ },
+ "chakra": {
+  "resetUtcOffsetMinutes": 330,
+  "resetLabel": "12:00 AM IST",
+  "freeSpinsPerDay": 1,
+  "slots": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   5,
+   1,
+   4,
+   2,
+   1,
+   10,
+   2,
+   3,
+   1,
+   5,
+   2,
+   4,
+   3,
+   "again"
+  ],
+  "againReward": 2
+ },
+ "dailyReward": {
+  "resetUtcOffsetMinutes": 330,
+  "resetLabel": "12:00 AM IST",
+  "days": [
+   {
+    "mudras": 1
+   },
+   {
+    "mudras": 2
+   },
+   {
+    "mudras": 3
+   },
+   {
+    "mudras": 4
+   },
+   {
+    "mudras": 5
+   },
+   {
+    "mudras": 6
+   },
+   {
+    "mudras": 6,
+    "spins": 1
+   }
+  ],
+  "afterLastDay": "repeat-last",
+  "missedDay": "reset-to-day-1"
+ }
+}

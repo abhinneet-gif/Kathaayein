@@ -1,0 +1,6184 @@
+{
+ "schema": 3,
+ "id": "ramayana",
+ "version": "3.0.0",
+ "title": "Ramayana",
+ "dev": "रामायण",
+ "category": "hindu-epics",
+ "genres": {
+  "primary": "Mythological Epic",
+  "secondary": [
+   "Life Simulation",
+   "Psychological Strategy",
+   "Survival",
+   "Mystery & Investigation",
+   "Luck & Strategy",
+   "Resource Management",
+   "Empire Building",
+   "Competitive Puzzle"
+  ]
+ },
+ "source": {
+  "kind": "traditional",
+  "basis": "Valmiki Ramayana",
+  "note": "Follows Valmiki’s Ramayana, with a few widely told episodes from later retellings (such as Lakshmana’s line, Shabari’s tasted berries and the squirrel at the bridge). Many traditional versions exist. Paths marked What-if are fictional gameplay interpretations, not scripture."
+ },
+ "blurb": "Walk the path of Rama through all seven kandas — from Valmiki’s first verse to the war of Lanka, the weight of a crown, and the song of Luv and Kusha.",
+ "cover": [
+  "rama",
+  "sita",
+  "hanuman"
+ ],
+ "coverScene": "ramrajya",
+ "availability": {
+  "type": "open"
+ },
+ "structure": {
+  "act": "Kāṇḍa",
+  "chapterUnlock": {
+   "currency": "mudras",
+   "cost": 3
+  }
+ },
+ "control": {
+  "mode": "dynamic",
+  "note": "Each chapter fixes who you play; the story switches between characters."
+ },
+ "economy": {
+  "enabled": false
+ },
+ "time": {
+  "mode": "narrative"
+ },
+ "inventory": {
+  "capacity": "unlimited"
+ },
+ "attributes": {
+  "dharma": {
+   "n": "Dharma",
+   "kind": "attribute",
+   "category": "custom",
+   "min": -30,
+   "max": 40,
+   "start": 0,
+   "visible": true
+  },
+  "sita": {
+   "n": "Sita",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "lakshmana": {
+   "n": "Lakshmana",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "bharata": {
+   "n": "Bharata",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "hanuman": {
+   "n": "Hanuman",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  }
+ },
+ "characters": {
+  "valmiki": {
+   "n": "Valmiki",
+   "role": "Sage and first poet",
+   "names": [
+    "Valmiki"
+   ],
+   "portrait": {
+    "skin": "#b98150",
+    "hair": "#ebe6dc",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#c9772f",
+    "accent": "#e9c27a",
+    "halo": "#f0c27a",
+    "item": "scroll",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "narada": {
+   "n": "Narada",
+   "role": "Wandering sage",
+   "names": [
+    "Narada"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "beard": "short",
+    "crown": "jata",
+    "tilak": "namam",
+    "garment": "#e2a23a",
+    "accent": "#f6e2b0",
+    "halo": "#9fd0dc",
+    "item": "veena"
+   }
+  },
+  "vasishtha": {
+   "n": "Vasishtha",
+   "role": "Royal guru of Ayodhya",
+   "names": [
+    "Vasishtha"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#ebe6dc",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#d9822b",
+    "accent": "#f2d08a",
+    "halo": "#f3d59a",
+    "item": "none",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "dasharatha": {
+   "n": "Dasharatha",
+   "role": "King of Ayodhya",
+   "names": [
+    "Dasharatha"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#ebe6dc",
+    "beard": "short-white",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#8c1d2a",
+    "accent": "#f2b33d",
+    "halo": "#e9785a",
+    "item": "none",
+    "extra": [
+     "old",
+     "kundala"
+    ]
+   }
+  },
+  "vishwamitra": {
+   "n": "Vishwamitra",
+   "role": "Sage, once a king",
+   "names": [
+    "Vishwamitra"
+   ],
+   "portrait": {
+    "skin": "#b98150",
+    "hair": "#cfc7b8",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#b8461d",
+    "accent": "#e9b46a",
+    "halo": "#e8452c",
+    "item": "none",
+    "extra": [
+     "fierce"
+    ]
+   }
+  },
+  "rama": {
+   "n": "Rama",
+   "role": "Prince of Ayodhya",
+   "names": [
+    "Rama"
+   ],
+   "portrait": {
+    "skin": "#3f6fc2",
+    "hair": "#19120d",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#e9a72c",
+    "accent": "#f6dc8a",
+    "halo": "#f2c56a",
+    "item": "bow",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "lakshmana": {
+   "n": "Lakshmana",
+   "role": "Rama’s brother and shadow",
+   "names": [
+    "Lakshmana"
+   ],
+   "portrait": {
+    "skin": "#e8b35a",
+    "hair": "#19120d",
+    "crown": "mukut-low",
+    "tilak": "namam",
+    "garment": "#2f7d6b",
+    "accent": "#e9c56a",
+    "halo": "#7fc3c9",
+    "item": "bow",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "sita": {
+   "n": "Sita",
+   "role": "Daughter of the earth",
+   "names": [
+    "Sita"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#c2304a",
+    "accent": "#f2b33d",
+    "halo": "#f4b0c0",
+    "item": "lotus",
+    "fem": true,
+    "extra": [
+     "nath"
+    ]
+   }
+  },
+  "bharata": {
+   "n": "Bharata",
+   "role": "Rama’s brother",
+   "names": [
+    "Bharata"
+   ],
+   "portrait": {
+    "skin": "#3f6fc2",
+    "hair": "#19120d",
+    "crown": "jata",
+    "tilak": "namam",
+    "garment": "#b7874a",
+    "accent": "#e8d3a2",
+    "halo": "#e9c27a",
+    "item": "padukas"
+   }
+  },
+  "shatrughna": {
+   "n": "Shatrughna",
+   "role": "Rama’s youngest brother",
+   "names": [
+    "Shatrughna"
+   ],
+   "portrait": {
+    "skin": "#e8b35a",
+    "hair": "#19120d",
+    "crown": "mukut-low",
+    "tilak": "namam",
+    "garment": "#5a3d8a",
+    "accent": "#e9c56a",
+    "halo": "#b9a0d9",
+    "item": "sword",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "kaikeyi": {
+   "n": "Kaikeyi",
+   "role": "Queen of Ayodhya",
+   "names": [
+    "Kaikeyi"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#6a1b4d",
+    "accent": "#e9b23d",
+    "halo": "#a74a6a",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "nath",
+     "stern"
+    ]
+   }
+  },
+  "urmila": {
+   "n": "Urmila",
+   "role": "Lakshmana’s wife",
+   "names": [
+    "Urmila"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#2e7d6a",
+    "accent": "#f2b33d",
+    "halo": "#a7d8c9",
+    "item": "lamp",
+    "fem": true,
+    "extra": [
+     "nath"
+    ]
+   }
+  },
+  "ahalya": {
+   "n": "Ahalya",
+   "role": "Wife of the sage Gautama",
+   "names": [
+    "Ahalya"
+   ],
+   "portrait": {
+    "skin": "#c9c2b8",
+    "hair": "#19120d",
+    "crown": "none",
+    "tilak": "bindi",
+    "garment": "#d8d0c0",
+    "accent": "#a7b8a2",
+    "halo": "#dfe6d8",
+    "item": "lotus",
+    "fem": true
+   }
+  },
+  "parashurama": {
+   "n": "Parashurama",
+   "role": "Warrior-sage",
+   "names": [
+    "Parashurama"
+   ],
+   "portrait": {
+    "skin": "#b98150",
+    "hair": "#19120d",
+    "beard": "long-dark",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#b8461d",
+    "accent": "#e9b46a",
+    "halo": "#e8452c",
+    "item": "axe",
+    "extra": [
+     "fierce"
+    ]
+   }
+  },
+  "kevat": {
+   "n": "Kevat",
+   "role": "Boatman on the Ganga",
+   "names": [
+    "Kevat"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "cloth",
+    "tilak": "dot",
+    "garment": "#e6e0cf",
+    "accent": "#3a6f9a",
+    "halo": "#7fc3c9",
+    "item": "oar"
+   }
+  },
+  "agastya": {
+   "n": "Agastya",
+   "role": "Sage of the south",
+   "names": [
+    "Agastya"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#ebe6dc",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#c9772f",
+    "accent": "#e9c27a",
+    "halo": "#f3d59a",
+    "item": "kamandalu",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "surpanakha": {
+   "n": "Surpanakha",
+   "role": "Ravana’s sister",
+   "names": [
+    "Surpanakha"
+   ],
+   "portrait": {
+    "skin": "#7a5a8a",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#3a1a4a",
+    "accent": "#c9a03d",
+    "halo": "#6a3a7a",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "fierce"
+    ]
+   }
+  },
+  "jatayu": {
+   "n": "Jatayu",
+   "role": "King of vultures",
+   "names": [
+    "Jatayu"
+   ],
+   "portrait": {
+    "face": "bird",
+    "skin": "#8a6a4a",
+    "garment": "#5a4030",
+    "accent": "#e9c27a",
+    "halo": "#e9a35a"
+   }
+  },
+  "shabari": {
+   "n": "Shabari",
+   "role": "Devotee of the forest",
+   "names": [
+    "Shabari"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#ebe6dc",
+    "crown": "none",
+    "tilak": "dot",
+    "garment": "#a8763a",
+    "accent": "#c9a26a",
+    "halo": "#c9d88a",
+    "item": "berries",
+    "fem": true,
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "hanuman": {
+   "n": "Hanuman",
+   "role": "Son of the wind",
+   "names": [
+    "Hanuman"
+   ],
+   "portrait": {
+    "face": "monkey",
+    "skin": "#d9762f",
+    "muzzle": "#f0c08a",
+    "hair": "#7a3a12",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#e8452c",
+    "accent": "#f2b33d",
+    "halo": "#f2a33d",
+    "item": "mace",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "sugriva": {
+   "n": "Sugriva",
+   "role": "Vanara king",
+   "names": [
+    "Sugriva"
+   ],
+   "portrait": {
+    "face": "monkey",
+    "skin": "#b9874a",
+    "muzzle": "#ecd0a0",
+    "hair": "#6a4a20",
+    "crown": "mukut-low",
+    "tilak": "dot",
+    "garment": "#2f6f9a",
+    "accent": "#e9c56a",
+    "halo": "#9fc3d9",
+    "item": "garland"
+   }
+  },
+  "vali": {
+   "n": "Vali",
+   "role": "Vanara king of Kishkindha",
+   "names": [
+    "Vali"
+   ],
+   "portrait": {
+    "face": "monkey",
+    "skin": "#c99a4a",
+    "muzzle": "#f0d8a8",
+    "hair": "#6a4a20",
+    "crown": "mukut",
+    "tilak": "dot",
+    "garment": "#8c2a1a",
+    "accent": "#f2b33d",
+    "halo": "#e9b35a",
+    "item": "mace",
+    "extra": [
+     "necklace-big"
+    ]
+   }
+  },
+  "tara": {
+   "n": "Tara",
+   "role": "Queen of Kishkindha",
+   "names": [
+    "Tara"
+   ],
+   "portrait": {
+    "skin": "#d9b07a",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#2f6f6a",
+    "accent": "#f2b33d",
+    "halo": "#a7d8c9",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "nath"
+    ]
+   }
+  },
+  "angada": {
+   "n": "Angada",
+   "role": "Vali’s son",
+   "names": [
+    "Angada"
+   ],
+   "portrait": {
+    "face": "monkey",
+    "skin": "#c9934a",
+    "muzzle": "#f2d8a8",
+    "hair": "#6a4a20",
+    "crown": "mukut-low",
+    "tilak": "dot",
+    "garment": "#9a5a1a",
+    "accent": "#f2b33d",
+    "halo": "#f2c56a",
+    "item": "none"
+   }
+  },
+  "trijata": {
+   "n": "Trijata",
+   "role": "A kind rakshasi",
+   "names": [
+    "Trijata"
+   ],
+   "portrait": {
+    "skin": "#6f5a7a",
+    "hair": "#cfc7b8",
+    "crown": "none",
+    "tilak": "dot",
+    "garment": "#3a2a4a",
+    "accent": "#a78bc9",
+    "halo": "#5a4a7a",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "vibhishana": {
+   "n": "Vibhishana",
+   "role": "Ravana’s brother",
+   "names": [
+    "Vibhishana"
+   ],
+   "portrait": {
+    "skin": "#6a7a9a",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#2a4a6a",
+    "accent": "#d9b46a",
+    "halo": "#8fb0d9",
+    "item": "none",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "ravana": {
+   "n": "Ravana",
+   "role": "King of Lanka",
+   "names": [
+    "Ravana"
+   ],
+   "portrait": {
+    "skin": "#7a5a4a",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut",
+    "tilak": "tripundra",
+    "garment": "#5a1a1a",
+    "accent": "#f2b33d",
+    "halo": "#b8452c",
+    "item": "sword",
+    "extra": [
+     "tenheads",
+     "kundala",
+     "fierce"
+    ]
+   }
+  },
+  "mandodari": {
+   "n": "Mandodari",
+   "role": "Queen of Lanka",
+   "names": [
+    "Mandodari"
+   ],
+   "portrait": {
+    "skin": "#d9a87a",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#5a1a3a",
+    "accent": "#f2b33d",
+    "halo": "#c9708a",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "nath"
+    ]
+   }
+  },
+  "indrajit": {
+   "n": "Indrajit",
+   "role": "Ravana’s eldest son",
+   "names": [
+    "Indrajit"
+   ],
+   "portrait": {
+    "skin": "#6a5a6a",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut",
+    "tilak": "tripundra",
+    "garment": "#3a1a2a",
+    "accent": "#c9a03d",
+    "halo": "#5a3a6a",
+    "item": "bow",
+    "extra": [
+     "fierce",
+     "kundala"
+    ]
+   }
+  },
+  "luvkusha": {
+   "n": "Luv and Kusha",
+   "role": "The twins of Valmiki’s ashram",
+   "names": [
+    "Luv and Kusha"
+   ],
+   "portrait": {
+    "skin": "#3f6fc2",
+    "hair": "#19120d",
+    "crown": "jata",
+    "tilak": "namam",
+    "garment": "#c9772f",
+    "accent": "#e9c27a",
+    "halo": "#f2c56a",
+    "item": "bow",
+    "extra": [
+     "young"
+    ]
+   }
+  },
+  "shiva": {
+   "n": "Shiva",
+   "role": "The great god of Kailasa",
+   "names": [
+    "Shiva"
+   ],
+   "portrait": {
+    "skin": "#7d8fa6",
+    "hair": "#2a2420",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#6a5a3a",
+    "accent": "#d9c9a0",
+    "halo": "#cfe0ea",
+    "item": "trident",
+    "extra": [
+     "moon",
+     "serpent"
+    ]
+   }
+  },
+  "maricha": {
+   "n": "Maricha",
+   "role": "A rakshasa, Tataka’s son",
+   "names": [
+    "Maricha"
+   ],
+   "portrait": {
+    "skin": "#6a6a5a",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "none",
+    "tilak": "none",
+    "garment": "#c9a03d",
+    "accent": "#f6e2b0",
+    "halo": "#e9c56a",
+    "item": "none",
+    "extra": [
+     "fierce"
+    ]
+   }
+  },
+  "bhagiratha": {
+   "n": "Bhagiratha",
+   "role": "The king who brought down Ganga",
+   "names": [
+    "Bhagiratha"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#19120d",
+    "beard": "short",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#e6e0cf",
+    "accent": "#7fc3c9",
+    "halo": "#9fd0dc",
+    "item": "kamandalu"
+   }
+  }
+ },
+ "items": {
+  "shloka": {
+   "n": "The First Shloka",
+   "d": "The verse born of Valmiki’s grief — the first poem.",
+   "i": "scroll",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "mantra": {
+   "n": "Bala–Atibala Mantra",
+   "d": "Vishwamitra’s twin mantras: no hunger, no fatigue.",
+   "i": "mantra",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "astras": {
+   "n": "Vishwamitra’s Astras",
+   "d": "The divine weapons the sage gave you after the yajna.",
+   "i": "arrow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "gangajal": {
+   "n": "Kalash of Ganga",
+   "d": "Water of the river that fell from heaven through Shiva’s hair.",
+   "i": "pot",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "varmala": {
+   "n": "Sita’s Varmala",
+   "d": "The garland Sita placed on you in Janaka’s hall.",
+   "i": "varmala",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "vaishnava": {
+   "n": "Bow of Vishnu",
+   "d": "The bow Parashurama surrendered to you on the road home.",
+   "i": "bow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "valkala": {
+   "n": "Bark Garments",
+   "d": "The clothes of an exile, worn in place of silk.",
+   "i": "tree",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "padukas": {
+   "n": "Rama’s Padukas",
+   "d": "Wooden sandals that ruled Ayodhya for fourteen years.",
+   "i": "padukas",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "quiver": {
+   "n": "Agastya’s Quiver",
+   "d": "Arrows that never run out, gifted by the sage Agastya.",
+   "i": "quiver",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "standard": {
+   "n": "Khara’s Broken Standard",
+   "d": "All that remained of fourteen thousand rakshasas at Janasthana.",
+   "i": "shield",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "feather": {
+   "n": "Jatayu’s Feather",
+   "d": "The last gift of the vulture-king who died defending Sita.",
+   "i": "feather",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "counsel": {
+   "n": "Kabandha’s Counsel",
+   "d": "Freed from his curse, Kabandha told you where to find a friend.",
+   "i": "eye",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "friendship": {
+   "n": "Fire of Friendship",
+   "d": "The sacred fire you and Sugriva circled to seal your alliance.",
+   "i": "flame",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "garland": {
+   "n": "Sugriva’s Garland",
+   "d": "The flower garland that let you tell Sugriva from Vali.",
+   "i": "varmala",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "mudrika": {
+   "n": "Rama’s Mudrika",
+   "d": "Your signet ring, carried south by Hanuman.",
+   "i": "ring",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "lankakey": {
+   "n": "Lankini’s Surrender",
+   "d": "The guardian of Lanka stepped aside — the city is open.",
+   "i": "key",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "chudamani": {
+   "n": "Sita’s Chudamani",
+   "d": "The hair-jewel Sita sent with Hanuman as proof she lived.",
+   "i": "chudamani",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "ember": {
+   "n": "Ember of Lanka",
+   "d": "A coal from the city Hanuman set ablaze.",
+   "i": "flame",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "tilak": {
+   "n": "Vibhishana’s Tilak",
+   "d": "Sea-water you placed on Vibhishana’s brow: king of Lanka, before the war began.",
+   "i": "drop",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "shila": {
+   "n": "Floating Stone",
+   "d": "A stone that floats, carved with the name of Rama.",
+   "i": "shila",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "angada": {
+   "n": "Angada’s Footprint",
+   "d": "No one in Ravana’s court could lift his foot from the floor.",
+   "i": "shield",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "victory": {
+   "n": "Lakshmana’s Arrow",
+   "d": "The arrow that ended Indrajit, conqueror of Indra.",
+   "i": "arrow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "pushpaka": {
+   "n": "Pushpaka Vimana",
+   "d": "The flower-chariot that flies you home to Ayodhya.",
+   "i": "pushpaka",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "crown": {
+   "n": "Crown of the Raghus",
+   "d": "The crown of Ayodhya — and the debt that comes with it.",
+   "i": "crown",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "song": {
+   "n": "The Song of Rama",
+   "d": "Valmiki’s poem, sung by two boys, carried down through every age since.",
+   "i": "book",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "ahalya": {
+   "n": "Ahalya’s Blessing",
+   "d": "Rivals at the swayamvar tire sooner.",
+   "i": "ahalya",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "kevat": {
+   "n": "Kevat’s Oar",
+   "d": "Begin Dandaka with extra food and water.",
+   "i": "kevat",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "shabari": {
+   "n": "Shabari’s Berries",
+   "d": "One extra reroll each turn in the search for Sita.",
+   "i": "shabari",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "mainaka": {
+   "n": "Mainaka’s Rest",
+   "d": "One extra mistake allowed when sneaking through enemy ground.",
+   "i": "tree",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "trijata": {
+   "n": "Trijata’s Dream",
+   "d": "Two extra moves in every investigation.",
+   "i": "eye",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "squirrel": {
+   "n": "Squirrel’s Stripes",
+   "d": "+3 bridge progress every day at the Setu.",
+   "i": "squirrel",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "sanjeevani": {
+   "n": "Sanjeevani Leaf",
+   "d": "One extra armour in the duel with Ravana.",
+   "i": "sanjeevani",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  }
+ },
+ "missions": {
+  "ahalya": {
+   "n": "The Silent Hermitage",
+   "type": "hidden",
+   "reward": {
+    "item": "ahalya"
+   }
+  },
+  "kevat": {
+   "n": "The Boatman’s Price",
+   "type": "hidden",
+   "reward": {
+    "item": "kevat"
+   }
+  },
+  "shabari": {
+   "n": "Shabari’s Directions",
+   "type": "hidden",
+   "reward": {
+    "item": "shabari"
+   }
+  },
+  "mainaka": {
+   "n": "The Mountain in the Sea",
+   "type": "hidden",
+   "reward": {
+    "item": "mainaka"
+   }
+  },
+  "trijata": {
+   "n": "The Dream of Trijata",
+   "type": "hidden",
+   "reward": {
+    "item": "trijata"
+   }
+  },
+  "squirrel": {
+   "n": "Every Grain Counts",
+   "type": "hidden",
+   "reward": {
+    "item": "squirrel"
+   }
+  },
+  "sanjeevani": {
+   "n": "The One True Herb",
+   "type": "hidden",
+   "reward": {
+    "item": "sanjeevani"
+   }
+  },
+  "r0:main": {
+   "n": "The First Verse",
+   "type": "mandatory"
+  },
+  "r1:main": {
+   "n": "The Gurukul Years",
+   "type": "mandatory"
+  },
+  "r2:main": {
+   "n": "Guarding the Yajna",
+   "type": "mandatory"
+  },
+  "r3:main": {
+   "n": "The Descent of Ganga",
+   "type": "mandatory"
+  },
+  "r4:main": {
+   "n": "The Bow of Shiva",
+   "type": "mandatory"
+  },
+  "r5:main": {
+   "n": "Parashurama’s Wrath",
+   "type": "mandatory"
+  },
+  "r6:main": {
+   "n": "The Exile",
+   "type": "mandatory"
+  },
+  "r7:main": {
+   "n": "Chitrakoot",
+   "type": "mandatory"
+  },
+  "r8:main": {
+   "n": "Into Dandaka",
+   "type": "mandatory"
+  },
+  "r9:main": {
+   "n": "Panchavati",
+   "type": "mandatory"
+  },
+  "r10:main": {
+   "n": "The Golden Deer",
+   "type": "mandatory"
+  },
+  "r11:main": {
+   "n": "Kabandha and Shabari",
+   "type": "mandatory"
+  },
+  "r12:main": {
+   "n": "A Friendship of Fire",
+   "type": "mandatory"
+  },
+  "r13:main": {
+   "n": "Vali",
+   "type": "mandatory"
+  },
+  "r14:main": {
+   "n": "The Search",
+   "type": "mandatory"
+  },
+  "r15:main": {
+   "n": "The Leap",
+   "type": "mandatory"
+  },
+  "r16:main": {
+   "n": "The Ashoka Grove",
+   "type": "mandatory"
+  },
+  "r17:main": {
+   "n": "Lanka Burns",
+   "type": "mandatory"
+  },
+  "r18:main": {
+   "n": "Vibhishana",
+   "type": "mandatory"
+  },
+  "r19:main": {
+   "n": "The Bridge",
+   "type": "mandatory"
+  },
+  "r20:main": {
+   "n": "Angada’s Embassy",
+   "type": "mandatory"
+  },
+  "r21:main": {
+   "n": "Indrajit",
+   "type": "mandatory"
+  },
+  "r22:main": {
+   "n": "Ravana",
+   "type": "mandatory"
+  },
+  "r23:main": {
+   "n": "Ram Rajya",
+   "type": "mandatory"
+  },
+  "r24:main": {
+   "n": "Luv and Kusha",
+   "type": "mandatory"
+  }
+ },
+ "endings": {
+  "burden": {
+   "n": "The King’s Burden",
+   "d": "The ending told in Valmiki’s Uttara Kanda.",
+   "canon": true,
+   "categories": [
+    "canonical",
+    "tragic"
+   ],
+   "secret": false
+  },
+  "husband": {
+   "n": "Where You Are, Ayodhya Is",
+   "d": "A path the epic did not take.",
+   "canon": false,
+   "categories": [
+    "alternate",
+    "positive"
+   ],
+   "secret": false
+  },
+  "voice": {
+   "n": "Sita’s Own Voice",
+   "d": "A path the epic did not take.",
+   "canon": false,
+   "categories": [
+    "alternate",
+    "positive"
+   ],
+   "secret": false
+  }
+ },
+ "acts": [
+  {
+   "id": "ramayana-act1",
+   "n": "Bāla Kāṇḍa",
+   "chapters": [
+    "r0",
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5"
+   ]
+  },
+  {
+   "id": "ramayana-act2",
+   "n": "Ayodhyā Kāṇḍa",
+   "chapters": [
+    "r6",
+    "r7"
+   ]
+  },
+  {
+   "id": "ramayana-act3",
+   "n": "Araṇya Kāṇḍa",
+   "chapters": [
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ]
+  },
+  {
+   "id": "ramayana-act4",
+   "n": "Kiṣkindhā Kāṇḍa",
+   "chapters": [
+    "r12",
+    "r13",
+    "r14"
+   ]
+  },
+  {
+   "id": "ramayana-act5",
+   "n": "Sundara Kāṇḍa",
+   "chapters": [
+    "r15",
+    "r16",
+    "r17"
+   ]
+  },
+  {
+   "id": "ramayana-act6",
+   "n": "Yuddha Kāṇḍa",
+   "chapters": [
+    "r18",
+    "r19",
+    "r20",
+    "r21",
+    "r22"
+   ]
+  },
+  {
+   "id": "ramayana-act7",
+   "n": "Uttara Kāṇḍa",
+   "chapters": [
+    "r23",
+    "r24"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "r0",
+   "act": "ramayana-act1",
+   "title": "The First Verse",
+   "genre": "Memory & Mantra",
+   "pov": {
+    "label": "Valmiki",
+    "chars": [
+     "valmiki"
+    ]
+   },
+   "key": "shloka",
+   "scene": "tamasa",
+   "intro": "Before the story, the storyteller. A sage, a hunter’s arrow, and grief that becomes poetry.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Valmiki",
+     "char": "valmiki",
+     "text": "The sage Narada has come to your hermitage by the Tamasa. You ask him: “Is there anyone in this world who is virtuous, mighty, truthful, grateful, steadfast — whom even the gods fear when he is angered?”",
+     "next": "b"
+    },
+    "b": {
+     "who": "Narada",
+     "char": "narada",
+     "text": "“There is one. Born in the line of Ikshvaku, his name is Rama.” And Narada tells you the whole of his life, in brief, before he leaves.",
+     "next": "c"
+    },
+    "c": {
+     "label": "The krauncha birds",
+     "text": "At the river, two krauncha birds are mating in a tree. A hunter’s arrow strikes the male. He falls, bleeding; his mate circles him, crying.",
+     "choices": [
+      {
+       "t": "Turn on the hunter in fury.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "cursed",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Kneel by the fallen bird.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "Words leave you that you did not plan — grief shaped into perfect metre: “Mā niṣāda…” — “O hunter, may you find no rest for endless years.” You stare at your own words. They have rhythm. They have form. Something new has entered the world.",
+     "next": "g"
+    },
+    "g": {
+     "game": "simon",
+     "cfg": {
+      "title": "The First Shloka",
+      "rule": "The verse is still ringing in you. Hold its syllables in the order they return — each time, the line grows.",
+      "tokens": [
+       "मा",
+       "नि",
+       "षा",
+       "द",
+       "प्र",
+       "ति"
+      ],
+      "len": 5
+     },
+     "win": "e",
+     "mission": "r0:main"
+    },
+    "e": {
+     "who": "Brahma",
+     "text": "The Creator himself appears in your hut. “This metre was born of my will, Valmiki. Use it. Tell the story of Rama, and as long as mountains stand and rivers flow, it will be told.”",
+     "next": "f"
+    },
+    "f": {
+     "text": "You close your eyes. The whole story rises before you like a river seen from a height. You begin at the beginning — with a king who had no sons.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r1",
+   "act": "ramayana-act1",
+   "title": "The Gurukul Years",
+   "genre": "Life Simulation",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "mantra",
+   "scene": "gurukul",
+   "intro": "Four princes, one guru, eight seasons. Become the prince the world will need.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Ayodhya, city of the Ikshvakus. King Dasharatha has no heir — until the sage Rishyashringa performs the Putrakameshti sacrifice and a radiant being rises from the fire with a bowl of payasam. The three queens share it. Kaushalya bears Rama; Kaikeyi, Bharata; Sumitra, the twins Lakshmana and Shatrughna.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Vasishtha",
+     "char": "vasishtha",
+     "label": "First day at the gurukul",
+     "text": "Rama. The gurukul opens at dawn. A prince is not born — he is made. How will you begin?",
+     "choices": [
+      {
+       "t": "Bow to your guru and wait to be taught.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Ask why a prince must learn at all.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "curious",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Take Lakshmana’s hand. “We learn together.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "who": "Vasishtha",
+     "char": "vasishtha",
+     "text": "He smiles. “Because a crown is not a gift, Rama. It is a debt — owed to every person beneath it. Learn, so that you can pay.”",
+     "next": "c"
+    },
+    "c": {
+     "text": "Eight seasons lie ahead under Vasishtha’s eye. At their end, a sage will come to measure you.",
+     "next": "g"
+    },
+    "g": {
+     "game": "lifesim",
+     "cfg": {
+      "title": "Eight Seasons at the Gurukul",
+      "rule": "Choose two pursuits each season. Energy runs out — rest wisely. Vishwamitra will test you at the end.",
+      "unit": "Season",
+      "turns": 8,
+      "picks": 2,
+      "energy": true,
+      "stats": {
+       "skill": "Archery",
+       "wisdom": "Wisdom",
+       "virtue": "Virtue",
+       "bond": "Brotherhood"
+      },
+      "need": {
+       "skill": 8,
+       "wisdom": 7,
+       "virtue": 6
+      },
+      "acts": [
+       {
+        "n": "Archery at the range",
+        "fx": {
+         "skill": 2,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Study the Vedas",
+        "fx": {
+         "wisdom": 2,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Serve the ashram",
+        "fx": {
+         "virtue": 2,
+         "energy": -1
+        }
+       },
+       {
+        "n": "Play with your brothers",
+        "fx": {
+         "bond": 2,
+         "energy": 1
+        }
+       },
+       {
+        "n": "Meditate by the Sarayu",
+        "fx": {
+         "energy": 3,
+         "wisdom": 1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "Lakshmana has snapped Bharata’s favourite bow. Both stand fuming.",
+        "a": [
+         {
+          "n": "Make peace between them",
+          "fx": {
+           "bond": 1,
+           "virtue": 1
+          }
+         },
+         {
+          "n": "Let them settle it in a wrestling bout",
+          "fx": {
+           "skill": 1,
+           "bond": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "A deer with an arrow in its flank limps into the ashram.",
+        "a": [
+         {
+          "n": "Tend its wound through the night",
+          "fx": {
+           "virtue": 2,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Find the hunter and teach him restraint",
+          "fx": {
+           "wisdom": 1,
+           "virtue": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Vasishtha asks: “What is heavier than the earth?”",
+        "a": [
+         {
+          "n": "“A mother’s love.”",
+          "fx": {
+           "wisdom": 2
+          }
+         },
+         {
+          "n": "“A promise.”",
+          "fx": {
+           "wisdom": 1,
+           "virtue": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "A poor Brahmin waits at the gate, unfed since dawn.",
+        "a": [
+         {
+          "n": "Give him your own meal",
+          "fx": {
+           "virtue": 2,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Lead him to the kitchens",
+          "fx": {
+           "virtue": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "A storm floods the archery range.",
+        "a": [
+         {
+          "n": "Practise in the rain anyway",
+          "fx": {
+           "skill": 2,
+           "energy": -2
+          }
+         },
+         {
+          "n": "Help rebuild the cowsheds",
+          "fx": {
+           "virtue": 1,
+           "bond": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Shatrughna is homesick for the palace.",
+        "a": [
+         {
+          "n": "Tell him tales of the Ikshvaku kings",
+          "fx": {
+           "bond": 2
+          }
+         },
+         {
+          "n": "Teach him to string a bow",
+          "fx": {
+           "bond": 1,
+           "skill": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "A wandering bard sings of the Sun dynasty.",
+        "a": [
+         {
+          "n": "Listen until dawn",
+          "fx": {
+           "wisdom": 1,
+           "energy": 1
+          }
+         },
+         {
+          "n": "Ask him about distant lands",
+          "fx": {
+           "wisdom": 2,
+           "energy": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "An old archer offers a secret: shoot by sound alone.",
+        "a": [
+         {
+          "n": "Train blindfolded for days",
+          "fx": {
+           "skill": 2,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Politely decline — the Vedas wait",
+          "fx": {
+           "wisdom": 1
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "Vishwamitra watches you string a bow, recite, and serve. At last he nods. “This one.”",
+      "fail": "Vishwamitra shakes his head. “Not yet.” The seasons turn again.",
+      "bonus": [
+       {
+        "stat": "bond",
+        "min": 8,
+        "fx": {
+         "lakshmana": 1
+        }
+       }
+      ]
+     },
+     "win": "d",
+     "mission": "r1:main"
+    },
+    "d": {
+     "text": "One morning the sage Vishwamitra stands in Dasharatha’s court, eyes like banked fire. “Give me Rama,” he says. “Rakshasas defile my sacrifice. Only he can guard it.”",
+     "next": "e"
+    },
+    "e": {
+     "who": "Dasharatha",
+     "char": "dasharatha",
+     "label": "Vishwamitra’s demand",
+     "text": "“He is barely sixteen! Take my armies — take me — but not my son.” The sage’s face darkens. The whole court holds its breath.",
+     "timed": 10,
+     "def": 2,
+     "choices": [
+      {
+       "t": "Step forward. “Father, I will go.”",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Look to Vasishtha for counsel.",
+       "to": "e2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "counsel",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Stay silent. It is the king’s word to give.",
+       "to": "e3"
+      }
+     ]
+    },
+    "e2": {
+     "who": "Vasishtha",
+     "char": "vasishtha",
+     "text": "Your guru rises. “Majesty, a promise to a sage cannot be broken, and no harm can touch Rama under Vishwamitra’s hand.” Slowly, the king nods.",
+     "next": "f"
+    },
+    "e3": {
+     "text": "The silence stretches. Vishwamitra turns to leave in fury, until Vasishtha talks the king round. You will go — but you have learned how heavy a silence can be.",
+     "next": "f"
+    },
+    "f": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "text": "Lakshmana is already at your side, bow strung. On the banks of the Sarayu the sage halts. “Take water in your palm, Rama. Receive Bala and Atibala — no hunger, no weariness shall touch you.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r2",
+   "act": "ramayana-act1",
+   "title": "Guarding the Yajna",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "astras",
+   "scene": "gurukul",
+   "intro": "A yakshini in a dead forest, and six nights of a sacrifice that rakshasas have sworn to foul.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The Tataka forest. Trees lie uprooted; no bird sings. With a roar the yakshini Tataka descends, hurling boulders.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "label": "Tataka",
+     "text": "“Strike, Rama! She has devoured every soul in this land.”",
+     "timed": 8,
+     "def": 0,
+     "choices": [
+      {
+       "t": "Loose the arrow.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "swift",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Hesitate. “She is a woman, Gurudev.”",
+       "to": "b2"
+      }
+     ]
+    },
+    "b2": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "text": "“A protector who hesitates condemns the innocent. Dharma guards the many — strike!” The arrow flies. Tataka falls, and the forest breathes again.",
+     "next": "c"
+    },
+    "c": {
+     "text": "At Siddhashrama, Vishwamitra begins a six-day sacrifice in silence. You and Lakshmana guard it without sleeping. On the sixth day the sky darkens: Tataka’s sons, Maricha and Subahu, dive out of the clouds with a horde, raining blood and bones on the altar.",
+     "next": "c2"
+    },
+    "c2": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "The sixth night",
+     "text": "“There are too many of them, brother! Which first?”",
+     "choices": [
+      {
+       "t": "“Maricha. Drive him off — not kill. Then Subahu.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "spareMaricha",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "“Every last one of them.”",
+       "to": "g"
+      }
+     ]
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "Six Nights of the Yajna",
+      "rule": "The rakshasas wheel across the sky above the altar.",
+      "target": "Maricha and Subahu circle the fire — strike as they cross the glow.",
+      "pattern": "circle",
+      "arrows": 7,
+      "need": 4,
+      "speed": 1,
+      "zone": 0.16,
+      "hitMsgs": [
+       "The Manava astra hurls Maricha a hundred yojanas into the sea!",
+       "The Agneyastra finds Subahu — he falls in flames.",
+       "The horde scatters from the altar."
+      ]
+     },
+     "win": "d",
+     "mission": "r2:main"
+    },
+    "d": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "text": "The sacrifice is complete. The sage’s eyes are wet. “Rama — take these.” One by one he gives you the divine astras: weapons of fire, of wind, of illusion, of the gods themselves.",
+     "alt": [
+      {
+       "if": {
+        "flag": "spareMaricha"
+       },
+       "text": "The sacrifice is complete. Far away, Maricha drags himself out of the sea, shaking — he will remember the prince who let him live. Vishwamitra’s eyes are wet. “Rama — take these.” One by one he gives you the divine astras."
+      }
+     ],
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r3",
+   "act": "ramayana-act1",
+   "title": "The Descent of Ganga",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Bhagiratha (in Vishwamitra’s tale)",
+    "chars": [
+     "bhagiratha"
+    ]
+   },
+   "key": "gangajal",
+   "scene": "ganga",
+   "intro": "On the road to Mithila, Vishwamitra tells a story inside the story: how a river fell from heaven.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "text": "“Long ago, your ancestor King Sagara had sixty thousand sons. They dug up the whole earth hunting a lost sacrificial horse, and found it beside the sage Kapila. They insulted him — and his gaze burned them all to ash.”",
+     "next": "b"
+    },
+    "b": {
+     "who": "Vishwamitra",
+     "char": "vishwamitra",
+     "text": "“Only Ganga, the river of heaven, could cleanse their ashes. Generations failed. Then came Bhagiratha, who stood on one foot for a thousand years until Ganga agreed to fall. But her torrent would have shattered the earth.” Now you are Bhagiratha.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Shiva",
+     "char": "shiva",
+     "label": "Bhagiratha’s second penance",
+     "text": "You pray to Shiva on Mount Kailasa. He agrees to catch her in his matted hair. Ganga, proud, decides to sweep Shiva himself down to the underworld — and he simply closes his locks around her. She is lost in his hair for years.",
+     "choices": [
+      {
+       "t": "Pray again, patiently, until Shiva releases her.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Beg Ganga to humble herself.",
+       "to": "g"
+      }
+     ]
+    },
+    "g": {
+     "game": "rings",
+     "cfg": {
+      "title": "The Locks of Shiva",
+      "rule": "Ganga is coiled in Shiva’s jata. Open a channel through every coil so she can flow down to earth.",
+      "rings": 5,
+      "slack": 6,
+      "centre": "गं",
+      "ringNames": [
+       "First coil",
+       "Second coil",
+       "Third coil",
+       "Fourth coil",
+       "Fifth coil"
+      ]
+     },
+     "win": "d",
+     "mission": "r3:main"
+    },
+    "d": {
+     "text": "Shiva lets a single stream free. Ganga follows Bhagiratha’s chariot across the land, over the ashes of the sixty thousand — and they rise to heaven. That is why, Vishwamitra says, she is called Bhagirathi.",
+     "next": "e"
+    },
+    "e": {
+     "label": "The silent hermitage",
+     "text": "Back in your own story, beyond Vishala, stands a hermitage silent as stone. Grass grows over its threshold. Even the wind seems to hold its breath here.",
+     "choices": [
+      {
+       "t": "Step into the silent hermitage.",
+       "to": "h"
+      },
+      {
+       "t": "Keep walking toward Mithila.",
+       "to": "f"
+      }
+     ]
+    },
+    "h": {
+     "game": "simon",
+     "cfg": {
+      "title": "The Stone’s Mantra",
+      "rule": "A stone in the courtyard hums. Repeat the syllables in the order they glow — each round adds one more.",
+      "tokens": [
+       "ॐ",
+       "रा",
+       "म",
+       "सी",
+       "ता",
+       "ह"
+      ],
+      "len": 5
+     },
+     "win": "h2",
+     "lose": "h3",
+     "mission": "ahalya",
+     "onWin": [
+      {
+       "op": "item",
+       "id": "ahalya",
+       "add": 1
+      },
+      {
+       "op": "mission",
+       "id": "ahalya",
+       "status": "complete"
+      }
+     ]
+    },
+    "h2": {
+     "who": "Ahalya",
+     "char": "ahalya",
+     "text": "Your foot brushes the stone — and it softens into a woman. Ahalya, wife of the sage Gautama, cursed to stillness for an age, rises. “Blessed is the dust of your feet. Go. My blessing walks with you.”",
+     "next": "f"
+    },
+    "h3": {
+     "text": "The humming fades. Whatever waits here will keep waiting.",
+     "next": "f"
+    },
+    "f": {
+     "text": "You fill a small pot at the river’s edge. Mithila is a day away.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r4",
+   "act": "ramayana-act1",
+   "title": "The Bow of Shiva",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "varmala",
+   "scene": "mithila",
+   "intro": "A bow no king can lift. A princess found in a furrow. And a rival from beyond the sea.",
+   "start": "d",
+   "stages": {
+    "d": {
+     "text": "Mithila. King Janaka found his daughter as a baby in the furrow of a ploughed field — the earth’s own child — and named her Sita. In his hall lies Pinaka, the bow of Shiva, on a cart that five thousand men once dragged. Whoever strings it wins her hand.",
+     "next": "d2"
+    },
+    "d2": {
+     "label": "The garden",
+     "text": "At dawn, gathering flowers for Vishwamitra’s worship, you see a young woman in Janaka’s garden. For a moment neither of you moves.",
+     "choices": [
+      {
+       "t": "Bow, and walk on.",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Hold her gaze a moment longer.",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "e": {
+     "label": "Before the bow",
+     "text": "Kings have come from every corner of the earth. Among them a towering king from beyond the sea watches with burning pride: Ravana of Lanka.",
+     "choices": [
+      {
+       "t": "Fold your hands before the bow and honour Shiva.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Seek Vishwamitra’s leave before you rise.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "humble",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Meet Ravana’s gaze and hold it.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "ravanaGaze",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "pipes",
+     "cfg": {
+      "title": "Stringing Pinaka",
+      "rule": "Rotate the stones to channel your strength from the left edge to the bow on the right. Finish before Ravana strings it first.",
+      "rounds": [
+       {
+        "n": 5,
+        "t": 70
+       },
+       {
+        "n": 6,
+        "t": 95
+       }
+      ],
+      "rival": "Ravana of Lanka",
+      "others": [
+       "Bana of the Asuras",
+       "King of Kalinga"
+      ],
+      "src": "star",
+      "dst": "bow",
+      "near": "Ravana bends the bow before you…",
+      "winText": "Pinaka bends to you!",
+      "boost": [
+       {
+        "relic": "ahalya",
+        "slow": 0.3
+       }
+      ],
+      "fastIf": "f:ravanaGaze"
+     },
+     "win": "f",
+     "mission": "r4:main"
+    },
+    "f": {
+     "label": "The garland",
+     "text": "You draw the string — and the great bow snaps with a sound like the end of an age. Silence. Then Sita walks forward, a garland of flowers in her hands.",
+     "choices": [
+      {
+       "t": "Bow your head to receive it.",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Meet her eyes.",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r5",
+   "act": "ramayana-act1",
+   "title": "Parashurama’s Wrath",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "vaishnava",
+   "scene": "mithila",
+   "intro": "A wedding party on the road home — and the warrior-sage who destroyed the kshatriyas twenty-one times, furious that Shiva’s bow is broken.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Four weddings in one day: you and Sita, Lakshmana and Urmila, Bharata and Mandavi, Shatrughna and Shrutakirti. On the road back to Ayodhya the sky turns dark, the birds cry, and a figure with a battle-axe blocks the road: Parashurama.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Parashurama",
+     "char": "parashurama",
+     "text": "“You broke my master Shiva’s bow? Then string this one — the bow of Vishnu. If you cannot, I will fight you here.” Dasharatha begs him for mercy. He does not even look at the king.",
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "Calming Parashurama",
+      "rule": "Read the sage’s mood and answer it. Bring his wrath to nothing before it breaks loose on your family.",
+      "target": "Parashurama",
+      "meters": [
+       "His wrath",
+       "Danger to the wedding party"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 35
+      },
+      "turns": 7,
+      "tells": {
+       "rage": [
+        "He raises the axe; the ground cracks beneath it.",
+        "“Twenty-one times I emptied the earth of kshatriyas!”",
+        "His eyes blaze like a forest fire."
+       ],
+       "pride": [
+        "“No one touches Shiva’s bow and lives unchallenged.”",
+        "He laughs at your youth.",
+        "“Do you know who stands before you, boy?”"
+       ],
+       "grief": [
+        "His voice catches on the word “Shiva”, his guru.",
+        "He looks at the broken pieces of the bow you carry, as if at a dead friend.",
+        "For a moment the axe droops."
+       ],
+       "doubt": [
+        "He studies your face, frowning, as if trying to remember something.",
+        "“Your eyes… where have I seen them?”",
+        "His hand trembles on the bow of Vishnu."
+       ]
+      },
+      "moodNames": {
+       "rage": "Rage",
+       "pride": "Pride",
+       "grief": "Grief",
+       "doubt": "Doubt"
+      },
+      "approaches": [
+       {
+        "id": "bow",
+        "n": "Bow to him as a brahmin and a sage",
+        "s": "Humility"
+       },
+       {
+        "id": "string",
+        "n": "Take Vishnu’s bow and string it",
+        "s": "Strength"
+       },
+       {
+        "id": "dharma",
+        "n": "Speak of the dharma of mercy",
+        "s": "Reason"
+       },
+       {
+        "id": "still",
+        "n": "Stand perfectly still and silent",
+        "s": "Calm"
+       }
+      ],
+      "eff": {
+       "rage": {
+        "still": 2,
+        "bow": 1,
+        "dharma": 0,
+        "string": 0
+       },
+       "pride": {
+        "bow": 2,
+        "still": 1,
+        "dharma": 1,
+        "string": 0
+       },
+       "grief": {
+        "dharma": 2,
+        "bow": 1,
+        "still": 1,
+        "string": 0
+       },
+       "doubt": {
+        "string": 2,
+        "still": 1,
+        "bow": 1,
+        "dharma": 0
+       }
+      },
+      "winText": "You string the bow of Vishnu as if it were a reed, and fit an arrow. Parashurama’s face changes. “I know you now.” He bows his head.",
+      "loseText": "The sage’s wrath does not break. Vasishtha steps between you to buy time — you must try again.",
+      "breakText": "Parashurama’s axe falls on a chariot, splintering it. The wedding party scatters. You must begin again."
+     },
+     "win": "c",
+     "mission": "r5:main"
+    },
+    "c": {
+     "who": "Parashurama",
+     "char": "parashurama",
+     "label": "The arrow",
+     "text": "“An arrow of Vishnu, once drawn, cannot be wasted. Take my merit — or take my power to travel the worlds. I leave the choice to you, Rama.”",
+     "choices": [
+      {
+       "t": "Strike down the merit of his austerities.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "meritTaken",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Close only the paths of his travel, and leave him his merit.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "Parashurama walks away to Mount Mahendra, his anger spent. You keep the bow of Vishnu. Sita, beside you, has not let go of your arm the whole time.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r6",
+   "act": "ramayana-act2",
+   "title": "The Exile",
+   "genre": "Survival",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "valkala",
+   "scene": "ayodhya",
+   "intro": "A coronation becomes an exile. Then the whole city tries to follow you into the forest — and you must slip away in the night.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Twelve happy years pass. Dasharatha announces your coronation. Lamps line every roof. But in Queen Kaikeyi’s chamber the maid Manthara whispers — and Kaikeyi remembers two boons Dasharatha once swore to her on a battlefield.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Kaikeyi",
+     "char": "kaikeyi",
+     "label": "Kaikeyi’s boons",
+     "text": "“Bharata will be crowned. And you, Rama, will live in the forest for fourteen years, in bark and matted hair. Your father cannot say it. So I do.”",
+     "timed": 10,
+     "def": 2,
+     "choices": [
+      {
+       "t": "“If it is my father’s word, it is already done.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Ask to hear it from your father’s own lips.",
+       "to": "b2"
+      },
+      {
+       "t": "Feel the injustice burn. Say nothing.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "swallowed",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "who": "Dasharatha",
+     "char": "dasharatha",
+     "text": "The king cannot speak. He only weeps, his face turned to the wall. That is answer enough. You touch his feet.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "Lakshmana’s rage",
+     "text": "Lakshmana’s bow is in his hand, his face white with rage. “Brother, say one word and I will set this right — against anyone.”",
+     "choices": [
+      {
+       "t": "Calm him. “Anger serves no one, Lakshmana.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Let him rage. He speaks your own heart.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 2
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": -1
+        },
+        {
+         "op": "flag",
+         "id": "rage",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "who": "Sita",
+     "char": "sita",
+     "label": "Sita’s choice",
+     "text": "Sita is already untying her jewels. “Where you are, Ayodhya is. Do not tell me to stay.”",
+     "alt": [
+      {
+       "if": {
+        "flag": "swallowed"
+       },
+       "text": "Sita has seen what you swallowed. She takes your hand. “Whatever you carry, I carry. Where you are, Ayodhya is.”"
+      }
+     ],
+     "choices": [
+      {
+       "t": "Warn her of the forest’s dangers.",
+       "to": "d2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Take her hand.",
+       "to": "d3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "d2": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "“Then the dangers will meet both of us.” There is no arguing with her.",
+     "next": "d3"
+    },
+    "d3": {
+     "who": "Urmila",
+     "char": "urmila",
+     "text": "Lakshmana goes too. His wife Urmila does not ask to follow; she asks only that he guard you both and not look back. She will wait fourteen years. You change into bark garments in the palace hall, and Kaushalya does not stop weeping.",
+     "next": "e"
+    },
+    "e": {
+     "text": "The whole city follows your chariot. By night, on the banks of the Tamasa, thousands of citizens sleep around you, determined not to let you go. If they wake, they will follow you into the forest and die there.",
+     "next": "g"
+    },
+    "g": {
+     "game": "stealth",
+     "cfg": {
+      "title": "Leaving the Tamasa",
+      "rule": "Lead the way through the sleeping crowd to Sumantra’s waiting chariot. The restless sleepers turn over and the night-watchmen walk their rounds.",
+      "exitName": "the chariot",
+      "guardName": "Restless sleeper",
+      "map": [
+       "#########",
+       "#S..~...#",
+       "#.#.~.#.#",
+       "#.......#",
+       "#.#.#.#.#",
+       "#.......E",
+       "#########"
+      ],
+      "guards": [
+       {
+        "r": 3,
+        "c": 1,
+        "m": "EEEEEEWWWWWW"
+       },
+       {
+        "r": 1,
+        "c": 5,
+        "m": "SSSSNNNN"
+       }
+      ],
+      "alerts": 2,
+      "turns": 50,
+      "win": "You reach the chariot. Sumantra drives it a little way toward Ayodhya and back, so the crowd will follow the wrong tracks at dawn.",
+      "lose": "A sleeper wakes and cries out. Half the camp stirs; you settle them, and wait for them to sleep again.",
+      "boost": [
+       {
+        "relic": "mainaka",
+        "alerts": 1
+       }
+      ]
+     },
+     "win": "f",
+     "mission": "r6:main"
+    },
+    "f": {
+     "who": "Kevat",
+     "char": "kevat",
+     "label": "Kevat’s boat",
+     "text": "At the Ganga, the Nishada chief Guha embraces you as a brother. The boatman Kevat folds his arms. “They say the dust of your feet turned a stone into a woman. My boat is all I own, Prabhu. Let me wash your feet first.”",
+     "alt": [
+      {
+       "if": {
+        "item": "ahalya",
+        "min": 1
+       },
+       "text": "At the Ganga, the Nishada chief Guha embraces you as a brother. The boatman Kevat folds his arms. “I heard what happened at Gautama’s hermitage — a stone became a woman! My boat is all I own, Prabhu. Let me wash your feet first.”"
+      }
+     ],
+     "choices": [
+      {
+       "t": "Smile, and let Kevat wash your feet.",
+       "to": "f2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "kevat",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "kevat",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Thank him, but insist on crossing now.",
+       "to": "end"
+      }
+     ]
+    },
+    "f2": {
+     "who": "Kevat",
+     "char": "kevat",
+     "text": "He washes your feet with Ganga water, laughing and weeping at once. When Sita offers her ring as fare, he refuses. “We are both boatmen, Prabhu. I carry people across rivers; you carry them across this world.” He presses dried fruit and water-skins on Lakshmana.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r7",
+   "act": "ramayana-act2",
+   "title": "Chitrakoot",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "padukas",
+   "scene": "dandaka",
+   "intro": "A king dies of an old curse. A brother comes barefoot to bring you home — and you must convince him to go back alone.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Dasharatha",
+     "char": "dasharatha",
+     "text": "In Ayodhya, Dasharatha lies dying. He tells Kaushalya the secret he has carried all his life: as a young prince, hunting by sound in the dark, he shot what he thought was an elephant drinking — and killed Shravana, a boy fetching water for his blind parents. The old father cursed him: “You too will die grieving for your son.”",
+     "next": "b"
+    },
+    "b": {
+     "text": "The king dies with your name on his lips. Bharata, called home from his uncle’s kingdom, learns everything at once. He refuses the throne, turns away his own mother, and sets out for the forest with the whole court behind him.",
+     "next": "f"
+    },
+    "f": {
+     "text": "At Chitrakoot, dust rises on the horizon — an army. At its head, barefoot, walks Bharata.",
+     "next": "f1"
+    },
+    "f1": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "Bharata approaches",
+     "text": "“He comes with an army to finish us! Let me string the bows.”",
+     "timed": 9,
+     "def": 1,
+     "choices": [
+      {
+       "t": "“Bharata would never.” Go out to meet him.",
+       "to": "h",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "bharata",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Let Lakshmana ready the bows — just in case.",
+       "to": "h",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "bharata",
+         "add": -1
+        },
+        {
+         "op": "flag",
+         "id": "bowsDrawn",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "h": {
+     "who": "Bharata",
+     "char": "bharata",
+     "text": "Bharata falls at your feet. “I will not wear a crown bought with your exile. Come home, brother. Ayodhya is a corpse without you.”",
+     "alt": [
+      {
+       "if": {
+        "flag": "bowsDrawn"
+       },
+       "text": "Bharata sees the strung bows and stops, stricken. Then he falls at your feet anyway. “I will not wear a crown bought with your exile. Come home, brother.”"
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "Persuading Bharata",
+      "rule": "Bharata will not leave without you. Read his state from his words and body, then choose your approach. Bring his resolve to zero before his anguish breaks him.",
+      "target": "Bharata",
+      "meters": [
+       "His resolve to take you home",
+       "His anguish"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 30
+      },
+      "turns": 7,
+      "mods": [
+       {
+        "if": "s:bharata>=1",
+        "resolve": -10
+       },
+       {
+        "if": "f:bowsDrawn",
+        "anguish": 15
+       }
+      ],
+      "tells": {
+       "grief": [
+        "Bharata’s eyes are swollen. He holds a fistful of Chitrakoot’s earth as if it were his father’s ashes.",
+        "His voice breaks on the word “father” and does not recover.",
+        "He sits in silence, shoulders shaking without sound."
+       ],
+       "anger": [
+        "His jaw is tight. “My mother — I have no mother.”",
+        "He strikes his own chest. “Shall the throne be the prize of a crime?”",
+        "His hand drifts to his sword hilt, then falls away, ashamed."
+       ],
+       "guilt": [
+        "He cannot meet your eyes. “It was done in my name, brother. In my name.”",
+        "He keeps touching the hem of your bark garment, as if asking forgiveness of the cloth.",
+        "“Every lamp in Ayodhya looks at me and asks what I did.”"
+       ],
+       "devotion": [
+        "He kneels, palms joined, waiting for your word as if for a mantra.",
+        "“Command me. Anything — anything but this.”",
+        "He looks at you the way the ashram deer look at the sunrise."
+       ]
+      },
+      "moodNames": {
+       "grief": "Grief",
+       "guilt": "Guilt",
+       "anger": "Anger",
+       "devotion": "Devotion"
+      },
+      "approaches": [
+       {
+        "id": "duty",
+        "n": "Speak of Father’s word",
+        "s": "Duty"
+       },
+       {
+        "id": "comfort",
+        "n": "Hold him and share his grief",
+        "s": "Compassion"
+       },
+       {
+        "id": "reason",
+        "n": "Tell him the fault is no one’s",
+        "s": "Absolution"
+       },
+       {
+        "id": "elder",
+        "n": "Ask it of him, as your little brother",
+        "s": "Love"
+       }
+      ],
+      "eff": {
+       "grief": {
+        "comfort": 2,
+        "elder": 1,
+        "reason": 1,
+        "duty": 0
+       },
+       "guilt": {
+        "reason": 2,
+        "comfort": 1,
+        "elder": 1,
+        "duty": 0
+       },
+       "anger": {
+        "duty": 2,
+        "reason": 1,
+        "comfort": 1,
+        "elder": 0
+       },
+       "devotion": {
+        "elder": 2,
+        "duty": 1,
+        "comfort": 1,
+        "reason": 0
+       }
+      },
+      "winFx": {
+       "bharata": 1
+      },
+      "winText": "Bharata is quiet for a long time. Then: “If I must go back… I will not go empty-handed.”",
+      "loseText": "Night falls on Chitrakoot with nothing settled.",
+      "breakText": "Bharata breaks down and refuses to eat until you relent. Vasishtha leads him away to rest. You will have to begin again."
+     },
+     "win": "i",
+     "mission": "r7:main"
+    },
+    "i": {
+     "who": "Bharata",
+     "char": "bharata",
+     "text": "“Then give me your padukas. They will sit on the throne, and I will rule as their servant from Nandigram. If you are not home on the first day of the fifteenth year, I will walk into the fire.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r8",
+   "act": "ramayana-act3",
+   "title": "Into Dandaka",
+   "genre": "Survival",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "quiver",
+   "scene": "dandaka",
+   "intro": "Ten days of deep forest. Food, water, nerve — keep all three alive.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "At the hermitage of Atri, the sage’s wife Anasuya — who once turned three gods into infants — gives Sita a divine ointment and garments that will never soil. Then ten years pass among the forest hermitages: Sharabhanga, who climbs into his own fire to reach heaven; Sutikshna, who dances when he sees you.",
+     "next": "b"
+    },
+    "b": {
+     "who": "The sages",
+     "label": "The sages’ plea",
+     "text": "Ascetics gather round you and show you a heap of bleached bones. “These were our brothers. Protect us, son of Raghu.”",
+     "choices": [
+      {
+       "t": "Vow to protect every sage of Dandaka.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "vow",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Promise to defend them if they are attacked.",
+       "to": "d"
+      }
+     ]
+    },
+    "c": {
+     "who": "Sita",
+     "char": "sita",
+     "label": "Sita’s question",
+     "text": "That night Sita speaks softly. “A bow carried into a forest of peace hungers to be used. Must we make enemies of those who have not harmed us?”",
+     "choices": [
+      {
+       "t": "“A kshatriya’s vow is not mine to take back.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "“You are right to ask. I will strike only to protect.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "The sage Agastya’s hermitage lies ten days away through the deep forest. Food is scarce, water scarcer, and the nights belong to rakshasas.",
+     "alt": [
+      {
+       "if": {
+        "item": "kevat",
+        "min": 1
+       },
+       "text": "Ten days of deep forest lie between you and the sage Agastya. Kevat’s parting gifts — dried fruit and water-skins — weigh on Lakshmana’s shoulder. They will matter."
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "survival",
+     "cfg": {
+      "title": "Ten Days in Dandaka",
+      "rule": "Each day Rama and Lakshmana each take one task. Every night eats 2 food and 2 water, and the forest wears on your spirit. Reach day 10 alive.",
+      "days": 10,
+      "actors": [
+       "Rama",
+       "Lakshmana"
+      ],
+      "life": "health",
+      "spirit": "morale",
+      "spiritMsg": "Despair weighs on Sita.",
+      "res": [
+       {
+        "k": "food",
+        "n": "Food",
+        "start": 6
+       },
+       {
+        "k": "water",
+        "n": "Water",
+        "start": 6
+       },
+       {
+        "k": "health",
+        "n": "Health",
+        "start": 10
+       },
+       {
+        "k": "morale",
+        "n": "Spirit",
+        "start": 6
+       }
+      ],
+      "drain": {
+       "food": 2,
+       "water": 2,
+       "morale": 1
+      },
+      "starve": {
+       "food": "Hunger gnaws.",
+       "water": "Thirst cracks your lips."
+      },
+      "acts": [
+       {
+        "id": "forage",
+        "n": "Forage",
+        "d": "+3 food",
+        "fx": {
+         "food": 3
+        },
+        "alt": {
+         "1": {
+          "food": 4
+         }
+        },
+        "altD": "+4 food (Lakshmana)"
+       },
+       {
+        "id": "water",
+        "n": "Fetch water",
+        "d": "+3 water",
+        "fx": {
+         "water": 3
+        }
+       },
+       {
+        "id": "guard",
+        "n": "Guard the camp",
+        "d": "Blunts night attacks",
+        "fx": {},
+        "guard": true
+       },
+       {
+        "id": "tend",
+        "n": "Tend the hermits",
+        "d": "+2 spirit, −1 food",
+        "fx": {
+         "morale": 2,
+         "food": -1
+        }
+       },
+       {
+        "id": "rest",
+        "n": "Rest",
+        "d": "+2 health",
+        "fx": {
+         "health": 2
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "Rakshasas raid the camp.",
+        "fx": {
+         "health": -4
+        },
+        "g": {
+         "health": -1
+        }
+       },
+       {
+        "t": "A storm: water collects, but no one sleeps.",
+        "fx": {
+         "water": 2,
+         "morale": -1,
+         "health": -1
+        }
+       },
+       {
+        "t": "A calm night under bright stars.",
+        "fx": {
+         "morale": 1
+        }
+       },
+       {
+        "t": "The hermits leave a gift of roots and fruit.",
+        "fx": {
+         "food": 2
+        }
+       },
+       {
+        "t": "The stream runs dry.",
+        "fx": {
+         "water": -2
+        }
+       },
+       {
+        "t": "Sita finds wild jasmine and weaves it through the hut.",
+        "fx": {
+         "morale": 2
+        }
+       },
+       {
+        "t": "Something circles the camp but does not strike.",
+        "fx": {
+         "morale": -1
+        },
+        "g": {}
+       }
+      ],
+      "fixed": {
+       "3": {
+        "t": "Viradha, a giant rakshasa, seizes Sita in the dark! You bury him alive, as his curse demands.",
+        "fx": {
+         "health": -6
+        },
+        "g": {
+         "health": -2
+        }
+       }
+      },
+      "boost": [
+       {
+        "relic": "kevat",
+        "res": {
+         "food": 2,
+         "water": 2
+        }
+       }
+      ],
+      "win": "On the tenth evening you see smoke rising from a hermitage on the hill — Agastya’s.",
+      "lose": "Dandaka has beaten you this time. Lakshmana carries you back to the last hermitage to recover."
+     },
+     "win": "e",
+     "mission": "r8:main"
+    },
+    "e": {
+     "who": "Agastya",
+     "char": "agastya",
+     "text": "The great sage — who once drank the ocean dry — embraces you. “You have crossed Dandaka. Take the bow of Vishnu’s maker, these quivers that never empty, this sword of gold. Then go to Panchavati, by the Godavari.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r9",
+   "act": "ramayana-act3",
+   "title": "Panchavati",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "standard",
+   "scene": "panchavati",
+   "intro": "A home among five banyans — until Ravana’s sister arrives, and fourteen thousand rakshasas follow.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Panchavati, by the Godavari. On the way, you met Jatayu, the old vulture-king, your father’s friend, who swore to watch over Sita. Lakshmana builds a hut of leaves; Sita plants flowers. For a while the forest is home. Then a rakshasi appears, beautiful by sorcery: Surpanakha, sister of Ravana. She desires you.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Surpanakha",
+     "char": "surpanakha",
+     "label": "Surpanakha",
+     "text": "“Leave that pale woman. Take me — I am a queen among rakshasas.”",
+     "choices": [
+      {
+       "t": "Tell her gently that you are married.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Jest, and send her to Lakshmana.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "jest",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "text": "Spurned, Surpanakha lunges at Sita. Lakshmana’s sword flashes, and she flees, wounded and howling, to her brother Khara at Janasthana.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "Khara’s army",
+     "text": "The horizon fills: fourteen thousand rakshasas under Khara, Dushana and three-headed Trishira. “Let me stand with you, brother!”",
+     "choices": [
+      {
+       "t": "“Take Sita to the cave and guard her. I will face them alone.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "“Stand beside me.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "together",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "The Battle of Janasthana",
+      "rule": "Khara’s generals hurl weapon after weapon. Answer each with its counter before time runs out.",
+      "need": 6,
+      "armour": 3,
+      "time": 7,
+      "hits": [
+       "A true answer — an opening!",
+       "Your counter meets it in mid-air. The sky rings.",
+       "Dust and fire — and you are still standing."
+      ],
+      "intro": "The rakshasa host thunders across the clearing. One man and one bow stand before them.",
+      "startBtn": "Draw the bow",
+      "attacks": [
+       {
+        "n": "Dushana’s spear-rain",
+        "d": "A thousand spears blot out the sun.",
+        "c": "net"
+       },
+       {
+        "n": "Trishira’s three-headed roar",
+        "d": "Three mouths breathe fire at once.",
+        "c": "water"
+       },
+       {
+        "n": "The chariot charge",
+        "d": "A hundred chariots wheel toward you.",
+        "c": "wind"
+       },
+       {
+        "n": "Khara’s maces",
+        "d": "Iron maces whirl down from every side.",
+        "c": "shield"
+       }
+      ],
+      "counters": [
+       {
+        "id": "net",
+        "n": "A net of arrows",
+        "d": "Shatter missiles in the air"
+       },
+       {
+        "id": "water",
+        "n": "Varunastra",
+        "d": "The weapon of water"
+       },
+       {
+        "id": "wind",
+        "n": "Vayavyastra",
+        "d": "The weapon of wind"
+       },
+       {
+        "id": "shield",
+        "n": "A wall of arrows",
+        "d": "A shield woven from shafts"
+       }
+      ],
+      "finale": {
+       "btn": "Loose the arrow of Indra at Khara",
+       "text": "In one and a half hours, fourteen thousand have fallen. Only Khara remains."
+      },
+      "lose": "The host overwhelms you. You fall back to the cave to recover and strike again."
+     },
+     "win": "d",
+     "mission": "r9:main"
+    },
+    "d": {
+     "text": "Khara falls. Of the army, one rakshasa, Akampana, escapes — to Lanka. And Surpanakha, wounded, throws herself before her brother Ravana, describing Sita’s beauty until Ravana can think of nothing else.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r10",
+   "act": "ramayana-act3",
+   "title": "The Golden Deer",
+   "genre": "Mystery & Investigation",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "feather",
+   "scene": "panchavati",
+   "intro": "A deer of gold. A cry in your own voice. An empty hut — read the clues before they fade.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Maricha",
+     "char": "maricha",
+     "text": "In a hermitage by the sea, Maricha — the rakshasa you once hurled a hundred yojanas — begs Ravana: “Do not go near that man. I have seen him. Every tree looks like Rama to me now.” Ravana tells him to choose: die by Rama’s hand later, or by Ravana’s now.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Sita",
+     "char": "sita",
+     "label": "The golden deer",
+     "text": "One morning a deer of gold, dappled with silver, steps from the trees. Sita’s face lights up. “My lord — will you bring it for me?”",
+     "timed": 8,
+     "def": 0,
+     "choices": [
+      {
+       "t": "Take your bow and chase the deer.",
+       "to": "d"
+      },
+      {
+       "t": "Heed Lakshmana: “No deer is made of gold.”",
+       "to": "c2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": -1
+        }
+       ]
+      }
+     ]
+    },
+    "c2": {
+     "text": "You hesitate. Sita turns away, hurt — and the hurt is worse than any warning. In the end you take up your bow anyway. Some paths cannot be refused.",
+     "next": "d"
+    },
+    "d": {
+     "text": "Your arrow strikes. The deer becomes the rakshasa Maricha — and with his last breath he cries out in your voice: “Ha Sita! Ha Lakshmana!”",
+     "alt": [
+      {
+       "if": {
+        "flag": "spareMaricha"
+       },
+       "text": "Your arrow strikes. The deer becomes Maricha — the one you spared long ago. He looks at you almost with relief, and with his last breath he cries out in your voice: “Ha Sita! Ha Lakshmana!”"
+      }
+     ],
+     "next": "e"
+    },
+    "e": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "Lakshmana’s failure",
+     "text": "You run back. Lakshmana meets you on the path, ashen. “She heard your voice. She commanded me to go — she said cruel things — I drew a line and left her—”",
+     "choices": [
+      {
+       "t": "Grip his shoulder. “Run. Together.”",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "“You left her alone!”",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": -1
+        },
+        {
+         "op": "flag",
+         "id": "blame",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "f": {
+     "text": "The hut is empty. The flowers she planted are trampled. Somewhere in this clearing is the truth of what happened. Read it before it fades.",
+     "next": "g"
+    },
+    "g": {
+     "game": "investigate",
+     "cfg": {
+      "title": "The Empty Hut",
+      "rule": "Examine the clearing.",
+      "time": 6,
+      "bg": {
+       "sky": "#3d6a54",
+       "ground": "#2c4b3a",
+       "dark": "#1f3a2b"
+      },
+      "boost": [
+       {
+        "relic": "trijata",
+        "time": 2
+       }
+      ],
+      "spots": [
+       {
+        "id": "hut",
+        "x": 170,
+        "y": 225,
+        "n": "The empty hut",
+        "c": 1,
+        "clue": "An alms bowl lies overturned on the threshold. She was giving bhiksha when it happened — to someone she trusted."
+       },
+       {
+        "id": "pot",
+        "x": 270,
+        "y": 262,
+        "n": "A sage’s water-pot",
+        "c": 1,
+        "clue": "A kamandalu, still wet, and threads of saffron cloth. No sage lives in Panchavati. Someone came dressed as one."
+       },
+       {
+        "id": "rekha",
+        "x": 110,
+        "y": 275,
+        "n": "Lakshmana’s line",
+        "c": 1,
+        "clue": "The line Lakshmana drew in the dust is unbroken. No force crossed it. She stepped over it herself."
+       },
+       {
+        "id": "lotus",
+        "x": 360,
+        "y": 300,
+        "n": "Crushed lotus stems",
+        "c": 1,
+        "clue": "Stems snapped in a wide arc, as if something huge swung her up. Then nothing. No footprints lead away."
+       },
+       {
+        "id": "ruts",
+        "x": 440,
+        "y": 235,
+        "n": "Gouges in the earth",
+        "c": 1,
+        "clue": "Two wheel-ruts as deep as a war chariot’s. They begin in the middle of the clearing — and simply end. A chariot that rose into the sky."
+       },
+       {
+        "id": "deer",
+        "x": 600,
+        "y": 255,
+        "n": "Where the deer fell",
+        "c": 1,
+        "clue": "Not a deer’s body: a rakshasa’s. Maricha — who once served Ravana of Lanka. The deer was a decoy."
+       },
+       {
+        "id": "flowers",
+        "x": 520,
+        "y": 300,
+        "n": "Flowers in the grass",
+        "c": 1,
+        "clue": "Jasmine from Sita’s hair, dropped one by one in a line running south, toward the sea."
+       },
+       {
+        "id": "jatayu",
+        "x": 700,
+        "y": 200,
+        "n": "Feathers on a far ridge",
+        "c": 2,
+        "clue": "Huge feathers, and blood. A great bird fought something here and lost. Its trail of feathers also leads south."
+       },
+       {
+        "id": "tracks",
+        "x": 680,
+        "y": 290,
+        "n": "Hoofprints going north",
+        "c": 1,
+        "clue": "Deer tracks running north into the hills. Only deer. They lead nowhere useful."
+       },
+       {
+        "id": "smoke",
+        "x": 330,
+        "y": 170,
+        "n": "Smoke to the east",
+        "c": 1,
+        "clue": "A charcoal-burners’ camp. They heard a woman cry out overhead, but saw only a shadow crossing the sun."
+       }
+      ],
+      "qs": [
+       {
+        "q": "Who took her?",
+        "a": [
+         "Khara’s surviving rakshasas",
+         "Maricha himself",
+         "Ravana, king of Lanka",
+         "A forest hunter"
+        ],
+        "k": 2
+       },
+       {
+        "q": "How did he get close to her?",
+        "a": [
+         "He dragged her out by force",
+         "He came disguised as a wandering sage",
+         "He hid inside the golden deer"
+        ],
+        "k": 1
+       },
+       {
+        "q": "How did he carry her away?",
+        "a": [
+         "On foot through the forest",
+         "By boat down the Godavari",
+         "In a flying chariot"
+        ],
+        "k": 2
+       },
+       {
+        "q": "Which way did they go?",
+        "a": [
+         "North",
+         "East",
+         "South",
+         "West"
+        ],
+        "k": 2
+       }
+      ],
+      "need": 3,
+      "setIf": [
+       {
+        "q": 3,
+        "flag": "knowsSouth"
+       }
+      ],
+      "okText": "The picture comes together: Ravana, disguised as a sage, carried Sita away in a flying chariot.",
+      "failText": "The clues blur. You have misread the clearing — look again."
+     },
+     "win": "h",
+     "mission": "r10:main"
+    },
+    "h": {
+     "who": "Jatayu",
+     "char": "jatayu",
+     "label": "Jatayu",
+     "text": "Beneath a sal tree lies Jatayu, king of vultures and your father’s old friend, his wing severed. “I fought him... the ten-headed one... he took her south.” He dies in your arms.",
+     "alt": [
+      {
+       "if": {
+        "flag": "knowsSouth"
+       },
+       "text": "You follow the trail south and find Jatayu, king of vultures and your father’s old friend, his wing severed. “You read the signs well... Ravana... south, toward Lanka.” He dies in your arms."
+      }
+     ],
+     "choices": [
+      {
+       "t": "Perform his last rites yourself, as a son would.",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Swear vengeance over his body.",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "vengeance",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r11",
+   "act": "ramayana-act3",
+   "title": "Kabandha and Shabari",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "counsel",
+   "scene": "dandaka",
+   "intro": "A headless monster with a mouth in its belly. A woman who has waited a lifetime. The road to a friend.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Searching the Krauncha forest, you are seized by two arms each a yojana long. They belong to Kabandha — a headless giant with one eye in his chest and a mouth in his belly, dragging you both toward it.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Lakshmana",
+     "char": "lakshmana",
+     "label": "In Kabandha’s grip",
+     "text": "“Leave me, brother! Save yourself and find Sita!”",
+     "timed": 7,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“Never. Cut the left arm — I take the right!”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Say nothing. Draw your sword.",
+       "to": "g"
+      }
+     ]
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "The Arms of Kabandha",
+      "rule": "The giant’s arms sweep back and forth. Strike each shoulder as it passes the mark.",
+      "target": "Strike as the arm swings across the glow.",
+      "pattern": "swing",
+      "arrows": 5,
+      "need": 2,
+      "speed": 1.15,
+      "zone": 0.13,
+      "hitMsgs": [
+       "Your sword bites through the arm!",
+       "Lakshmana’s blade falls with yours — the other arm is gone!"
+      ]
+     },
+     "win": "c",
+     "mission": "r11:main"
+    },
+    "c": {
+     "who": "Kabandha",
+     "text": "Armless, the giant laughs with relief. “I was a gandharva, cursed for mocking a sage. Burn my body, and I will tell you what you need.” From the flames rises a shining figure. “Go to Pampa lake. Find Sugriva, the exiled vanara king. He will help you find her.”",
+     "next": "i"
+    },
+    "i": {
+     "who": "Shabari",
+     "char": "shabari",
+     "label": "Shabari’s berries",
+     "text": "At the hermitage of Matanga, an old woman of the forest tribes has waited her whole life for you. Shabari offers a basket of wild berries — and each one has been tasted, to be sure it is sweet.",
+     "choices": [
+      {
+       "t": "Accept the tasted berries, and eat.",
+       "to": "k"
+      },
+      {
+       "t": "Thank her, and ask only for the way.",
+       "to": "j"
+      }
+     ]
+    },
+    "k": {
+     "who": "Shabari",
+     "char": "shabari",
+     "text": "Lakshmana stares; you eat every berry. Tears run down Shabari’s face. “Then hear the way to Sugriva, and remember it exactly. The forest forgets those who forget it.”",
+     "next": "k2"
+    },
+    "k2": {
+     "game": "simon",
+     "cfg": {
+      "title": "Shabari’s Directions",
+      "rule": "Remember the landmarks in the order Shabari names them. Each telling adds one more.",
+      "tokens": [
+       "Pampa Lake",
+       "Matanga Grove",
+       "Rishyamukha",
+       "Sal Ridge",
+       "Bamboo Pass",
+       "Red Rocks"
+      ],
+      "len": 5
+     },
+     "win": "k3",
+     "lose": "j",
+     "mission": "shabari",
+     "onWin": [
+      {
+       "op": "item",
+       "id": "shabari",
+       "add": 1
+      },
+      {
+       "op": "mission",
+       "id": "shabari",
+       "status": "complete"
+      }
+     ]
+    },
+    "k3": {
+     "who": "Shabari",
+     "char": "shabari",
+     "text": "“Good.” She smiles, and walks into the fire she has kept burning for this day. Her blessing stays with you — and with it, a strange good fortune.",
+     "next": "end"
+    },
+    "j": {
+     "who": "Shabari",
+     "char": "shabari",
+     "text": "“Go to Pampa lake, and the Rishyamukha hill beyond it. Sugriva of the vanaras waits there.” She blesses you, and walks into the fire she has kept burning for this day.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r12",
+   "act": "ramayana-act4",
+   "title": "A Friendship of Fire",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "friendship",
+   "scene": "kishkindha",
+   "intro": "A wise vanara in disguise, an exiled king who cannot quite believe you, and seven trees in a row.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "At Rishyamukha a young brahmin greets you in perfect Sanskrit, with searching eyes. He is no brahmin. He is Hanuman, son of the wind, minister of the exiled vanara king Sugriva.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Hanuman",
+     "char": "hanuman",
+     "label": "Meeting Hanuman",
+     "text": "“Who are you, princes, wandering with bows through a forest of grief?”",
+     "choices": [
+      {
+       "t": "Tell him everything. Your heart is open.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "hanuman",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Ask first who sends him.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "hanuman",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "who": "Hanuman",
+     "char": "hanuman",
+     "text": "He laughs and drops the disguise. “Wise. Sugriva sends me. Now — tell me everything.” You do.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Sugriva",
+     "char": "sugriva",
+     "text": "Sugriva unwraps a cloth. Jewels. “A woman threw these from a flying chariot, crying your name.” Lakshmana kneels. “The bracelets I don’t know. But these anklets — I touched her feet every morning.”",
+     "next": "d"
+    },
+    "d": {
+     "who": "Sugriva",
+     "char": "sugriva",
+     "label": "Sugriva’s doubt",
+     "text": "Hanuman lights a fire, and you and Sugriva circle it: friends for life. But Sugriva still doubts. “Vali once kicked the corpse of the buffalo-demon Dundubhi a whole league. And he can pierce one of those seven sal trees. Can you?”",
+     "choices": [
+      {
+       "t": "“Watch.”",
+       "to": "g"
+      },
+      {
+       "t": "“A friend’s word should be enough. But — watch.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "Seven Sal Trees",
+      "rule": "Kick Dundubhi’s skeleton ten leagues, then find the moment when the seven trees line up.",
+      "target": "When the marker crosses the glow, the seven trunks stand in one line.",
+      "pattern": "line",
+      "arrows": 5,
+      "need": 3,
+      "speed": 0.9,
+      "zone": 0.12,
+      "hitMsgs": [
+       "Dundubhi’s skeleton sails over the hills!",
+       "The arrow passes through one, two, three trunks…",
+       "Seven trees — and the arrow goes on, through the hill, into the earth, and back to your quiver!"
+      ]
+     },
+     "win": "e",
+     "mission": "r12:main"
+    },
+    "e": {
+     "who": "Sugriva",
+     "char": "sugriva",
+     "text": "Sugriva falls at your feet. “Forgive my doubt, Raghava. With you beside me, I could face Vali — and Vali has taken my kingdom and my wife Ruma.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r13",
+   "act": "ramayana-act4",
+   "title": "Vali",
+   "genre": "Skill & Focus",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "garland",
+   "scene": "kishkindha",
+   "intro": "Two brothers who look exactly alike, locked in a duel. You must know which one to save.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Sugriva roars his challenge at Kishkindha’s gates. Vali storms out. The two vanaras close, rolling and striking in a storm of dust — and from the trees you cannot tell them apart. Sugriva is beaten and flees, bleeding. “Why didn’t you shoot?”",
+     "next": "b"
+    },
+    "b": {
+     "label": "The second duel",
+     "text": "“They are the same in face, in body, in voice. I could not risk killing my friend.” Lakshmana ties a garland of gajapushpi flowers around Sugriva’s neck. “Now go again.”",
+     "choices": [
+      {
+       "t": "Wait in the trees, as promised.",
+       "to": "g"
+      },
+      {
+       "t": "Step out and challenge Vali openly.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "openChallenge",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "text": "You step into the open. Vali’s boon takes hold at once — whoever faces him loses half his strength. Your arms grow heavy. You fall back into the trees. It will have to be the hidden way after all.",
+     "next": "g",
+     "whatIf": true
+    },
+    "g": {
+     "game": "track",
+     "cfg": {
+      "title": "Two Brothers in the Dust",
+      "rule": "Keep your eyes on the one wearing the garland as the brothers roll and grapple.",
+      "figures": [
+       "Vali",
+       "Sugriva"
+      ],
+      "mark": "Garland",
+      "markName": "the garland",
+      "icon": "mace",
+      "rounds": 3,
+      "need": 2,
+      "swaps": 6,
+      "speed": 520,
+      "ask": "Which one is Sugriva?",
+      "okMsg": "Your eye did not leave him.",
+      "badMsg": "No — that was Vali."
+     },
+     "win": "c",
+     "mission": "r13:main"
+    },
+    "c": {
+     "who": "Vali",
+     "char": "vali",
+     "label": "Vali’s question",
+     "text": "Your arrow strikes. Vali falls, your arrow in his chest. “You struck me unseen. Is this the dharma of the Raghus?”",
+     "alt": [
+      {
+       "if": {
+        "flag": "openChallenge"
+       },
+       "text": "Your arrow strikes. Vali falls. “You stood before me first — I saw you. Then you hid. Why?”"
+      }
+     ],
+     "choices": [
+      {
+       "t": "“You took your brother’s wife. A king’s arrow punishes such a crime.”",
+       "to": "d"
+      },
+      {
+       "t": "Kneel, and promise to raise his son Angada as your own.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "angada",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "who": "Tara",
+     "char": "tara",
+     "text": "Vali’s queen Tara runs to him, wise even in grief. Vali gives Angada into your care and his golden necklace to Sugriva. He dies looking at his son. Sugriva is crowned. Angada becomes heir.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r14",
+   "act": "ramayana-act4",
+   "title": "The Search",
+   "genre": "Luck & Strategy",
+   "pov": {
+    "label": "Hanuman’s army",
+    "chars": [
+     "hanuman"
+    ]
+   },
+   "key": "mudrika",
+   "scene": "kishkindha",
+   "intro": "Four vanara armies, one month, and the dice of fate.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The monsoon comes. You wait four months in a cave on Mount Prasravana, sleepless with grief. Sugriva, crowned, forgets his promise in feasting.",
+     "next": "b"
+    },
+    "b": {
+     "label": "Lakshmana at the gates",
+     "text": "The rains end. Still no word from Kishkindha. Lakshmana’s bow is strung.",
+     "choices": [
+      {
+       "t": "Send Lakshmana with your anger.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "lakshmana",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Send Lakshmana — but remind him Sugriva is a friend.",
+       "to": "b3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "text": "Lakshmana’s twang shakes Kishkindha’s walls. Tara meets him first, calms him with wisdom, and Sugriva comes running, ashamed.",
+     "next": "c"
+    },
+    "b3": {
+     "text": "Lakshmana goes stern but measured. Tara meets him at the gate; Sugriva comes out, ashamed, and the armies are summoned by the next dawn.",
+     "next": "c"
+    },
+    "c": {
+     "text": "Four armies of vanaras gather, one for each direction. To Hanuman you give your ring, engraved with your name. “She will know it.” Sugriva sets the deadline: one month.",
+     "alt": [
+      {
+       "if": {
+        "flag": "knowsSouth"
+       },
+       "text": "Four armies of vanaras gather. You already know where to look: south. The jasmine trail and Jatayu’s last words agree. To Hanuman you give your ring. “She will know it.” Sugriva sets the deadline: one month."
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "dicetrack",
+     "cfg": {
+      "title": "Four Armies, One Month",
+      "rule": "Hanuman’s southern army gets +1 on 5s and 6s. When a side army finishes its search, its scouts rush south. Halfway, someone waits on the shore.",
+      "turns": 8,
+      "mode": "main",
+      "mainBonus": true,
+      "unit": "Week",
+      "tracks": [
+       {
+        "id": "N",
+        "n": "North",
+        "lead": "Shatabali",
+        "len": 4
+       },
+       {
+        "id": "E",
+        "n": "East",
+        "lead": "Vinata",
+        "len": 4
+       },
+       {
+        "id": "S",
+        "n": "South",
+        "lead": "Hanuman & Angada",
+        "len": 37,
+        "main": true
+       },
+       {
+        "id": "W",
+        "n": "West",
+        "lead": "Sushena",
+        "len": 4
+       }
+      ],
+      "lenIf": {
+       "if": "f:knowsSouth",
+       "len": 34
+      },
+      "knowIf": "f:knowsSouth",
+      "labels": {
+       "main": "Sita’s trail",
+       "un": "Unsearched",
+       "side": "Searching",
+       "done": "Searched — no sign"
+      },
+      "gift": 2,
+      "giftText": "{n} returns: no sign of Sita. Its scouts race south (+2).",
+      "mid": {
+       "at": 12,
+       "gain": 4,
+       "text": "The old vulture Sampati, Jatayu’s brother, points across the sea: Lanka!",
+       "itemGain": {
+        "item": "feather",
+        "gain": 5
+       }
+      },
+      "itemText": "On the shore, Sampati sees Jatayu’s feather and weeps for his brother. He points across the sea: Lanka!",
+      "boost": [
+       {
+        "relic": "shabari",
+        "rerolls": 1
+       }
+      ],
+      "startMsg": "Choose which army each die drives forward.",
+      "win": "The southern army reaches the sea. Across a hundred yojanas of water lies Lanka. The old bear Jambavan turns to Hanuman: “You have forgotten what you are, son of the wind. Remember.”",
+      "lose": "The month ends. The armies return with nothing. Sugriva grants one more month — begin again."
+     },
+     "win": "d",
+     "mission": "r14:main"
+    },
+    "d": {
+     "who": "Hanuman",
+     "char": "hanuman",
+     "text": "Hanuman grows until his head touches the clouds. He presses his feet into Mount Mahendra, and the mountain groans. He touches the ring on his finger. “Jai Shri Ram.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r15",
+   "act": "ramayana-act5",
+   "title": "The Leap",
+   "genre": "Survival",
+   "pov": {
+    "label": "Hanuman",
+    "chars": [
+     "hanuman"
+    ]
+   },
+   "key": "lankakey",
+   "scene": "lankanight",
+   "intro": "A hundred yojanas of open sea. A mountain, a serpent, a shadow — and a golden city full of eyes.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "label": "Mainaka",
+     "text": "Now the story is Hanuman’s. You leap. Midway, the golden mountain Mainaka rises from the sea. “Your father the wind once saved me from Indra. Rest on me, son of Vayu.”",
+     "choices": [
+      {
+       "t": "Touch his peak with your hand in gratitude — and fly on.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "item",
+         "id": "mainaka",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "mainaka",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Fly past. There is no time.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "who": "Surasa",
+     "label": "Surasa",
+     "text": "The serpent-mother Surasa rises from the waves: “No one passes without entering my mouth.”",
+     "choices": [
+      {
+       "t": "Grow larger and larger until she gives way.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "strong",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Shrink to a thumb, dart in and out of her mouth — honouring her test.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "hanuman",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c": {
+     "text": "Then something seizes your shadow on the water: Simhika, who drags flyers down by their reflections. You dive into her mouth and tear your way out. At dusk you reach Lanka’s walls. A giantess bars the gate — Lankini, the city’s own spirit. One blow of your fist and she staggers. “Brahma told me: when a monkey strikes me down, Lanka’s end has come. Go in.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "stealth",
+     "cfg": {
+      "title": "The Streets of Lanka",
+      "rule": "Shrunk to the size of a cat, slip through the golden city by moonlight. Rakshasa patrols walk their rounds.",
+      "exitName": "the palace gardens",
+      "guardName": "Rakshasa patrol",
+      "map": [
+       "#########",
+       "#S....#.#",
+       "#.###.#.#",
+       "#...#...#",
+       "###.#.###",
+       "#.......#",
+       "#.#####.#",
+       "#......E#",
+       "#########"
+      ],
+      "guards": [
+       {
+        "r": 5,
+        "c": 1,
+        "m": "EEEEEEWWWWWW"
+       },
+       {
+        "r": 7,
+        "c": 1,
+        "m": "EEEEEWWWWW"
+       },
+       {
+        "r": 3,
+        "c": 5,
+        "m": "SSNN"
+       }
+      ],
+      "alerts": 2,
+      "turns": 60,
+      "boost": [
+       {
+        "relic": "mainaka",
+        "alerts": 1
+       }
+      ],
+      "win": "You slip over the last wall into a moonlit garden.",
+      "lose": "A patrol raises a torch. You leap to a rooftop and must start again."
+     },
+     "win": "d",
+     "mission": "r15:main"
+    },
+    "d": {
+     "text": "You have searched Ravana’s palaces, his halls of women, the Pushpaka Vimana itself. Sita is nowhere — yet. Beyond the palace lies a grove of ashoka trees.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r16",
+   "act": "ramayana-act5",
+   "title": "The Ashoka Grove",
+   "genre": "Mystery & Investigation",
+   "pov": {
+    "label": "Hanuman",
+    "chars": [
+     "hanuman"
+    ]
+   },
+   "key": "chudamani",
+   "scene": "lankanight",
+   "intro": "A queen asleep in jewels. A woman in one torn garment. Which is Sita — and how do you reach her without frightening her?",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "In Ravana’s chamber you saw a woman of dazzling beauty asleep beside him, covered in jewels — and for one wild moment you danced for joy, thinking it was Sita. Then you stopped. Would Sita sleep so, adorned, in another’s house?",
+     "next": "b"
+    },
+    "b": {
+     "label": "An old rakshasi",
+     "text": "In the Ashoka grove, the rakshasi guards are sleeping. One old rakshasi, Trijata, sits up suddenly, shaking, and starts telling the others about a dream.",
+     "choices": [
+      {
+       "t": "Hide in the branches and listen to her dream.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "trijata",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "trijata",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Ignore her. Search the grove.",
+       "to": "g"
+      }
+     ]
+    },
+    "b2": {
+     "who": "Trijata",
+     "char": "trijata",
+     "text": "“I dreamed of Rama, in white, on a chariot drawn by a thousand swans — and Ravana, shaven, in red, on a donkey, riding south toward death. Leave the princess alone, sisters. Beg her pardon while you can.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "investigate",
+     "cfg": {
+      "title": "Which One Is Sita?",
+      "rule": "Search the grove and the palace by moonlight. Then decide what you know before you show yourself.",
+      "time": 6,
+      "bg": {
+       "sky": "#3a1a2a",
+       "ground": "#22121b",
+       "dark": "#120a10"
+      },
+      "boost": [
+       {
+        "relic": "trijata",
+        "time": 2
+       }
+      ],
+      "spots": [
+       {
+        "id": "queen",
+        "x": 120,
+        "y": 200,
+        "n": "The queen in jewels",
+        "c": 1,
+        "clue": "Mandodari, Ravana’s chief queen, sleeping peacefully in finery. Sita would not sleep, or wear jewels, separated from Rama."
+       },
+       {
+        "id": "tree",
+        "x": 400,
+        "y": 160,
+        "n": "The shimshapa tree",
+        "c": 1,
+        "clue": "Beneath it sits a woman, thin as a crescent moon, in a single soiled yellow garment, her hair in one braid. She has not eaten properly in months."
+       },
+       {
+        "id": "guards",
+        "x": 260,
+        "y": 280,
+        "n": "The rakshasi guards",
+        "c": 1,
+        "clue": "Hideous guards with spears, ordered to break her will by threats. They mock her day and night."
+       },
+       {
+        "id": "ravana",
+        "x": 560,
+        "y": 250,
+        "n": "Ravana’s visit",
+        "c": 2,
+        "clue": "At dawn Ravana comes with his women and torches. “Two more months. Then, if you will not be mine, my cooks will serve you at breakfast.”"
+       },
+       {
+        "id": "trijata",
+        "x": 680,
+        "y": 190,
+        "n": "The old rakshasi",
+        "c": 1,
+        "clue": "Trijata, alone among the guards, speaks to the prisoner kindly."
+       },
+       {
+        "id": "grief",
+        "x": 470,
+        "y": 300,
+        "n": "Words beneath the tree",
+        "c": 1,
+        "clue": "The prisoner whispers: “Rama… Lakshmana… will no one come?” She speaks of a crow that once tormented her at Chitrakoot."
+       },
+       {
+        "id": "pushpaka",
+        "x": 330,
+        "y": 90,
+        "n": "The flying chariot",
+        "c": 1,
+        "clue": "The Pushpaka Vimana, which Ravana stole from his brother Kubera. Wheel-ruts in a far-off forest would match it."
+       },
+       {
+        "id": "feast",
+        "x": 720,
+        "y": 290,
+        "n": "The drinking hall",
+        "c": 1,
+        "clue": "Hundreds of women asleep after a feast. None of them is grieving."
+       }
+      ],
+      "qs": [
+       {
+        "q": "Is the jewelled queen in Ravana’s chamber Sita?",
+        "a": [
+         "Yes",
+         "No — it is Mandodari"
+        ],
+        "k": 1
+       },
+       {
+        "q": "Where is Sita held?",
+        "a": [
+         "In Ravana’s palace",
+         "Beneath the shimshapa tree in the Ashoka grove",
+         "In the drinking hall"
+        ],
+        "k": 1
+       },
+       {
+        "q": "How long has Ravana given her?",
+        "a": [
+         "Two days",
+         "Two months",
+         "Two years"
+        ],
+        "k": 1
+       },
+       {
+        "q": "Who among the guards is kind to her?",
+        "a": [
+         "No one",
+         "Trijata",
+         "Mandodari"
+        ],
+        "k": 1
+       }
+      ],
+      "need": 3,
+      "okText": "You are certain now. You begin, softly, from the branches, to sing the story of Rama — so she will not be afraid of a monkey.",
+      "failText": "You are not sure enough. One wrong move and she will think you are another of Ravana’s illusions."
+     },
+     "win": "c",
+     "mission": "r16:main"
+    },
+    "c": {
+     "who": "Sita",
+     "char": "sita",
+     "label": "Beneath the shimshapa tree",
+     "text": "She looks up, startled — and you drop Rama’s ring into her lap. She weeps, pressing it to her eyes.",
+     "choices": [
+      {
+       "t": "Offer to carry her home on your back.",
+       "to": "c2"
+      },
+      {
+       "t": "Promise her that Rama is coming.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "hanuman",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c2": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "“You could. But I will not willingly touch any male but Rama — and Rama must come for me himself, so that Ravana answers for this.”",
+     "next": "d"
+    },
+    "d": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "Sita unpins the chudamani from her hair. “Show him this. Remind him of the crow at Chitrakoot, when he loosed a blade of grass like a brahmastra for my sake. Tell him I have one month left.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r17",
+   "act": "ramayana-act5",
+   "title": "Lanka Burns",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Hanuman",
+    "chars": [
+     "hanuman"
+    ]
+   },
+   "key": "ember",
+   "scene": "lanka",
+   "intro": "A messenger who wants to be noticed. A prince of Lanka. And a tail set on fire.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "label": "A message for Ravana",
+     "text": "You have found Sita. You could slip away. But Ravana should learn what Rama’s servants are like.",
+     "choices": [
+      {
+       "t": "Tear up the Ashoka grove — every tree but hers.",
+       "to": "g"
+      },
+      {
+       "t": "Wait to be found, and test their strength.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "hanuman",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "The Prince of Lanka",
+      "rule": "Ravana sends his young son Akshaya Kumar against you. Answer each attack in time.",
+      "need": 6,
+      "armour": 3,
+      "time": 7,
+      "armourName": "Strength",
+      "hits": [
+       "You roar, and his horses rear.",
+       "A tree in your hands sweeps the archers flat.",
+       "The guards scatter."
+      ],
+      "intro": "Akshaya Kumar rides out with an army, arrows already flying.",
+      "startBtn": "Stand your ground",
+      "attacks": [
+       {
+        "n": "A storm of arrows",
+        "d": "Shafts fill the grove like rain.",
+        "c": "leap"
+       },
+       {
+        "n": "A war chariot",
+        "d": "Eight horses thunder toward you.",
+        "c": "seize"
+       },
+       {
+        "n": "A wall of spearmen",
+        "d": "A hedge of iron advances.",
+        "c": "tree"
+       },
+       {
+        "n": "A hurled mace",
+        "d": "Iron spins at your head.",
+        "c": "catch"
+       }
+      ],
+      "counters": [
+       {
+        "id": "leap",
+        "n": "Leap above them",
+        "d": "Up into the sky"
+       },
+       {
+        "id": "seize",
+        "n": "Seize the chariot",
+        "d": "Lift it whole"
+       },
+       {
+        "id": "tree",
+        "n": "Uproot a tree",
+        "d": "Sweep them aside"
+       },
+       {
+        "id": "catch",
+        "n": "Catch it",
+        "d": "And throw it back"
+       }
+      ],
+      "finale": {
+       "btn": "Hurl the prince to the earth",
+       "text": "Akshaya Kumar’s chariot lies broken."
+      },
+      "lose": "You are driven back to the grove walls. Gather your strength and spring again."
+     },
+     "win": "b",
+     "mission": "r17:main"
+    },
+    "b": {
+     "text": "Then Indrajit comes — Ravana’s eldest, who once defeated Indra himself — and binds you with the Brahmastra. You could break it. Out of respect for Brahma, you let it hold you, and are dragged before Ravana.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Vibhishana",
+     "char": "vibhishana",
+     "label": "In Ravana’s court",
+     "text": "Ravana orders you killed. His brother Vibhishana rises: “A messenger may not be killed. Punish him some other way.” So they wrap your tail in oiled cloth and set it alight.",
+     "choices": [
+      {
+       "t": "Burn Lanka, house by house — but not the Ashoka grove.",
+       "to": "d"
+      },
+      {
+       "t": "Spare Vibhishana’s house. He spoke for you.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "sparedVibhishana",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "You leap from roof to roof with your burning tail until golden Lanka is a sea of flames. Then terror — what if the fire reached Sita? You race back: she is unharmed, the fire cool around her. You leap home across the sea with the chudamani, shouting: “Seen! I have seen her!”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r18",
+   "act": "ramayana-act6",
+   "title": "Vibhishana",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "tilak",
+   "scene": "setu",
+   "intro": "Ravana’s own brother asks for refuge. Your generals want him dead.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "You hold the chudamani in your palm a long time. The army marches south. On the shore a rakshasa descends from the sky with four companions: Vibhishana, Ravana’s brother, kicked out of his court for begging Ravana to return Sita.",
+     "alt": [
+      {
+       "if": {
+        "flag": "sparedVibhishana"
+       },
+       "text": "The army marches south. On the shore a rakshasa descends from the sky: Vibhishana — whose house Hanuman spared in the fire. Ravana kicked him from his court for begging him to return Sita."
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "The Council on the Shore",
+      "rule": "Sugriva and the generals see a spy. Answer their fears until the council will stand behind your choice.",
+      "target": "the vanara council",
+      "meters": [
+       "The council’s distrust",
+       "Unrest in the army"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 30
+      },
+      "turns": 7,
+      "mods": [
+       {
+        "if": "f:sparedVibhishana",
+        "resolve": -10
+       }
+      ],
+      "tells": {
+       "fear": [
+        "Sugriva’s hand is on his sword. “He will open the gates of our camp to Ravana by night!”",
+        "Angada mutters that a rakshasa’s face hides another face.",
+        "The generals glance toward the sea as if Lanka might already be coming."
+       ],
+       "suspicion": [
+        "Jambavan: “Why now? Why him? Ravana’s own blood?”",
+        "Sharabha: “Let us watch him for a year.”",
+        "“A brother who betrays his brother will betray us.”"
+       ],
+       "pride": [
+        "Sugriva: “We are enough. We need no rakshasa.”",
+        "Nila boasts of the army’s numbers.",
+        "“The vanaras alone will burn Lanka twice.”"
+       ],
+       "trust": [
+        "Hanuman speaks: “He spoke for me in Ravana’s court.”",
+        "Sugriva hesitates, waiting for your verdict.",
+        "The council falls quiet, looking at you."
+       ]
+      },
+      "moodNames": {
+       "fear": "Fear",
+       "suspicion": "Suspicion",
+       "pride": "Pride",
+       "trust": "Trust"
+      },
+      "approaches": [
+       {
+        "id": "oath",
+        "n": "Speak of the dharma of refuge",
+        "s": "Dharma"
+       },
+       {
+        "id": "strength",
+        "n": "Remind them no rakshasa could harm us",
+        "s": "Confidence"
+       },
+       {
+        "id": "evidence",
+        "n": "Weigh what he has already done",
+        "s": "Reason"
+       },
+       {
+        "id": "command",
+        "n": "Ask them to trust you, as friends",
+        "s": "Friendship"
+       }
+      ],
+      "eff": {
+       "fear": {
+        "strength": 2,
+        "command": 1,
+        "evidence": 1,
+        "oath": 0
+       },
+       "suspicion": {
+        "evidence": 2,
+        "oath": 1,
+        "command": 1,
+        "strength": 0
+       },
+       "pride": {
+        "oath": 2,
+        "evidence": 1,
+        "command": 1,
+        "strength": 0
+       },
+       "trust": {
+        "command": 2,
+        "oath": 1,
+        "evidence": 1,
+        "strength": 0
+       }
+      },
+      "winText": "Jambavan nods slowly. Sugriva sheathes his sword. “Your word, Raghava.”",
+      "loseText": "The council remains divided. You talk late into the night.",
+      "breakText": "Hot words fly; Angada and Sugriva nearly come to blows. You call a halt and try again at dawn."
+     },
+     "win": "b",
+     "mission": "r18:main"
+    },
+    "b": {
+     "who": "Sugriva",
+     "char": "sugriva",
+     "label": "Vibhishana",
+     "text": "All eyes turn to you.",
+     "timed": 12,
+     "def": 1,
+     "choices": [
+      {
+       "t": "“Even if Ravana himself came seeking refuge, I would grant it.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        },
+        {
+         "op": "flag",
+         "id": "vibhishana",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Keep him under guard until he proves himself.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "guarded",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "who": "Vibhishana",
+     "char": "vibhishana",
+     "text": "Vibhishana bows and accepts the guards without complaint. But he says little now, and keeps his counsel to himself.",
+     "next": "end"
+    },
+    "c": {
+     "text": "You take sea-water in your palm and anoint his brow: king of Lanka, before a single arrow has flown. Vibhishana weeps. “Then let me tell you everything I know about my brother.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r19",
+   "act": "ramayana-act6",
+   "title": "The Bridge",
+   "genre": "Resource Management",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "shila",
+   "scene": "setu",
+   "intro": "A hundred yojanas of sea. Five days. Stone, timber, food — and a name that makes rocks float.",
+   "start": "c",
+   "stages": {
+    "c": {
+     "label": "The silent sea",
+     "text": "For three days you pray to Samudra, lord of the ocean, to let your army pass. The waves do not answer.",
+     "choices": [
+      {
+       "t": "Draw your bow. The sea will learn fear.",
+       "to": "c2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "bowDrawn",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Pray a fourth day.",
+       "to": "c3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "samudraCalm",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "c2": {
+     "who": "Samudra",
+     "text": "As the arrow is nocked the ocean boils, and Samudra rises, trembling. “Forgive me! Nala, son of Vishwakarma, can build a bridge, and I will bear it. But my storms are old, and they remember.”",
+     "next": "d"
+    },
+    "c3": {
+     "who": "Samudra",
+     "text": "At dawn the sea goes still as glass. Samudra rises, moved. “Patience, from one who could dry me with a single arrow. Nala will build; I will hold my waves quiet beneath every stone.”",
+     "next": "d"
+    },
+    "d": {
+     "label": "The squirrel",
+     "text": "As the vanaras haul boulders, a tiny squirrel rolls in the wet sand and shakes it onto the stones, again and again. The monkeys laugh at it.",
+     "choices": [
+      {
+       "t": "Lift the squirrel and stroke its back.",
+       "to": "d2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "squirrel",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "squirrel",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Let the work go on.",
+       "to": "e"
+      }
+     ]
+    },
+    "d2": {
+     "text": "“Every grain counts,” you tell the laughing vanaras, and stroke the squirrel’s back with three fingers. Three pale stripes stay there forever. Soon every small creature of the shore is at work.",
+     "next": "e"
+    },
+    "e": {
+     "who": "Nala",
+     "text": "Nala grins. “Write your name on the stones, Prabhu, and they will float. The rest is labour: stone, timber, food — and five days.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "build",
+     "cfg": {
+      "title": "Five Days to Lanka",
+      "rule": "Assign 12 vanara squads each day. Builders each use 2 stone and 1 timber to lay 6 yojanas. Every 2 squads eat 1 food a day; hungry squads won’t work tomorrow.",
+      "days": 5,
+      "squads": 12,
+      "goal": 100,
+      "unit": "yojanas",
+      "progName": "Bridge (yojanas)",
+      "food": "food",
+      "res": {
+       "stone": [
+        "Stone",
+        0
+       ],
+       "timber": [
+        "Timber",
+        0
+       ],
+       "food": [
+        "Food",
+        10
+       ]
+      },
+      "jobs": [
+       {
+        "id": "quarry",
+        "n": "Quarry stone",
+        "d": "+3 stone each",
+        "give": {
+         "stone": 3
+        }
+       },
+       {
+        "id": "timber",
+        "n": "Fell trees",
+        "d": "+3 timber each",
+        "give": {
+         "timber": 3
+        }
+       },
+       {
+        "id": "forage",
+        "n": "Gather food",
+        "d": "+3 food each",
+        "give": {
+         "food": 3
+        }
+       }
+      ],
+      "build": {
+       "id": "build",
+       "n": "Build",
+       "d": "2 stone + 1 timber → +6",
+       "cost": {
+        "stone": 2,
+        "timber": 1
+       },
+       "gain": 6
+      },
+      "startAlloc": {
+       "quarry": 4,
+       "timber": 2,
+       "forage": 2,
+       "build": 4
+      },
+      "events": [
+       {
+        "t": "A storm surge tears away part of the bridge.",
+        "prog": -8,
+        "storm": true
+       },
+       {
+        "t": "Hanuman hurls an entire hillside into the shallows.",
+        "fx": {
+         "stone": 8
+        }
+       },
+       {
+        "t": "Nala carves your name faster than ever — tomorrow each builder lays +1 more.",
+        "boost": 1
+       },
+       {
+        "t": "The bears of Jambavan bring honey and fruit.",
+        "fx": {
+         "food": 6
+        }
+       },
+       {
+        "t": "A quiet day of honest labour."
+       }
+      ],
+      "calmIf": "f:samudraCalm",
+      "calmEvent": {
+       "t": "The sea lies quiet beneath every stone, as Samudra promised."
+      },
+      "boost": [
+       {
+        "relic": "squirrel",
+        "daily": 3
+       }
+      ],
+      "win": "The bridge touches the shore of Lanka.",
+      "lose": "The fifth sunset, and the bridge ends in open water. Nala sighs: “Again — and smarter.”"
+     },
+     "win": "f",
+     "mission": "r19:main"
+    },
+    "f": {
+     "text": "On the fifth evening the last stone settles. A road of floating rock runs across the sea to Lanka. You pick up a stray stone; your name glows on it. Before crossing, you set up a linga of sand and worship Shiva at Rameshwaram.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r20",
+   "act": "ramayana-act6",
+   "title": "Angada’s Embassy",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Angada",
+    "chars": [
+     "angada"
+    ]
+   },
+   "key": "angada",
+   "scene": "court",
+   "intro": "One last chance for peace — carried by Vali’s son into the court of the ten-headed king.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "label": "The last embassy",
+     "text": "The army crosses. Before the first arrow flies, you send Angada to Ravana’s court.",
+     "choices": [
+      {
+       "t": "Offer peace: return Sita, and Lanka is spared.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Send a warning, not an offer.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "warning",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "b": {
+     "text": "Now you are Angada. You stride into the golden court. No seat is offered — so you coil your tail into a throne higher than Ravana’s own, and sit.",
+     "next": "g"
+    },
+    "g": {
+     "game": "riddles",
+     "cfg": {
+      "title": "Words in the Golden Court",
+      "rule": "Ravana and his court will try to shame, frighten and bribe you. Answer as Rama’s envoy should.",
+      "lives": 1,
+      "unit": "Exchange",
+      "qs": [
+       {
+        "who": "Ravana",
+        "q": "“Vali’s son, serving the man who murdered your father? Join me, and I will make you king of Kishkindha.”",
+        "a": [
+         "“My father gave me to Rama with his last breath. I serve where he sent me.”",
+         "“Kishkindha is mine anyway.”",
+         "“Perhaps — what else would you give?”"
+        ],
+        "k": 0,
+        "why": "Angada honours his father’s dying wish."
+       },
+       {
+        "who": "Prahasta",
+        "q": "“A monkey! Do they send animals as envoys now?”",
+        "a": [
+         "“One animal burned your city last month. Shall I call him back?”",
+         "“I am no animal!”",
+         "Say nothing and look away."
+        ],
+        "k": 0,
+        "why": "Hanuman’s burning of Lanka is still fresh in every mind."
+       },
+       {
+        "who": "Ravana",
+        "q": "“Rama is a beggar in bark. What can he offer Lanka?”",
+        "a": [
+         "“Your life, if you return Sita today.”",
+         "“Gold and cattle.”",
+         "“His kingdom, Ayodhya.”"
+        ],
+        "k": 0,
+        "why": "The message of peace is simple: return Sita and live."
+       },
+       {
+        "who": "Ravana",
+        "q": "“I lifted Mount Kailasa with Shiva on it. Who is this Rama to me?”",
+        "a": [
+         "“And Shiva pressed down one toe and pinned you for a thousand years. Pride is not strength.”",
+         "“Rama can lift two mountains.”",
+         "“That was long ago.”"
+        ],
+        "k": 0,
+        "why": "Ravana’s famous boast had a famous ending."
+       },
+       {
+        "who": "Angada",
+        "q": "You plant your foot on the floor. What do you say to the court?",
+        "a": [
+         "“If any of you can move my foot, Rama will turn back.”",
+         "“Bow before me.”",
+         "“I challenge Ravana to wrestle.”"
+        ],
+        "k": 0,
+        "why": "None of Ravana’s champions can move Angada’s foot."
+       }
+      ],
+      "okText": "Champion after champion strains at your foot. It does not move. Finally Ravana himself rises — and you lift your foot: “Not my feet. Fall at Rama’s.”",
+      "failText": "The court roars with laughter at your misstep. You gather yourself to speak again."
+     },
+     "win": "c",
+     "mission": "r20:main"
+    },
+    "c": {
+     "text": "You leap from the court with Ravana’s crown jewels in your hands and toss them at Rama’s feet. It will be war.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r21",
+   "act": "ramayana-act6",
+   "title": "Indrajit",
+   "genre": "Survival",
+   "pov": {
+    "label": "Lakshmana",
+    "chars": [
+     "lakshmana"
+    ]
+   },
+   "key": "victory",
+   "scene": "lanka",
+   "intro": "Serpent-arrows, a giant who sleeps for half a year, a mountain carried across the world — and a sorcerer’s secret fire.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The war begins. Indrajit, invisible in the clouds, binds you and Lakshmana in Nagapasha — serpent-arrows. You lie as if dead until Garuda, king of birds, sweeps down and the serpents flee from him.",
+     "next": "b"
+    },
+    "b": {
+     "text": "Ravana wakes his brother Kumbhakarna, who sleeps six months at a time. The giant eats a mountain of food, tells Ravana plainly he was wrong to take Sita — and then goes to fight for him anyway, out of love. He falls to your arrows, a hill crashing into the sea.",
+     "next": "c"
+    },
+    "c": {
+     "text": "Then Lakshmana is struck by a terrible shakti weapon and falls, barely breathing. The physician Sushena: “Only the Sanjeevani herb, from Dronagiri in the Himalaya — before dawn.”",
+     "next": "c1"
+    },
+    "c1": {
+     "who": "Hanuman",
+     "char": "hanuman",
+     "label": "Dronagiri",
+     "text": "Hanuman is already in the air. At Dronagiri a thousand herbs glow in the moonlight.",
+     "timed": 12,
+     "def": 1,
+     "choices": [
+      {
+       "t": "Search the slopes for the one true herb.",
+       "to": "h"
+      },
+      {
+       "t": "Lift the whole mountain and fly.",
+       "to": "c2"
+      }
+     ]
+    },
+    "h": {
+     "game": "seek",
+     "cfg": {
+      "title": "The One True Herb",
+      "rule": "Sushena said: “Its leaf has five points, and it glows only when the moon slips behind a cloud.” Watch, then pick. Three tries.",
+      "found": "This is it — the Sanjeevani!",
+      "wait": "The moon drifts in and out of the clouds…"
+     },
+     "win": "h2",
+     "lose": "c2",
+     "mission": "sanjeevani",
+     "onWin": [
+      {
+       "op": "item",
+       "id": "sanjeevani",
+       "add": 1
+      },
+      {
+       "op": "mission",
+       "id": "sanjeevani",
+       "status": "complete"
+      }
+     ]
+    },
+    "h2": {
+     "who": "Sushena",
+     "text": "Hanuman lands with a single leaf, still glowing. Sushena crushes it under Lakshmana’s nose. He breathes. A second leaf goes into your belt — for later.",
+     "next": "d"
+    },
+    "c2": {
+     "text": "Hanuman tears Dronagiri from the earth and carries it across half the world. Sushena finds the herb himself. Lakshmana wakes, asking where the enemy went.",
+     "next": "d"
+    },
+    "d": {
+     "who": "Vibhishana",
+     "char": "vibhishana",
+     "text": "Indrajit kills an illusion of Sita before your eyes, and you collapse in grief. Vibhishana lifts you. “It was maya, Rama! He wants you broken while he completes a sacrifice at the Nikumbhila grove. If he finishes it, he cannot be killed. Send Lakshmana — now.”",
+     "alt": [
+      {
+       "if": {
+        "flag": "guarded"
+       },
+       "text": "Indrajit kills an illusion of Sita before your eyes, and you collapse in grief. Vibhishana, still under guard, shouts until they let him through. “It was maya, Rama! He is at the Nikumbhila grove completing a sacrifice. If he finishes it, he cannot be killed. Let me guide Lakshmana!”"
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "stealth",
+     "cfg": {
+      "title": "The Nikumbhila Grove",
+      "rule": "Now you are Lakshmana. Follow Vibhishana through the dark grove to Indrajit’s sacrificial fire before it is complete.",
+      "exitName": "the sacrificial fire",
+      "guardName": "Indrajit’s sentry",
+      "map": [
+       "##########",
+       "#S...#...#",
+       "#.##.#.#.#",
+       "#........#",
+       "#.##.#.#.#",
+       "#....#..E#",
+       "##########"
+      ],
+      "guards": [
+       {
+        "r": 1,
+        "c": 4,
+        "m": "SSSSNNNN"
+       },
+       {
+        "r": 3,
+        "c": 5,
+        "m": "EEEWWW"
+       }
+      ],
+      "alerts": 2,
+      "turns": 50,
+      "boost": [
+       {
+        "relic": "mainaka",
+        "alerts": 1
+       }
+      ],
+      "win": "You burst into the clearing as Indrajit raises the final offering.",
+      "lose": "A sentry shouts. You fall back into the trees to circle round."
+     },
+     "win": "e",
+     "mission": "r21:main"
+    },
+    "e": {
+     "label": "Indrajit",
+     "text": "Indrajit leaps up from the unfinished sacrifice, cursing his uncle. Three days and nights you fight. At last you fit the Aindrastra to your bow.",
+     "choices": [
+      {
+       "t": "“If Rama is truly devoted to dharma and truth — let this arrow kill Indrajit.”",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Loose it without a word.",
+       "to": "f"
+      }
+     ]
+    },
+    "f": {
+     "text": "The arrow takes Indrajit’s head. Ravana, hearing it, faints, then rises in a terrible grief and rage. He will ride out himself.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r22",
+   "act": "ramayana-act6",
+   "title": "Ravana",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "pushpaka",
+   "scene": "lanka",
+   "intro": "Every choice you made comes to the battlefield. Ten heads, and only one way to end it.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Ravana rides out — and Matali, Indra’s own charioteer, brings you the chariot of the gods.",
+     "next": "d2"
+    },
+    "d2": {
+     "if": {
+      "flag": "vibhishana"
+     },
+     "then": "v1",
+     "else": "v2"
+    },
+    "v1": {
+     "who": "Vibhishana",
+     "char": "vibhishana",
+     "text": "Vibhishana grips your chariot rail. “Cut his heads all you like — they grow back. The nectar of immortality is stored in his navel. When you see your chance, the Brahmastra — there.”",
+     "next": "ag"
+    },
+    "v2": {
+     "text": "Vibhishana watches from among his guards, silent. Whatever he knows about his brother, he keeps.",
+     "next": "ag"
+    },
+    "ag": {
+     "who": "Agastya",
+     "char": "agastya",
+     "text": "Before the duel the sage Agastya appears beside your chariot and teaches you the Aditya Hridayam, the hymn to the sun. Your weariness falls away.",
+     "next": "g"
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "The Duel of Astras",
+      "rule": "Ravana looses a divine weapon each round. Answer with its counter before time runs out.",
+      "need": 8,
+      "needIf": {
+       "if": "f:vibhishana",
+       "need": 5
+      },
+      "armour": 3,
+      "time": 7,
+      "hits": [
+       "You cut a head — and it grows back.",
+       "Another head falls. Another rises.",
+       "Ravana roars from ten mouths."
+      ],
+      "intro": "Ravana’s chariot thunders toward you. Ready?",
+      "startBtn": "Face him",
+      "attacks": [
+       {
+        "n": "Agneyastra",
+        "d": "A rain of fire pours from the sky.",
+        "c": "varuna"
+       },
+       {
+        "n": "Nagastra",
+        "d": "Arrows become a thousand serpents.",
+        "c": "garuda"
+       },
+       {
+        "n": "Tamasastra",
+        "d": "Darkness swallows the battlefield.",
+        "c": "surya"
+       },
+       {
+        "n": "Vayavyastra",
+        "d": "A gale tears at your chariot.",
+        "c": "parvata"
+       }
+      ],
+      "counters": [
+       {
+        "id": "varuna",
+        "n": "Varunastra",
+        "d": "Water"
+       },
+       {
+        "id": "garuda",
+        "n": "Garudastra",
+        "d": "The eagle"
+       },
+       {
+        "id": "surya",
+        "n": "Suryastra",
+        "d": "The sun"
+       },
+       {
+        "id": "parvata",
+        "n": "Parvatastra",
+        "d": "The mountain"
+       }
+      ],
+      "boost": [
+       {
+        "relic": "sanjeevani",
+        "armour": 1
+       }
+      ],
+      "finale": {
+       "btn": "Loose the Brahmastra",
+       "text": "Ravana staggers. Agastya’s hymn burns in your mind.",
+       "textIf": {
+        "if": "f:vibhishana",
+        "text": "Ravana’s guard drops. You remember Vibhishana’s words — the navel."
+       }
+      },
+      "lose": "Your armour is shattered. Matali wheels the chariot away to safety. Breathe — and ride out again."
+     },
+     "win": "e",
+     "mission": "r22:main"
+    },
+    "e": {
+     "label": "Ravana falls",
+     "text": "The Brahmastra finds its mark. Ravana — scholar, devotee of Shiva, king of a golden city — falls from his chariot. Mandodari runs onto the battlefield and weeps over him: “I told you. I told you.”",
+     "choices": [
+      {
+       "t": "Send Lakshmana to learn statecraft from the dying king.",
+       "to": "e2",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "ravanaLesson",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Ask Vibhishana to give his brother full royal rites.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "e2": {
+     "who": "Ravana",
+     "char": "ravana",
+     "text": "Lakshmana kneels at Ravana’s feet. The dying king speaks: “Do good without delay. Delay what is evil. I delayed nothing evil — and lost everything.”",
+     "next": "f"
+    },
+    "f": {
+     "label": "Before the fire",
+     "text": "Sita is brought before the assembly. Vanaras, rakshasas, the gods themselves are watching. Sita asks Lakshmana to build a fire.",
+     "choices": [
+      {
+       "t": "Stop her. “There is no need.”",
+       "to": "f2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Let her walk. Your heart burns with the pyre.",
+       "to": "f3"
+      }
+     ]
+    },
+    "f2": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "“Not for you, my lord. For the world that will ask.” She walks into the flames — and Agni himself lifts her out, unburnt, and places her hand in yours.",
+     "next": "g2",
+     "whatIf": true
+    },
+    "f3": {
+     "text": "She walks into the flames without looking back. Agni himself lifts her out, unburnt, and places her hand in yours. Neither of you speaks of it again.",
+     "next": "g2"
+    },
+    "g2": {
+     "text": "Vibhishana offers you the Pushpaka Vimana. The fourteenth year is nearly done; Bharata’s fire is waiting. You fly north, Sita pointing out every place below: here we met Hanuman, here Jatayu fell, here was our hut.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r23",
+   "act": "ramayana-act7",
+   "title": "Ram Rajya",
+   "genre": "Empire Building",
+   "pov": {
+    "label": "Rama",
+    "chars": [
+     "rama"
+    ]
+   },
+   "key": "crown",
+   "scene": "ramrajya",
+   "intro": "Twelve years to build the kingdom the world will remember. Then one rumour, and the hardest choice of all.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The Pushpaka Vimana lands at Nandigram on the last day of the fourteenth year. Bharata, in bark garments, holds your padukas above his head.",
+     "alt": [
+      {
+       "if": {
+        "stat": "bharata",
+        "op": ">=",
+        "value": 2
+       },
+       "text": "The Pushpaka Vimana lands at Nandigram on the last day of the fourteenth year. Bharata runs to you before it touches the ground, your padukas held above his head, laughing and weeping at once."
+      }
+     ],
+     "next": "b"
+    },
+    "b": {
+     "who": "Bharata",
+     "char": "bharata",
+     "text": "“I kept the kingdom as a trust. Here is your treasury — ten times what it was.” He places the padukas back on your feet.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Vasishtha",
+     "char": "vasishtha",
+     "text": "Ayodhya lights a lamp in every window — the first Deepavali. Vasishtha places the crown on your head. “Now, Rama, pay the debt.”",
+     "alt": [
+      {
+       "if": {
+        "flag": "curious"
+       },
+       "text": "Ayodhya lights a lamp in every window — the first Deepavali. Vasishtha places the crown on your head. “You once asked me why a prince must learn. Now, Rama, pay the debt.”"
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "kingdom",
+     "cfg": {
+      "title": "Twelve Years of Ram Rajya",
+      "rule": "Build Ayodhya. Spend gold on works, set a fair tax, and answer the petitions that come each year.",
+      "years": 12,
+      "goal": 60,
+      "builds": [
+       {
+        "id": "field",
+        "n": "Fields & canals",
+        "c": 6,
+        "d": "+4 grain a year",
+        "y": {
+         "grain": 4
+        }
+       },
+       {
+        "id": "market",
+        "n": "Market",
+        "c": 10,
+        "d": "+3 gold, +1 prosperity a year",
+        "y": {
+         "gold": 3,
+         "pros": 1
+        }
+       },
+       {
+        "id": "gurukul",
+        "n": "Gurukul",
+        "c": 10,
+        "d": "+1 dharma, +1 prosperity a year",
+        "y": {
+         "dharma": 1,
+         "pros": 1
+        }
+       },
+       {
+        "id": "temple",
+        "n": "Temple",
+        "c": 12,
+        "d": "+2 dharma, +1 happiness a year",
+        "y": {
+         "dharma": 2,
+         "happy": 1
+        }
+       },
+       {
+        "id": "rest",
+        "n": "Dharmashala",
+        "c": 8,
+        "d": "+2 happiness a year",
+        "y": {
+         "happy": 2
+        }
+       },
+       {
+        "id": "granary",
+        "n": "Granary & wells",
+        "c": 8,
+        "d": "Protects against drought",
+        "y": {}
+       },
+       {
+        "id": "camp",
+        "n": "Border camp",
+        "c": 9,
+        "d": "Protects against raids",
+        "y": {}
+       }
+      ],
+      "own": {
+       "field": 1
+      },
+      "events": [
+       {
+        "t": "Drought withers the eastern fields.",
+        "ifOwn": "granary",
+        "okA": [
+         {
+          "n": "The granaries hold. Distribute grain.",
+          "fx": {
+           "happy": 3
+          }
+         }
+        ],
+        "a": [
+         {
+          "n": "Open the treasury to buy grain (−8 gold)",
+          "fx": {
+           "gold": -8,
+           "happy": 2
+          }
+         },
+         {
+          "n": "Ration strictly",
+          "fx": {
+           "happy": -10,
+           "pros": -4
+          }
+         }
+        ]
+       },
+       {
+        "t": "Raiders strike a border village.",
+        "ifOwn": "camp",
+        "okA": [
+         {
+          "n": "The border camp repels them.",
+          "fx": {
+           "pros": 2
+          }
+         }
+        ],
+        "a": [
+         {
+          "n": "Pay them off (−6 gold)",
+          "fx": {
+           "gold": -6,
+           "dharma": -2
+          }
+         },
+         {
+          "n": "Send Lakshmana",
+          "fx": {
+           "pros": -5,
+           "happy": 2
+          }
+         }
+        ]
+       },
+       {
+        "t": "A dog limps into court, struck by a mendicant for no reason, and asks for justice.",
+        "a": [
+         {
+          "n": "Hear the dog’s case as you would any citizen’s",
+          "fx": {
+           "dharma": 8
+          }
+         },
+         {
+          "n": "Dismiss it — the court has weightier matters",
+          "fx": {
+           "dharma": -5
+          }
+         }
+        ]
+       },
+       {
+        "t": "Sages beg protection from the tyrant Lavanasura of Madhuvana.",
+        "a": [
+         {
+          "n": "Send Shatrughna with an army (−5 gold)",
+          "fx": {
+           "gold": -5,
+           "pros": 6,
+           "dharma": 3
+          }
+         },
+         {
+          "n": "Send envoys first",
+          "fx": {
+           "dharma": 2,
+           "pros": -2
+          }
+         }
+        ]
+       },
+       {
+        "t": "The anniversary of your return. The city wants lamps.",
+        "a": [
+         {
+          "n": "Hold a grand Deepotsava (−5 gold)",
+          "fx": {
+           "gold": -5,
+           "happy": 10
+          }
+         },
+         {
+          "n": "Modest prayers in every home",
+          "fx": {
+           "dharma": 3
+          }
+         }
+        ]
+       },
+       {
+        "t": "Traders arrive from Kishkindha and Lanka.",
+        "a": [
+         {
+          "n": "Open the markets to them",
+          "fx": {
+           "gold": 8,
+           "pros": 5
+          }
+         },
+         {
+          "n": "Protect local crafts",
+          "fx": {
+           "happy": 4
+          }
+         }
+        ]
+       },
+       {
+        "t": "Hanuman asks for nothing but to keep serving you.",
+        "a": [
+         {
+          "n": "Embrace him before the court",
+          "fx": {
+           "dharma": 2,
+           "happy": 3
+          }
+         }
+        ]
+       },
+       {
+        "t": "Villagers report a corrupt tax collector.",
+        "a": [
+         {
+          "n": "Dismiss him and repay the villagers (−4 gold)",
+          "fx": {
+           "gold": -4,
+           "dharma": 5,
+           "happy": 3
+          }
+         },
+         {
+          "n": "A warning will do",
+          "fx": {
+           "dharma": -3
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "No one in Ayodhya goes hungry, no door is locked, and the old say they have never seen such a reign. They begin to call it Ram Rajya.",
+      "good": "Ayodhya is prosperous and largely content — a good reign, if not yet the golden age.",
+      "fail": "The kingdom strains under your rule. Vasishtha counsels you to begin the reign again, more wisely."
+     },
+     "win": "d",
+     "mission": "r23:main"
+    },
+    "d": {
+     "label": "The washerman’s words",
+     "text": "Twelve years into your reign, your spies bring a story from the riverbank: a washerman, quarrelling with his wife, shouted that he is “not like the king, who took back a wife who lived in another man’s house.” The words are spreading. Sita is with child.",
+     "timed": 15,
+     "def": 0,
+     "choices": [
+      {
+       "t": "A king must be beyond whisper. Send Sita to Valmiki’s ashram.",
+       "to": "x1",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "endBurden",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Stand by Sita before the people. Let the rumour break on you.",
+       "to": "x2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        },
+        {
+         "op": "flag",
+         "id": "endHusband",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Summon the whole city — and let Sita speak for herself.",
+       "to": "x3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "endVoice",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "x1": {
+     "text": "Lakshmana drives her to the forest, weeping the whole way, and leaves her near Valmiki’s ashram. The sage takes her in as a daughter. You perform every rite thereafter with a golden image of Sita beside you, and never take another wife.",
+     "next": "end"
+    },
+    "x2": {
+     "text": "You stand on the palace steps. “A king who abandons the innocent to silence a rumour is no king. If dharma cannot protect one woman, it protects no one.” Some murmur. Most bow. The washerman himself comes to apologise.",
+     "next": "end",
+     "whatIf": true
+    },
+    "x3": {
+     "text": "The city gathers. Sita stands alone before it. “I walked through fire once, for a world that would ask. I will not walk again. Judge me, if you dare, by what I have done.” No one speaks. Then an old woman bows — and then a thousand.",
+     "next": "end",
+     "whatIf": true
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "r24",
+   "act": "ramayana-act7",
+   "title": "Luv and Kusha",
+   "genre": "Luck & Strategy",
+   "pov": {
+    "label": "Shatrughna, then Rama",
+    "chars": [
+     "shatrughna",
+     "rama"
+    ]
+   },
+   "key": "song",
+   "scene": "ramrajya",
+   "intro": "A horse that must wander the world for a year. Two boys who sing a story you know too well. The end of the Ramayana.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Years pass. You perform the great Ashwamedha sacrifice: a consecrated horse wanders freely for a year, and any king who stops it must fight Ayodhya. Shatrughna follows it with the army.",
+     "alt": [
+      {
+       "if": {
+        "flag": "endBurden"
+       },
+       "text": "Years pass. In Valmiki’s ashram, Sita has borne twin sons — Luv and Kusha — whom you have never seen. You perform the great Ashwamedha sacrifice: a consecrated horse wanders freely for a year, and Shatrughna follows it with the army."
+      }
+     ],
+     "next": "g"
+    },
+    "g": {
+     "game": "dicetrack",
+     "cfg": {
+      "title": "The Wandering Horse",
+      "rule": "Shatrughna’s columns must follow the horse through all four quarters of the earth within a year.",
+      "turns": 8,
+      "mode": "all",
+      "unit": "Season",
+      "goBtn": "Follow the horse",
+      "tracks": [
+       {
+        "id": "N",
+        "n": "North",
+        "lead": "Pushkala",
+        "len": 5
+       },
+       {
+        "id": "E",
+        "n": "East",
+        "lead": "Shatrughna",
+        "len": 5
+       },
+       {
+        "id": "S",
+        "n": "South",
+        "lead": "Hanuman",
+        "len": 5
+       },
+       {
+        "id": "W",
+        "n": "West",
+        "lead": "Lakshmana",
+        "len": 5
+       }
+      ],
+      "labels": {
+       "side": "Following the horse",
+       "done": "Every king bows"
+      },
+      "startMsg": "Every die must go; a quarter is done when its kings bow.",
+      "boost": [
+       {
+        "relic": "shabari",
+        "rerolls": 1
+       }
+      ],
+      "win": "Every king of the four quarters bows to Ayodhya — every king but one hermitage.",
+      "lose": "The year runs out before the horse has crossed the world. The priests declare the sacrifice must begin again."
+     },
+     "win": "b",
+     "mission": "r24:main"
+    },
+    "b": {
+     "if": {
+      "flag": "endBurden"
+     },
+     "then": "c1",
+     "else": "c2"
+    },
+    "c1": {
+     "text": "Near Valmiki’s ashram, two boys of eleven catch the horse and tie it to a tree. They defeat Shatrughna. They defeat Lakshmana. They bind Hanuman with vines — and Hanuman, laughing, lets them. At last you come yourself — and the boys sing for you the story Valmiki taught them: your own life, from the first verse.",
+     "next": "d1"
+    },
+    "d1": {
+     "who": "Valmiki",
+     "char": "valmiki",
+     "label": "The song",
+     "text": "When the song ends, Valmiki stands. “These are your sons, Rama. And Sita is pure — I swear it on all my years of penance.” Sita is brought before the assembly. You speak.",
+     "choices": [
+      {
+       "t": "“Let her swear it here, before all, and I will take her back.”",
+       "to": "z1"
+      },
+      {
+       "t": "Kneel before her and ask her forgiveness.",
+       "to": "z2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "sita",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "z1": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "Sita looks at the earth. “If I have never thought of anyone but Rama, in mind, word or deed — Mother Earth, take me back.” The ground opens. Bhumi Devi rises on a golden throne, embraces her daughter, and carries her down. The earth closes. You never see her again.",
+     "next": "e1"
+    },
+    "z2": {
+     "who": "Sita",
+     "char": "sita",
+     "text": "You kneel. A great silence. Sita lays her hand once on your head. “I forgive you, my lord. But I am tired of being asked.” She turns to the earth. “Mother — take me home.” The ground opens on a golden throne, and Bhumi Devi carries her down. You hold your sons and do not let go.",
+     "next": "e1",
+     "whatIf": true
+    },
+    "c2": {
+     "text": "The horse comes home. At the great sacrifice two boys with the voices of birds — your own sons, Luv and Kusha, raised in Ayodhya and taught by Valmiki — sing his poem before the assembly: your own life, from the first verse. Sita sits beside you, the only queen at the sacrifice, and you see the whole court weeping.",
+     "next": "d2",
+     "whatIf": true
+    },
+    "d2": {
+     "if": {
+      "flag": "endHusband"
+     },
+     "then": "e2",
+     "else": "e3",
+     "whatIf": true
+    },
+    "e1": {
+     "text": "Years later, when your time is done, you walk into the Sarayu with all of Ayodhya behind you, and return to who you always were. The song does not end. It is still being sung.",
+     "next": "end1"
+    },
+    "e2": {
+     "text": "When your time is done, you and Sita walk into the Sarayu together, and all of Ayodhya follows. The song does not end. It is still being sung.",
+     "next": "end2",
+     "whatIf": true
+    },
+    "e3": {
+     "text": "When your time is done, you and Sita walk into the Sarayu together — she a half-step ahead, as she always was when it mattered. The song does not end. It is still being sung.",
+     "next": "end3",
+     "whatIf": true
+    },
+    "end1": {
+     "end": true,
+     "ending": "burden"
+    },
+    "end2": {
+     "end": true,
+     "ending": "husband"
+    },
+    "end3": {
+     "end": true,
+     "ending": "voice"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "_note": "Exactly four levels. Stories may override `minigame` and `timedChoiceMul` per level in their pack (story.difficulty).",
+ "order": [
+  "guided",
+  "assisted",
+  "unassisted",
+  "immersive"
+ ],
+ "levels": {
+  "guided": {
+   "n": "Guided",
+   "xp": 1,
+   "info": "exact",
+   "timedChoiceMul": 1.5,
+   "minigame": {
+    "easyAfterFails": 1,
+    "timeMul": 1.4,
+    "hard": false
+   },
+   "rules": [
+    "See the exact, immediate effect of every choice on attributes and relationships before you commit.",
+    "Generous timers; after one failed attempt, challenges ease.",
+    "Long-term consequences stay hidden."
+   ]
+  },
+  "assisted": {
+   "n": "Assisted",
+   "xp": 1.5,
+   "info": "qualitative",
+   "timedChoiceMul": 1.2,
+   "minigame": {
+    "easyAfterFails": 2,
+    "timeMul": 1.15,
+    "hard": false
+   },
+   "rules": [
+    "See the general direction of each choice (who it pleases, what it risks), never the numbers.",
+    "Slightly longer timers; after two failed attempts, challenges ease."
+   ]
+  },
+  "unassisted": {
+   "n": "Unassisted",
+   "xp": 2,
+   "info": "none",
+   "timedChoiceMul": 1,
+   "minigame": {
+    "easyAfterFails": null,
+    "timeMul": 1,
+    "hard": false
+   },
+   "rules": [
+    "Only the choices and their requirements. No hints about consequences.",
+    "Challenges never ease \u2014 retry as often as you like."
+   ]
+  },
+  "immersive": {
+   "n": "Immersive",
+   "xp": 3,
+   "info": "character",
+   "timedChoiceMul": 0.85,
+   "minigame": {
+    "easyAfterFails": null,
+    "timeMul": 0.85,
+    "hard": true
+   },
+   "rules": [
+    "You see only what your current character would sense \u2014 through their bonds and experience. Their judgement can be wrong.",
+    "Tighter timers and harder challenges. Challenges never ease."
+   ]
+  }
+ }
+}

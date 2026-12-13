@@ -1,0 +1,6676 @@
+{
+ "schema": 3,
+ "id": "mahabharata",
+ "version": "3.0.0",
+ "title": "Mahabharata",
+ "dev": "महाभारत",
+ "category": "hindu-epics",
+ "genres": {
+  "primary": "Mythological Epic",
+  "secondary": [
+   "Psychological Strategy",
+   "Luck & Strategy",
+   "Survival",
+   "Mystery & Investigation",
+   "Life Simulation",
+   "Resource Management",
+   "Empire Building",
+   "Competitive Puzzle"
+  ]
+ },
+ "source": {
+  "kind": "traditional",
+  "basis": "Vyasa’s Mahabharata",
+  "note": "Follows Vyasa’s Mahabharata, with some episodes as they are popularly told (for example, Draupadi’s words to Karna at the swayamvar). Many traditional versions exist. Paths marked What-if are fictional gameplay interpretations, not scripture."
+ },
+ "blurb": "Live the great war of the Bharatas through all eighteen parvas — a vow, a game of dice, thirteen years of exile, the Gita on the battlefield, and the last climb to heaven.",
+ "cover": [
+  "krishna",
+  "arjuna",
+  "draupadi"
+ ],
+ "coverScene": "kurukshetra",
+ "availability": {
+  "type": "open"
+ },
+ "structure": {
+  "act": "Parva",
+  "chapterUnlock": {
+   "currency": "mudras",
+   "cost": 3
+  }
+ },
+ "control": {
+  "mode": "dynamic",
+  "note": "Each chapter fixes who you play; the story switches between characters."
+ },
+ "economy": {
+  "enabled": false
+ },
+ "time": {
+  "mode": "narrative"
+ },
+ "inventory": {
+  "capacity": "unlimited"
+ },
+ "attributes": {
+  "dharma": {
+   "n": "Dharma",
+   "kind": "attribute",
+   "category": "custom",
+   "min": -30,
+   "max": 40,
+   "start": 0,
+   "visible": true
+  },
+  "krishna": {
+   "n": "Krishna",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "draupadi": {
+   "n": "Draupadi",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "karna": {
+   "n": "Karna",
+   "kind": "relationship",
+   "dimension": "trust",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  },
+  "brothers": {
+   "n": "Brotherhood",
+   "kind": "relationship",
+   "dimension": "loyalty",
+   "min": -20,
+   "max": 30,
+   "start": 0,
+   "visible": true
+  }
+ },
+ "characters": {
+  "devavrata": {
+   "n": "Devavrata",
+   "role": "Prince of Hastinapura",
+   "names": [
+    "Devavrata"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#19120d",
+    "beard": "short",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#2f5f9a",
+    "accent": "#e9c56a",
+    "halo": "#9fd0dc",
+    "item": "bow",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "bhishma": {
+   "n": "Bhishma",
+   "role": "Grandsire of the Kurus",
+   "names": [
+    "Bhishma"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#ebe6dc",
+    "beard": "long",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#e6e0cf",
+    "accent": "#d9b46a",
+    "halo": "#dfe6d8",
+    "item": "bow",
+    "extra": [
+     "old",
+     "kundala"
+    ]
+   }
+  },
+  "amba": {
+   "n": "Amba",
+   "role": "Princess of Kashi",
+   "names": [
+    "Amba"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#9a1a2a",
+    "accent": "#f2b33d",
+    "halo": "#e8452c",
+    "item": "garland",
+    "fem": true,
+    "extra": [
+     "nath",
+     "stern"
+    ]
+   }
+  },
+  "kunti": {
+   "n": "Kunti",
+   "role": "Mother of the Pandavas",
+   "names": [
+    "Kunti"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "veil",
+    "tilak": "none",
+    "garment": "#efe8da",
+    "accent": "#c9a96a",
+    "halo": "#f3d59a",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "karna": {
+   "n": "Karna",
+   "role": "Son of the Sun, raised by a charioteer",
+   "names": [
+    "Karna",
+    "Radheya"
+   ],
+   "portrait": {
+    "skin": "#e8b35a",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut",
+    "tilak": "dot",
+    "garment": "#d98c2b",
+    "accent": "#ffd86a",
+    "halo": "#ffb84a",
+    "item": "bow",
+    "extra": [
+     "kavacha",
+     "kundala",
+     "sunhalo"
+    ]
+   }
+  },
+  "bhima": {
+   "n": "Bhima",
+   "role": "Second of the Pandavas",
+   "names": [
+    "Bhima"
+   ],
+   "portrait": {
+    "skin": "#b98150",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut-low",
+    "tilak": "namam",
+    "garment": "#7a3a1a",
+    "accent": "#e9b23d",
+    "halo": "#d98c2b",
+    "item": "mace",
+    "extra": [
+     "broad",
+     "kundala"
+    ]
+   }
+  },
+  "drona": {
+   "n": "Drona",
+   "role": "Teacher of the princes",
+   "names": [
+    "Drona"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#d8d2c6",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#e6e0cf",
+    "accent": "#c9772f",
+    "halo": "#f3d59a",
+    "item": "bow",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "ekalavya": {
+   "n": "Ekalavya",
+   "role": "Nishada prince and archer",
+   "names": [
+    "Ekalavya"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#19120d",
+    "crown": "feather",
+    "tilak": "dot",
+    "garment": "#4a6a3a",
+    "accent": "#c9a26a",
+    "halo": "#8fbf7a",
+    "item": "bow"
+   }
+  },
+  "kripa": {
+   "n": "Kripa",
+   "role": "Teacher of the Kurus",
+   "names": [
+    "Kripa"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#d8d2c6",
+    "beard": "short-white",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#e6e0cf",
+    "accent": "#7a9aa8",
+    "halo": "#c9d8e0",
+    "item": "none",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "arjuna": {
+   "n": "Arjuna",
+   "role": "Third of the Pandavas",
+   "names": [
+    "Arjuna"
+   ],
+   "portrait": {
+    "skin": "#a7774a",
+    "hair": "#19120d",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#e9e3d2",
+    "accent": "#f2b33d",
+    "halo": "#7fc3c9",
+    "item": "bow",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "yudhishthira": {
+   "n": "Yudhishthira",
+   "role": "Eldest of the Pandavas",
+   "names": [
+    "Yudhishthira"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#19120d",
+    "beard": "short",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#efe2b8",
+    "accent": "#c9a03d",
+    "halo": "#f3e2a0",
+    "item": "spear",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "draupadi": {
+   "n": "Draupadi",
+   "role": "Born of the sacrificial fire",
+   "names": [
+    "Draupadi",
+    "Panchali"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#b8202e",
+    "accent": "#f2b33d",
+    "halo": "#e8452c",
+    "item": "lotus",
+    "fem": true,
+    "extra": [
+     "nath",
+     "loosehair"
+    ]
+   }
+  },
+  "krishna": {
+   "n": "Krishna",
+   "role": "Prince of the Yadavas",
+   "names": [
+    "Krishna"
+   ],
+   "portrait": {
+    "skin": "#3f6fc2",
+    "hair": "#19120d",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#f2c23d",
+    "accent": "#f6e2b0",
+    "halo": "#7fc3c9",
+    "item": "flute",
+    "extra": [
+     "feather",
+     "kundala"
+    ]
+   }
+  },
+  "vidura": {
+   "n": "Vidura",
+   "role": "The wise minister",
+   "names": [
+    "Vidura"
+   ],
+   "portrait": {
+    "skin": "#b98150",
+    "hair": "#a8a296",
+    "beard": "short-white",
+    "crown": "cloth",
+    "tilak": "namam",
+    "garment": "#e6e0cf",
+    "accent": "#5a7a8a",
+    "halo": "#c9d8e0",
+    "item": "scroll"
+   }
+  },
+  "duryodhana": {
+   "n": "Duryodhana",
+   "role": "Eldest of the Kauravas",
+   "names": [
+    "Duryodhana"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#19120d",
+    "beard": "mustache",
+    "crown": "mukut",
+    "tilak": "tripundra",
+    "garment": "#2a3a7a",
+    "accent": "#f2b33d",
+    "halo": "#5a6aa8",
+    "item": "mace",
+    "extra": [
+     "kundala",
+     "stern"
+    ]
+   }
+  },
+  "shakuni": {
+   "n": "Shakuni",
+   "role": "Prince of Gandhara",
+   "names": [
+    "Shakuni"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "beard": "pointed",
+    "crown": "turban",
+    "tilak": "none",
+    "garment": "#3a5a3a",
+    "accent": "#c9a03d",
+    "halo": "#5a7a4a",
+    "item": "dice",
+    "extra": [
+     "stern"
+    ]
+   }
+  },
+  "gandhari": {
+   "n": "Gandhari",
+   "role": "Queen of Hastinapura",
+   "names": [
+    "Gandhari"
+   ],
+   "portrait": {
+    "skin": "#efc79c",
+    "hair": "#19120d",
+    "crown": "tiara",
+    "tilak": "bindi",
+    "garment": "#4a2a5a",
+    "accent": "#d9b46a",
+    "halo": "#8a6aa8",
+    "item": "none",
+    "fem": true,
+    "extra": [
+     "blindfold",
+     "nath"
+    ]
+   }
+  },
+  "dhritarashtra": {
+   "n": "Dhritarashtra",
+   "role": "The blind king",
+   "names": [
+    "Dhritarashtra"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#ebe6dc",
+    "beard": "short-white",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#5a2a1a",
+    "accent": "#f2b33d",
+    "halo": "#a87a5a",
+    "item": "none",
+    "extra": [
+     "closedeyes",
+     "old",
+     "kundala"
+    ]
+   }
+  },
+  "abhimanyu": {
+   "n": "Abhimanyu",
+   "role": "Arjuna’s son",
+   "names": [
+    "Abhimanyu"
+   ],
+   "portrait": {
+    "skin": "#b9814f",
+    "hair": "#19120d",
+    "crown": "mukut-low",
+    "tilak": "namam",
+    "garment": "#e8452c",
+    "accent": "#f2b33d",
+    "halo": "#f2a33d",
+    "item": "wheel",
+    "extra": [
+     "young",
+     "kundala"
+    ]
+   }
+  },
+  "ashwatthama": {
+   "n": "Ashwatthama",
+   "role": "Drona’s son",
+   "names": [
+    "Ashwatthama"
+   ],
+   "portrait": {
+    "skin": "#e3b27c",
+    "hair": "#19120d",
+    "beard": "short",
+    "crown": "jata",
+    "tilak": "gem",
+    "garment": "#4a2a2a",
+    "accent": "#c9a03d",
+    "halo": "#6a3a3a",
+    "item": "bow",
+    "extra": [
+     "fierce"
+    ]
+   }
+  },
+  "balarama": {
+   "n": "Balarama",
+   "role": "Krishna’s elder brother",
+   "names": [
+    "Balarama"
+   ],
+   "portrait": {
+    "skin": "#f0e0c8",
+    "hair": "#19120d",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#2a4a8a",
+    "accent": "#f2b33d",
+    "halo": "#9fb8e0",
+    "item": "plough",
+    "extra": [
+     "kundala"
+    ]
+   }
+  },
+  "vyasa": {
+   "n": "Vyasa",
+   "role": "Sage and author of the epic",
+   "names": [
+    "Vyasa"
+   ],
+   "portrait": {
+    "skin": "#8a5a36",
+    "hair": "#ebe6dc",
+    "beard": "long",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#c9772f",
+    "accent": "#e9c27a",
+    "halo": "#f0c27a",
+    "item": "scroll",
+    "extra": [
+     "old"
+    ]
+   }
+  },
+  "hanuman": {
+   "n": "Hanuman",
+   "role": "Son of the wind, on Arjuna’s banner",
+   "names": [
+    "Hanuman"
+   ],
+   "portrait": {
+    "face": "monkey",
+    "skin": "#d9762f",
+    "muzzle": "#f0c08a",
+    "hair": "#7a3a12",
+    "crown": "mukut",
+    "tilak": "namam",
+    "garment": "#e8452c",
+    "accent": "#f2b33d",
+    "halo": "#f2a33d",
+    "item": "mace",
+    "extra": [
+     "kundala",
+     "old"
+    ]
+   }
+  },
+  "kirata": {
+   "n": "Shiva, as the Kirata",
+   "role": "A hunter on the mountain",
+   "names": [
+    "The Kirata",
+    "Shiva"
+   ],
+   "portrait": {
+    "skin": "#7d8fa6",
+    "hair": "#2a2420",
+    "crown": "jata",
+    "tilak": "tripundra",
+    "garment": "#6a5a3a",
+    "accent": "#d9c9a0",
+    "halo": "#cfe0ea",
+    "item": "bow",
+    "extra": [
+     "moon",
+     "serpent"
+    ]
+   }
+  }
+ },
+ "items": {
+  "vow": {
+   "n": "Bhishma’s Vow",
+   "d": "A promise so terrible the gods named him for it.",
+   "i": "scroll",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "ambagarland": {
+   "n": "Amba’s Lotus Garland",
+   "d": "The ever-fresh garland of Kartikeya. Whoever wears it will kill Bhishma.",
+   "i": "varmala",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "durvasa": {
+   "n": "Durvasa’s Mantra",
+   "d": "The mantra that could call down any god — and did.",
+   "i": "mantra",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "ring": {
+   "n": "Drona’s Ring",
+   "d": "Fished from a well with blades of grass, it brought a teacher to Hastinapura.",
+   "i": "ring",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "birdeye": {
+   "n": "The Bird’s Eye",
+   "d": "The only thing Arjuna saw.",
+   "i": "eye",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "riddle": {
+   "n": "Vidura’s Riddle",
+   "d": "A warning in a foreign tongue that saved six lives.",
+   "i": "scroll",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "cart": {
+   "n": "Bakasura’s Cart",
+   "d": "Bhima ate the demon’s dinner before he ate the demon.",
+   "i": "pushpaka",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "draupadigarland": {
+   "n": "Draupadi’s Garland",
+   "d": "Won by an arrow through a turning fish’s eye.",
+   "i": "varmala",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "gandiva": {
+   "n": "Gandiva",
+   "d": "The bow of Varuna, given to Arjuna at the burning of Khandava.",
+   "i": "bow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "rajasuya": {
+   "n": "Rajasuya Crown",
+   "d": "Yudhishthira, emperor of the world — for a little while.",
+   "i": "crown",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "boons": {
+   "n": "Draupadi’s Boons",
+   "d": "The freedom of five men, won by one woman’s question.",
+   "i": "chudamani",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "akshaya": {
+   "n": "Akshaya Patra",
+   "d": "Surya’s gift: a pot that never empties until Draupadi has eaten.",
+   "i": "pot",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "pashupata": {
+   "n": "Pashupatastra",
+   "d": "Shiva’s own weapon, given after the hunter’s duel.",
+   "i": "arrow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "yaksha": {
+   "n": "Blessing of the Yaksha",
+   "d": "Dharma’s promise: in the thirteenth year, no one will know you.",
+   "i": "drop",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "disguise": {
+   "n": "Brihannala’s Anklets",
+   "d": "The greatest archer alive spent a year teaching dance.",
+   "i": "mask",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "shami": {
+   "n": "Weapons of the Shami Tree",
+   "d": "Hidden in a tree, wrapped like a corpse, for a year.",
+   "i": "tree",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "charioteer": {
+   "n": "Krishna’s Reins",
+   "d": "Arjuna chose one unarmed man over a whole army.",
+   "i": "chakra",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "vishvarupa": {
+   "n": "Glimpse of the Vishvarupa",
+   "d": "For a moment, the court of Hastinapura saw what Krishna is.",
+   "i": "eye",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "gita": {
+   "n": "The Bhagavad Gita",
+   "d": "Seven hundred verses spoken between two armies.",
+   "i": "book",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "arrowbed": {
+   "n": "Bhishma’s Bed of Arrows",
+   "d": "He chose to wait on it for the sun to turn north.",
+   "i": "arrow",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "abhimanyu": {
+   "n": "Abhimanyu’s Wheel",
+   "d": "He fought the last of it with a chariot wheel.",
+   "i": "shield",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "sunset": {
+   "n": "The False Sunset",
+   "d": "Krishna’s discus hid the sun — for one moment.",
+   "i": "sun",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "halftruth": {
+   "n": "The Half-Truth",
+   "d": "“Ashwatthama is dead.” After it, Yudhishthira’s chariot touched the earth.",
+   "i": "scroll",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "wheel": {
+   "n": "Karna’s Chariot Wheel",
+   "d": "Stuck in the earth, as a brahmin once cursed.",
+   "i": "chakra",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "mace": {
+   "n": "Duryodhana’s Broken Mace",
+   "d": "The last weapon of the Kauravas.",
+   "i": "mace",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "gem": {
+   "n": "Ashwatthama’s Gem",
+   "d": "Cut from his forehead and given to Draupadi.",
+   "i": "chudamani",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "tarpana": {
+   "n": "Water for the Fallen",
+   "d": "Offered at last for Karna, by the brothers who never knew him.",
+   "i": "drop",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "shanti": {
+   "n": "Bhishma’s Counsel",
+   "d": "All the wisdom of rulership, given from a bed of arrows.",
+   "i": "book",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "knowledge"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "horse": {
+   "n": "The Ashwamedha Horse",
+   "d": "Thirty-six years of rule, and one last wandering.",
+   "i": "horse",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "svarga": {
+   "n": "Gates of Svarga",
+   "d": "At the end of the road, one last test.",
+   "i": "key",
+   "rarity": "regular",
+   "categories": [
+    "progression-key",
+    "collectible"
+   ],
+   "usage": [
+    "permanent",
+    "progression"
+   ],
+   "capacityExempt": true
+  },
+  "nagaloka": {
+   "n": "Nectar of the Nagas",
+   "d": "One extra armour in the mace duel.",
+   "i": "drop",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "ekalavya": {
+   "n": "Ekalavya’s Respect",
+   "d": "One extra arrow in every archery trial.",
+   "i": "bow",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "banner": {
+   "n": "Hanuman’s Banner",
+   "d": "One extra armour in every battle on Kurukshetra.",
+   "i": "shield",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "saugandhika": {
+   "n": "Saugandhika Lotus",
+   "d": "More resolve on the final journey.",
+   "i": "ahalya",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  },
+  "vyuha": {
+   "n": "The Unfinished Lesson",
+   "d": "More turns to break into the Chakravyuha.",
+   "i": "chakra",
+   "rarity": "rare",
+   "categories": [
+    "collectible",
+    "relationship-item"
+   ],
+   "usage": [
+    "passive"
+   ],
+   "capacityExempt": true
+  }
+ },
+ "missions": {
+  "nagaloka": {
+   "n": "The Kingdom Under the River",
+   "type": "hidden",
+   "reward": {
+    "item": "nagaloka"
+   }
+  },
+  "ekalavya": {
+   "n": "The Archer in the Forest",
+   "type": "hidden",
+   "reward": {
+    "item": "ekalavya"
+   }
+  },
+  "banner": {
+   "n": "The Old Monkey’s Tail",
+   "type": "hidden",
+   "reward": {
+    "item": "banner"
+   }
+  },
+  "saugandhika": {
+   "n": "The Thousand-Petalled Flower",
+   "type": "hidden",
+   "reward": {
+    "item": "saugandhika"
+   }
+  },
+  "vyuha": {
+   "n": "A Story Told in the Dark",
+   "type": "hidden",
+   "reward": {
+    "item": "vyuha"
+   }
+  },
+  "m1:main": {
+   "n": "Ganga’s Son",
+   "type": "mandatory"
+  },
+  "m2:main": {
+   "n": "The Princesses of Kashi",
+   "type": "mandatory"
+  },
+  "m3:main": {
+   "n": "Kunti’s Secret",
+   "type": "mandatory"
+  },
+  "m4:main": {
+   "n": "The Princes of Hastinapura",
+   "type": "mandatory"
+  },
+  "m5:main": {
+   "n": "The Bird’s Eye",
+   "type": "mandatory"
+  },
+  "m6:main": {
+   "n": "The House of Lac",
+   "type": "mandatory"
+  },
+  "m7:main": {
+   "n": "Hidimba and Bakasura",
+   "type": "mandatory"
+  },
+  "m8:main": {
+   "n": "Draupadi’s Swayamvar",
+   "type": "mandatory"
+  },
+  "m9:main": {
+   "n": "Khandava and Indraprastha",
+   "type": "mandatory"
+  },
+  "m10:main": {
+   "n": "The Rajasuya",
+   "type": "mandatory"
+  },
+  "m11:main": {
+   "n": "The Game of Dice",
+   "type": "mandatory"
+  },
+  "m12:main": {
+   "n": "Twelve Years in the Forest",
+   "type": "mandatory"
+  },
+  "m13:main": {
+   "n": "The Hunter and the Lord",
+   "type": "mandatory"
+  },
+  "m14:main": {
+   "n": "The Yaksha’s Lake",
+   "type": "mandatory"
+  },
+  "m15:main": {
+   "n": "The Year in Disguise",
+   "type": "mandatory"
+  },
+  "m16:main": {
+   "n": "The Cattle Raid",
+   "type": "mandatory"
+  },
+  "m17:main": {
+   "n": "The Gathering of Armies",
+   "type": "mandatory"
+  },
+  "m18:main": {
+   "n": "The Peace Mission",
+   "type": "mandatory"
+  },
+  "m19:main": {
+   "n": "The Song of the Lord",
+   "type": "mandatory"
+  },
+  "m20:main": {
+   "n": "The Fall of Bhishma",
+   "type": "mandatory"
+  },
+  "m21:main": {
+   "n": "The Chakravyuha",
+   "type": "mandatory"
+  },
+  "m22:main": {
+   "n": "Before the Sun Sets",
+   "type": "mandatory"
+  },
+  "m23:main": {
+   "n": "Ashwatthama Is Dead",
+   "type": "mandatory"
+  },
+  "m24:main": {
+   "n": "Karna",
+   "type": "mandatory"
+  },
+  "m25:main": {
+   "n": "The Mace Duel",
+   "type": "mandatory"
+  },
+  "m26:main": {
+   "n": "The Night Raid",
+   "type": "mandatory"
+  },
+  "m27:main": {
+   "n": "The Women’s Lament",
+   "type": "mandatory"
+  },
+  "m28:main": {
+   "n": "The Bed of Arrows",
+   "type": "mandatory"
+  },
+  "m29:main": {
+   "n": "The Reign of Yudhishthira",
+   "type": "mandatory"
+  },
+  "m30:main": {
+   "n": "The Great Journey",
+   "type": "mandatory"
+  }
+ },
+ "endings": {
+  "dharma": {
+   "n": "The Dog of Dharma",
+   "d": "The ending told in Vyasa’s Svargarohana Parva.",
+   "canon": true,
+   "categories": [
+    "canonical",
+    "positive"
+   ],
+   "secret": false
+  },
+  "alone": {
+   "n": "Alone at the Gate",
+   "d": "A path the epic did not take.",
+   "canon": false,
+   "categories": [
+    "alternate",
+    "tragic"
+   ],
+   "secret": false
+  },
+  "forgive": {
+   "n": "The Embrace in Heaven",
+   "d": "A path the epic did not take.",
+   "canon": false,
+   "categories": [
+    "alternate",
+    "redemption"
+   ],
+   "secret": false
+  }
+ },
+ "acts": [
+  {
+   "id": "mahabharata-act1",
+   "n": "Ādi Parva",
+   "chapters": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
+  },
+  {
+   "id": "mahabharata-act2",
+   "n": "Sabhā Parva",
+   "chapters": [
+    "m10",
+    "m11"
+   ]
+  },
+  {
+   "id": "mahabharata-act3",
+   "n": "Vana Parva",
+   "chapters": [
+    "m12",
+    "m13",
+    "m14"
+   ]
+  },
+  {
+   "id": "mahabharata-act4",
+   "n": "Virāṭa Parva",
+   "chapters": [
+    "m15",
+    "m16"
+   ]
+  },
+  {
+   "id": "mahabharata-act5",
+   "n": "Udyoga Parva",
+   "chapters": [
+    "m17",
+    "m18"
+   ]
+  },
+  {
+   "id": "mahabharata-act6",
+   "n": "Bhīṣma Parva",
+   "chapters": [
+    "m19",
+    "m20"
+   ]
+  },
+  {
+   "id": "mahabharata-act7",
+   "n": "Droṇa Parva",
+   "chapters": [
+    "m21",
+    "m22",
+    "m23"
+   ]
+  },
+  {
+   "id": "mahabharata-act8",
+   "n": "Karṇa Parva",
+   "chapters": [
+    "m24"
+   ]
+  },
+  {
+   "id": "mahabharata-act9",
+   "n": "Śalya Parva",
+   "chapters": [
+    "m25"
+   ]
+  },
+  {
+   "id": "mahabharata-act10",
+   "n": "Sauptika Parva",
+   "chapters": [
+    "m26"
+   ]
+  },
+  {
+   "id": "mahabharata-act11",
+   "n": "Strī Parva",
+   "chapters": [
+    "m27"
+   ]
+  },
+  {
+   "id": "mahabharata-act12",
+   "n": "Śānti Parva",
+   "chapters": [
+    "m28"
+   ]
+  },
+  {
+   "id": "mahabharata-act13",
+   "n": "Āśvamedhika Parva",
+   "chapters": [
+    "m29"
+   ]
+  },
+  {
+   "id": "mahabharata-act14",
+   "n": "Mahāprasthānika Parva",
+   "chapters": [
+    "m30"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "act": "mahabharata-act1",
+   "title": "Ganga’s Son",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Devavrata",
+    "chars": [
+     "devavrata"
+    ]
+   },
+   "key": "vow",
+   "scene": "ganga",
+   "intro": "A river goddess who drowns her children. A king in love. And a son who gives away everything he will ever have.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "King Shantanu of Hastinapura marries a woman of unearthly beauty on one condition: he must never question anything she does. She drowns their first seven sons in the Ganga. When she lifts the eighth, Shantanu cries out. She stops. “I am Ganga. They were cursed gods, freed by dying young. This one must live.” She vanishes with the child.",
+     "next": "b"
+    },
+    "b": {
+     "text": "Years later she returns the boy, grown and taught by Vasishtha and Parashurama: Devavrata, crown prince. Now you are Devavrata. Your father has fallen in love with Satyavati, a fisherman’s daughter who smells of musk — and her father will not give her unless her son becomes king. Shantanu stops eating.",
+     "next": "c"
+    },
+    "c": {
+     "label": "Your father’s grief",
+     "text": "You learn the reason from the charioteer. You go yourself to the fisher-chief Dasharaja.",
+     "choices": [
+      {
+       "t": "Go with the elders, formally, as a prince.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Go alone, as a son.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "The Fisher-Chief’s Terms",
+      "rule": "Dasharaja is shrewd and protective. Answer his fears until he believes his grandson will rule.",
+      "target": "Dasharaja",
+      "meters": [
+       "His doubt",
+       "His anger"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 25
+      },
+      "turns": 7,
+      "tells": {
+       "greed": [
+        "He looks at your jewels and your chariot, calculating.",
+        "“A princess of the fisherfolk is worth a kingdom, is she not?”",
+        "He mentions, twice, how many kings have asked for her."
+       ],
+       "fear": [
+        "“And when the old king dies? Will the crown prince let my grandson live?”",
+        "He glances at your sword.",
+        "“Princes have killed brothers for less.”"
+       ],
+       "pride": [
+        "“We are fisherfolk, but we are not beggars.”",
+        "He folds his arms: “My terms are my terms.”",
+        "“Let the king come himself if he wants her.”"
+       ],
+       "love": [
+        "He speaks of Satyavati’s mother, long dead.",
+        "“She is all I have, prince.”",
+        "His voice softens: “I want her children safe.”"
+       ]
+      },
+      "moodNames": {
+       "greed": "Greed",
+       "fear": "Fear",
+       "pride": "Pride",
+       "love": "Love"
+      },
+      "approaches": [
+       {
+        "id": "renounce",
+        "n": "Renounce the throne for yourself",
+        "s": "Sacrifice"
+       },
+       {
+        "id": "swear",
+        "n": "Swear by the gods to protect her sons",
+        "s": "Oath"
+       },
+       {
+        "id": "honour",
+        "n": "Honour him as an equal father",
+        "s": "Respect"
+       },
+       {
+        "id": "wealth",
+        "n": "Offer wealth and land to his clan",
+        "s": "Gift"
+       }
+      ],
+      "eff": {
+       "greed": {
+        "wealth": 2,
+        "honour": 1,
+        "swear": 1,
+        "renounce": 0
+       },
+       "fear": {
+        "renounce": 2,
+        "swear": 1,
+        "honour": 1,
+        "wealth": 0
+       },
+       "pride": {
+        "honour": 2,
+        "wealth": 1,
+        "renounce": 1,
+        "swear": 0
+       },
+       "love": {
+        "swear": 2,
+        "honour": 1,
+        "renounce": 1,
+        "wealth": 0
+       }
+      },
+      "winText": "Dasharaja is almost convinced. “You give up the throne. But your sons, prince — what of your sons?”",
+      "loseText": "The fisher-chief shakes his head. You will have to come back tomorrow.",
+      "breakText": "Dasharaja orders you out of his house. You wait outside his door all night."
+     },
+     "win": "d",
+     "mission": "m1:main"
+    },
+    "d": {
+     "label": "The vow",
+     "text": "The whole village is listening. The elders behind you have gone pale. Your answer will be remembered as long as the world lasts.",
+     "timed": 12,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“Then hear me: I will never marry. I will have no sons.”",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        },
+        {
+         "op": "flag",
+         "id": "vowTaken",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Hesitate. Ask for one night to think.",
+       "to": "d2"
+      }
+     ]
+    },
+    "d2": {
+     "text": "You walk the riverbank all night. Your mother Ganga’s waters move beside you. At dawn you return and say it anyway: “I will never marry. I will have no sons.”",
+     "next": "e"
+    },
+    "e": {
+     "text": "Flowers fall from the sky. The gods cry out: “Bhishma!” — the one of the terrible vow. Shantanu, weeping, gives you the only gift he can: you will die only when you yourself choose to.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m2",
+   "act": "mahabharata-act1",
+   "title": "The Princesses of Kashi",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Bhishma",
+    "chars": [
+     "bhishma"
+    ]
+   },
+   "key": "ambagarland",
+   "scene": "hastinapura",
+   "intro": "You carry off three brides for your brother. One of them will spend two lifetimes paying you back.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Shantanu dies. Satyavati’s elder son Chitrangada is killed young; the younger, Vichitravirya, needs a wife. You ride alone to the swayamvar of the three princesses of Kashi — Amba, Ambika, Ambalika — and lift all three into your chariot before the assembled kings.",
+     "next": "g"
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "The Kings of Kashi",
+      "rule": "Every king at the swayamvar comes after you, led by Shalva of Saubha. Answer each attack in time.",
+      "need": 6,
+      "armour": 3,
+      "time": 7,
+      "hits": [
+       "A true answer — an opening!",
+       "Your counter meets it in mid-air. The sky rings.",
+       "Dust and fire — and you are still standing."
+      ],
+      "intro": "Chariots wheel after you on the Hastinapura road.",
+      "startBtn": "Turn and fight",
+      "attacks": [
+       {
+        "n": "Agneyastra",
+        "d": "A rain of fire pours from the sky.",
+        "c": "varuna"
+       },
+       {
+        "n": "Nagastra",
+        "d": "Arrows become a thousand serpents.",
+        "c": "garuda"
+       },
+       {
+        "n": "Tamasastra",
+        "d": "Darkness swallows the battlefield.",
+        "c": "surya"
+       },
+       {
+        "n": "Vayavyastra",
+        "d": "A gale tears at your chariot.",
+        "c": "parvata"
+       }
+      ],
+      "counters": [
+       {
+        "id": "varuna",
+        "n": "Varunastra",
+        "d": "Water"
+       },
+       {
+        "id": "garuda",
+        "n": "Garudastra",
+        "d": "The eagle"
+       },
+       {
+        "id": "surya",
+        "n": "Suryastra",
+        "d": "The sun"
+       },
+       {
+        "id": "parvata",
+        "n": "Parvatastra",
+        "d": "The mountain"
+       }
+      ],
+      "finale": {
+       "btn": "Shatter Shalva’s chariot and spare his life",
+       "text": "Shalva’s horses lie dead; his charioteer has fled."
+      },
+      "lose": "You are forced to wheel away. Turn again."
+     },
+     "win": "b",
+     "mission": "m2:main"
+    },
+    "b": {
+     "who": "Amba",
+     "char": "amba",
+     "label": "Amba’s plea",
+     "text": "In Hastinapura, the eldest princess speaks. “I had already chosen Shalva in my heart. Let me go to him.”",
+     "choices": [
+      {
+       "t": "Release her with honour and an escort.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Ask the elders’ counsel first.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "Shalva refuses her: “Another man won you; I will not take a gift.” Amba returns and demands you marry her yourself. You cannot — your vow. Even your guru Parashurama fights you for her sake, twenty-three days, and cannot win. Amba goes into the forest to burn her body with penance.",
+     "next": "c2"
+    },
+    "c2": {
+     "who": "Amba",
+     "char": "amba",
+     "label": "Amba’s curse",
+     "text": "“I will be born again, Bhishma, and I will be the cause of your death.” Kartikeya gives her a garland of ever-fresh lotuses. She hangs it on King Drupada’s gate and walks into the fire.",
+     "choices": [
+      {
+       "t": "“When you come, I will know you. I will lay down my bow.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "ambaPromise",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Say nothing. Let the gods decide.",
+       "to": "d"
+      }
+     ]
+    },
+    "d": {
+     "text": "Vichitravirya marries Ambika and Ambalika, and dies childless. Satyavati calls her first son, the sage Vyasa, to give the line heirs. From Ambika is born Dhritarashtra, blind; from Ambalika, Pandu, pale; from a maidservant, Vidura, wise.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m3",
+   "act": "mahabharata-act1",
+   "title": "Kunti’s Secret",
+   "genre": "Memory & Mantra",
+   "pov": {
+    "label": "Kunti",
+    "chars": [
+     "kunti"
+    ]
+   },
+   "key": "durvasa",
+   "scene": "ganga",
+   "intro": "A sage’s mantra, a curious girl, and a basket on a river that changes everything.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Now you are Pritha — Kunti — a young princess serving the irritable sage Durvasa for a full year without a single complaint. Pleased, he gives you a mantra: with it you may call down any god, and bear his child.",
+     "next": "g"
+    },
+    "g": {
+     "game": "simon",
+     "cfg": {
+      "title": "Durvasa’s Mantra",
+      "rule": "Repeat the mantra exactly as the sage taught it — a syllable wrong and nothing happens.",
+      "tokens": [
+       "ॐ",
+       "सू",
+       "र्य",
+       "न",
+       "मः",
+       "ह्रीं"
+      ],
+      "len": 5
+     },
+     "win": "b",
+     "mission": "m3:main"
+    },
+    "b": {
+     "label": "Dawn",
+     "text": "At dawn, the sun rises red over the river. You are very young, and very curious.",
+     "choices": [
+      {
+       "t": "Speak the mantra to the rising sun — just to see.",
+       "to": "c"
+      },
+      {
+       "t": "Resist. Wait.",
+       "to": "b2"
+      }
+     ]
+    },
+    "b2": {
+     "text": "You resist — for three days. On the fourth dawn, alone on the roof, the words leave your lips almost before you know it.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Surya",
+     "text": "The Sun himself stands before you. “I cannot return empty-handed.” You beg; he promises you will remain a maiden. A son is born, shining, with golden armour and earrings grown into his body.",
+     "next": "c2"
+    },
+    "c2": {
+     "label": "The basket",
+     "text": "You are unmarried. You cannot keep him. You place him in a basket and set it on the river.",
+     "choices": [
+      {
+       "t": "“Forgive me. Every mother in the world, bless you.”",
+       "to": "c3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Say nothing. Push the basket out before you can stop yourself.",
+       "to": "c3"
+      }
+     ]
+    },
+    "c3": {
+     "text": "Downstream, a charioteer named Adhiratha and his wife Radha find the basket. They call the baby Vasusena. The world will call him Karna — and Radheya, Radha’s son.",
+     "next": "d"
+    },
+    "d": {
+     "text": "You marry King Pandu. Pandu also marries Madri. On a hunt, Pandu shoots a sage who has taken the form of a mating deer, and is cursed: if he ever touches a woman in love, he will die. With your mantra, you call Dharma, Vayu and Indra: Yudhishthira, Bhima, Arjuna. You share it with Madri, who calls the twin Ashvins: Nakula and Sahadeva.",
+     "next": "e"
+    },
+    "e": {
+     "label": "Gandhari",
+     "text": "Meanwhile blind Dhritarashtra has married Gandhari of Gandhara. Learning her husband is blind, she bound her own eyes with cloth, and will never remove it. She bears a hundred sons; the eldest is Duryodhana. At his birth, jackals howl.",
+     "choices": [
+      {
+       "t": "Admire her sacrifice.",
+       "to": "f"
+      },
+      {
+       "t": "Wonder who will guide a blind king, if his queen chooses darkness too.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "flag",
+         "id": "gandhariDoubt",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "f": {
+     "text": "Fifteen years later, one spring, Pandu forgets the curse and dies in Madri’s arms. Madri follows him into the pyre. You return to Hastinapura with five sons and a secret you will keep for half a lifetime.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m4",
+   "act": "mahabharata-act1",
+   "title": "The Princes of Hastinapura",
+   "genre": "Life Simulation",
+   "pov": {
+    "label": "Bhima",
+    "chars": [
+     "bhima"
+    ]
+   },
+   "key": "ring",
+   "scene": "hastinapura",
+   "intro": "Five brothers, a hundred cousins, one courtyard — and a rivalry that will end in a war.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Now you are Bhima. You are stronger than all hundred Kauravas put together, and you never let them forget it — dunking them in ponds, shaking them out of trees like fruit. Duryodhana watches, and hates.",
+     "next": "g"
+    },
+    "g": {
+     "game": "lifesim",
+     "cfg": {
+      "title": "Growing Up in Hastinapura",
+      "rule": "Each season pick two pursuits. Grow strong and wise — but keep the peace with your cousins, or Duryodhana’s hatred boils over.",
+      "unit": "Season",
+      "turns": 8,
+      "picks": 2,
+      "energy": true,
+      "stats": {
+       "strength": "Strength",
+       "skill": "Weapon skill",
+       "wisdom": "Wisdom",
+       "rivalry": "Rivalry"
+      },
+      "need": {
+       "strength": 8,
+       "skill": 6,
+       "wisdom": 5
+      },
+      "cap": {
+       "rivalry": 9
+      },
+      "acts": [
+       {
+        "n": "Wrestle in the courtyard",
+        "fx": {
+         "strength": 2,
+         "rivalry": 1,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Mace drills with Balarama’s pupils",
+        "fx": {
+         "skill": 2,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Listen to Vidura’s counsel",
+        "fx": {
+         "wisdom": 2,
+         "energy": -1
+        }
+       },
+       {
+        "n": "Share a meal with your cousins",
+        "fx": {
+         "rivalry": -2,
+         "energy": 1
+        }
+       },
+       {
+        "n": "Swim in the Ganga",
+        "fx": {
+         "energy": 3,
+         "strength": 1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "Duryodhana’s brothers climb a tree to escape you. You could shake them down like fruit.",
+        "a": [
+         {
+          "n": "Shake the tree",
+          "fx": {
+           "strength": 1,
+           "rivalry": 2
+          }
+         },
+         {
+          "n": "Walk away laughing",
+          "fx": {
+           "rivalry": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Arjuna is practising archery in the dark, by feel.",
+        "a": [
+         {
+          "n": "Practise with him",
+          "fx": {
+           "skill": 2,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Bring him a lamp and some food",
+          "fx": {
+           "wisdom": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Yudhishthira settles a quarrel between servants with uncanny fairness.",
+        "a": [
+         {
+          "n": "Watch and learn",
+          "fx": {
+           "wisdom": 2
+          }
+         },
+         {
+          "n": "Tell him it’s boring",
+          "fx": {
+           "energy": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Duryodhana challenges you to a mace bout in front of the elders.",
+        "a": [
+         {
+          "n": "Crush him",
+          "fx": {
+           "skill": 1,
+           "rivalry": 3
+          }
+         },
+         {
+          "n": "Fight carefully, and let it end in a draw",
+          "fx": {
+           "skill": 1,
+           "wisdom": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "The cooks are overwhelmed for a festival.",
+        "a": [
+         {
+          "n": "Cook for the whole palace",
+          "fx": {
+           "wisdom": 1,
+           "rivalry": -1,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Eat for the whole palace",
+          "fx": {
+           "strength": 1,
+           "energy": 2
+          }
+         }
+        ]
+       },
+       {
+        "t": "Kunti warns you: “Do not give them reasons.”",
+        "a": [
+         {
+          "n": "“I will try, Mother.”",
+          "fx": {
+           "rivalry": -2
+          }
+         },
+         {
+          "n": "“They need no reasons.”",
+          "fx": {
+           "rivalry": 1,
+           "wisdom": 1
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "You have grown into the strongest prince of the Kurus — and the cousins still smile at you, for now.",
+      "fail": "The elders frown: you are not yet ready. The seasons turn again.",
+      "broke": "The rivalry explodes in a brawl that injures three of your cousins. Bhishma separates you all. Begin again, wiser.",
+      "bonus": [
+       {
+        "stat": "rivalry",
+        "min": 0,
+        "fx": {}
+       }
+      ]
+     },
+     "win": "b",
+     "mission": "m4:main"
+    },
+    "b": {
+     "label": "The feast at Pramanakoti",
+     "text": "Duryodhana invites you to a riverside feast, all smiles. He serves you sweets with his own hands. You eat them all. Then the world tilts. Poison. You fall unconscious, and he has you bound with creepers and thrown into the Ganga.",
+     "next": "c"
+    },
+    "c": {
+     "text": "You sink to the kingdom of the Nagas. Serpents bite you — and their venom cancels the poison. You wake. The serpent-king Vasuki recognises you as kin of his grandson-in-law, and offers you bowls of nectar, each with the strength of a thousand elephants.",
+     "choices": [
+      {
+       "t": "Drink all eight bowls.",
+       "to": "c2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "nagaloka",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "nagaloka",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Drink one, politely, and ask to go home.",
+       "to": "d"
+      }
+     ]
+    },
+    "c2": {
+     "text": "You drink all eight and sleep for eight days. When you surface, you are stronger than ever — and Duryodhana nearly faints at the sight of you.",
+     "next": "d"
+    },
+    "d": {
+     "text": "One day the princes lose a ball in a dry well. A stranger with grey hair and a burning look fishes it out with blades of grass, each piercing the last — and then his own ring. Bhishma knows him: Drona, the poor brahmin who learned the whole art of war from Parashurama, and was humiliated by his old friend King Drupada.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m5",
+   "act": "mahabharata-act1",
+   "title": "The Bird’s Eye",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "birdeye",
+   "scene": "hastinapura",
+   "intro": "A wooden bird in a tree. A forest archer’s thumb. And a stranger in golden armour at the tournament.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Drona",
+     "char": "drona",
+     "text": "Now you are Arjuna. Drona sets a wooden bird high in a tree and calls each prince forward. “What do you see?” Yudhishthira: “The tree, the bird, my brothers, you.” Drona sends him away. Your turn.",
+     "next": "a2"
+    },
+    "a2": {
+     "label": "What do you see?",
+     "text": "Drona waits.",
+     "choices": [
+      {
+       "t": "“Only the bird’s eye.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "“The bird — and the eye.”",
+       "to": "g"
+      }
+     ]
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "The Bird in the Tree",
+      "rule": "The wind moves the branch; the wooden bird swings. See nothing but the eye.",
+      "target": "Loose when the marker sits in the bird’s eye.",
+      "pattern": "swing",
+      "arrows": 6,
+      "need": 3,
+      "speed": 1,
+      "zone": 0.13,
+      "boost": [
+       {
+        "relic": "ekalavya",
+        "arrows": 1
+       }
+      ]
+     },
+     "win": "b",
+     "mission": "m5:main"
+    },
+    "b": {
+     "label": "The archer in the forest",
+     "text": "Hunting, the princes’ dog barks at a dark young archer — and he seals its mouth with seven arrows without wounding it. He is Ekalavya, a Nishada prince. Refused as a student, he made a clay image of Drona and taught himself. He is better than you.",
+     "choices": [
+      {
+       "t": "Bow to him as an equal archer.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "ekalavya",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "ekalavya",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "Go to Drona: “You promised no one would surpass me.”",
+       "to": "b3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": -1
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "who": "Ekalavya",
+     "char": "ekalavya",
+     "text": "He bows back, startled. Later Drona asks him for his right thumb as a teacher’s fee, and he cuts it off without a word. You cannot forget his face. He never forgets your bow.",
+     "next": "c"
+    },
+    "b3": {
+     "text": "Drona goes to the forest and asks Ekalavya for his right thumb as a teacher’s fee. The boy cuts it off without a word, smiling. You got what you asked for. It does not feel like it.",
+     "next": "c"
+    },
+    "c": {
+     "text": "At the tournament, you dazzle the city with astras. Then the gate thunders. A stranger in golden armour, with golden earrings that seem part of his body, repeats every feat you performed — and challenges you to single combat.",
+     "next": "c2"
+    },
+    "c2": {
+     "who": "Kripa",
+     "char": "kripa",
+     "label": "Karna",
+     "text": "Kripacharya steps between you. “A prince fights only a prince. Tell us your lineage.” The stranger’s face reddens. Duryodhana leaps up: “Then I make him king of Anga, this instant!” Old Adhiratha hobbles in; the new king bows to his father, the charioteer.",
+     "choices": [
+      {
+       "t": "Bhima jeers at the charioteer’s son. Say nothing.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": -1
+        }
+       ]
+      },
+      {
+       "t": "Say quietly: “He is a great archer, whoever his father is.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "Kunti, in the stands, has fainted. No one knows why. As guru-dakshina, Drona sends you to capture King Drupada — you do — and Drupada goes home burning for revenge, praying for a son to kill Drona and a daughter to marry you.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m6",
+   "act": "mahabharata-act1",
+   "title": "The House of Lac",
+   "genre": "Mystery & Investigation",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "riddle",
+   "scene": "lac",
+   "intro": "A beautiful new palace in Varanavata. A warning in a foreign tongue. A fire that has already been planned.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Dhritarashtra, pressed by Duryodhana, sends you and your brothers and mother to a festival at Varanavata. A minister named Purochana has built you a fine new house there. As you leave, Vidura speaks to you in the tongue of the mlecchas, so no one else understands.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Vidura",
+     "char": "vidura",
+     "text": "“A weapon not of steel can kill. The one who knows it lives. The fire that burns the forest does not burn the creature in its burrow. A wanderer who knows the stars finds his way.” You answer: “I have understood.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "investigate",
+     "cfg": {
+      "title": "The House at Varanavata",
+      "rule": "Something is wrong with this house. Find out what, without letting Purochana see you looking.",
+      "time": 6,
+      "bg": {
+       "sky": "#1a1420",
+       "ground": "#121018",
+       "dark": "#2a2030"
+      },
+      "spots": [
+       {
+        "id": "walls",
+        "x": 150,
+        "y": 220,
+        "n": "The walls",
+        "c": 1,
+        "clue": "Scratch the plaster: underneath, lac and resin. It smells faintly of ghee and fat."
+       },
+       {
+        "id": "roof",
+        "x": 300,
+        "y": 120,
+        "n": "The roof beams",
+        "c": 1,
+        "clue": "Hemp and dry straw packed under the beams, soaked with oil."
+       },
+       {
+        "id": "purochana",
+        "x": 470,
+        "y": 240,
+        "n": "Purochana’s room",
+        "c": 1,
+        "clue": "He has had his own room built by the door, beside a store of oil jars. He sleeps lightly."
+       },
+       {
+        "id": "miner",
+        "x": 640,
+        "y": 280,
+        "n": "A digger at the door",
+        "c": 2,
+        "clue": "A stranger, a miner: “Vidura sent me. Purochana will set the fire on the fourteenth night of the dark fortnight. I can dig you a tunnel.”"
+       },
+       {
+        "id": "riddle",
+        "x": 80,
+        "y": 300,
+        "n": "Vidura’s riddle",
+        "c": 1,
+        "clue": "Fire burns the forest, not the burrow. A creature that digs a hole survives the blaze."
+       },
+       {
+        "id": "guards",
+        "x": 560,
+        "y": 160,
+        "n": "The guards",
+        "c": 1,
+        "clue": "Duryodhana’s men, posted on every road out of town — but none watching the forest."
+       },
+       {
+        "id": "feast",
+        "x": 380,
+        "y": 300,
+        "n": "The festival",
+        "c": 1,
+        "clue": "The townsfolk are kind and drink a great deal. A Nishada woman and her five sons wander in at feasts to beg food."
+       },
+       {
+        "id": "stars",
+        "x": 720,
+        "y": 80,
+        "n": "The night sky",
+        "c": 1,
+        "clue": "A wanderer who knows the stars — Vidura meant you would have to travel by night, through the forest."
+       }
+      ],
+      "qs": [
+       {
+        "q": "What is the house built of?",
+        "a": [
+         "Teak and stone",
+         "Lac, resin and oil — it is built to burn",
+         "Bamboo"
+        ],
+        "k": 1
+       },
+       {
+        "q": "Who will light the fire?",
+        "a": [
+         "Duryodhana himself",
+         "Purochana",
+         "The townsfolk"
+        ],
+        "k": 1
+       },
+       {
+        "q": "When?",
+        "a": [
+         "The full moon",
+         "The fourteenth night of the dark fortnight",
+         "Tomorrow"
+        ],
+        "k": 1
+       },
+       {
+        "q": "How will you escape?",
+        "a": [
+         "By the main road",
+         "Through a tunnel dug by Vidura’s miner",
+         "By the river"
+        ],
+        "k": 1
+       }
+      ],
+      "need": 3,
+      "okText": "You understand everything. You will let Purochana believe you suspect nothing — and dig.",
+      "failText": "You are not certain yet. You must look again before the dark fortnight comes."
+     },
+     "win": "c",
+     "mission": "m6:main"
+    },
+    "c": {
+     "label": "The fourteenth night",
+     "text": "The tunnel is finished. On the chosen night, a Nishada woman and her five sons, drunk from the feast, are asleep in the house. Purochana sleeps by the door.",
+     "choices": [
+      {
+       "t": "Let Bhima set the fire at Purochana’s door, and flee.",
+       "to": "d"
+      },
+      {
+       "t": "Try to wake the Nishada family first.",
+       "to": "c2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c2": {
+     "text": "You shake them; they only mumble and roll over, deep in wine. Bhima drags you away. There is no more time.",
+     "next": "d"
+    },
+    "d": {
+     "text": "The house of lac goes up like a torch. You escape through the tunnel. At dawn the town finds seven bodies — a woman and five young men, and Purochana — and all Hastinapura believes the Pandavas dead. Duryodhana weeps in public.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m7",
+   "act": "mahabharata-act1",
+   "title": "Hidimba and Bakasura",
+   "genre": "Survival",
+   "pov": {
+    "label": "Bhima",
+    "chars": [
+     "bhima"
+    ]
+   },
+   "key": "cart",
+   "scene": "kamyaka",
+   "intro": "The dead must stay dead. Hide as poor brahmins, beg your food, and keep Bhima fed — until a town’s monster comes calling.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "You carry your exhausted family through the night forest. While they sleep, a rakshasa named Hidimba smells human flesh and sends his sister Hidimbi to fetch it. She sees you — and falls in love. You kill Hidimba. With your mother’s blessing, you marry Hidimbi for a season; your son Ghatotkacha is born, and promises to come whenever you call.",
+     "next": "b"
+    },
+    "b": {
+     "text": "The sage Vyasa, your grandfather, guides you to the town of Ekachakra. You live in a brahmin’s house, disguised as brahmins, begging for food. Half of everything you get goes to you, Bhima. It is never enough.",
+     "next": "g"
+    },
+    "g": {
+     "game": "survival",
+     "cfg": {
+      "title": "Ten Days at Ekachakra",
+      "rule": "Bhima and Arjuna each take one task a day. Keep the family fed, keep your disguise intact, and keep Bhima’s hunger in check.",
+      "days": 10,
+      "actors": [
+       "Bhima",
+       "Arjuna"
+      ],
+      "life": "cover",
+      "spirit": "hunger",
+      "spiritMsg": "Bhima’s stomach growls loud enough to make the neighbours stare.",
+      "endBtn": "Evening comes",
+      "res": [
+       {
+        "k": "food",
+        "n": "Alms",
+        "start": 6
+       },
+       {
+        "k": "cover",
+        "n": "Disguise",
+        "start": 10
+       },
+       {
+        "k": "hunger",
+        "n": "Bhima fed",
+        "start": 6
+       },
+       {
+        "k": "goodwill",
+        "n": "Goodwill",
+        "start": 4
+       }
+      ],
+      "drain": {
+       "food": 2,
+       "hunger": 2
+      },
+      "starve": {
+       "food": "The family goes hungry; someone notices how strong these “brahmins” look."
+      },
+      "acts": [
+       {
+        "id": "beg",
+        "n": "Beg for alms",
+        "d": "+3 alms",
+        "fx": {
+         "food": 3
+        }
+       },
+       {
+        "id": "eat",
+        "n": "Feed Bhima",
+        "d": "−2 alms, +4 fed",
+        "fx": {
+         "food": -2,
+         "hunger": 4
+        }
+       },
+       {
+        "id": "help",
+        "n": "Help your host family",
+        "d": "+2 goodwill",
+        "fx": {
+         "goodwill": 2
+        }
+       },
+       {
+        "id": "quiet",
+        "n": "Keep out of sight",
+        "d": "+2 disguise",
+        "fx": {
+         "cover": 2
+        }
+       },
+       {
+        "id": "chant",
+        "n": "Chant the Vedas in the street",
+        "d": "+1 disguise, +1 alms",
+        "fx": {
+         "cover": 1,
+         "food": 1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "A potter gives Bhima a huge clay pot for begging — the townsfolk laugh.",
+        "fx": {
+         "food": 2
+        }
+       },
+       {
+        "t": "A merchant’s ox is stuck in mud; Bhima lifts it out with one hand. People stare.",
+        "fx": {
+         "cover": -3,
+         "goodwill": 2
+        }
+       },
+       {
+        "t": "Your host’s little boy follows Arjuna everywhere.",
+        "fx": {
+         "goodwill": 1
+        }
+       },
+       {
+        "t": "A wandering brahmin asks the others to recite rare texts. Yudhishthira saves you.",
+        "fx": {
+         "cover": 1
+        }
+       },
+       {
+        "t": "Lean days — no one gives.",
+        "fx": {
+         "food": -1
+        }
+       },
+       {
+        "t": "A feast day: the town is generous.",
+        "fx": {
+         "food": 3
+        }
+       }
+      ],
+      "fixed": {
+       "9": {
+        "t": "Wailing from the inner rooms: tomorrow it is your host family’s turn to send a person — and a cart of food — to the demon Baka.",
+        "fx": {
+         "goodwill": 3
+        }
+       }
+      },
+      "win": "On the tenth day, Kunti goes to your weeping host. “I have five sons. One of them will go.”",
+      "lose": "Too many people have noticed the “brahmins” who lift oxen. You slip away to a new street and start again."
+     },
+     "win": "c",
+     "mission": "m7:main"
+    },
+    "c": {
+     "who": "Kunti",
+     "char": "kunti",
+     "label": "Kunti’s choice",
+     "text": "“Bhima will take the cart to Bakasura.” Yudhishthira is horrified. Kunti does not even turn round.",
+     "choices": [
+      {
+       "t": "“Gladly, Mother.” Eat the demon’s dinner on the way.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "“Gladly, Mother.” And save some food for the family.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "You sit on the cart outside Bakasura’s cave and eat every last bite while the demon pounds on your back. Then you fight him. Ekachakra wakes to find Baka dead and no one willing to say who did it.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m8",
+   "act": "mahabharata-act1",
+   "title": "Draupadi’s Swayamvar",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Arjuna, then Draupadi",
+    "chars": [
+     "arjuna",
+     "draupadi"
+    ]
+   },
+   "key": "draupadigarland",
+   "scene": "hastinapura",
+   "intro": "A fish turning on a wheel above a bowl of oil. Look only at the reflection — and pierce its eye.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "From Drupada’s sacrificial fire rose twins: Dhrishtadyumna, born to kill Drona, and Draupadi, dark and radiant, born to change the age. Her swayamvar is announced. The test: a fish turns on a wheel high above; you must look only at its reflection in a bowl of oil, string a great bow, and pierce its eye with five arrows.",
+     "next": "b"
+    },
+    "b": {
+     "text": "King after king fails even to string the bow. Then Karna rises, strings it effortlessly, and draws.",
+     "next": "b2"
+    },
+    "b2": {
+     "who": "Draupadi",
+     "char": "draupadi",
+     "label": "Draupadi speaks",
+     "text": "Now you are Draupadi. All eyes are on you. The charioteer’s son has strung the bow.",
+     "timed": 10,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“I will not choose a charioteer’s son.”",
+       "to": "b3",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": -2
+        },
+        {
+         "op": "flag",
+         "id": "karnaInsult",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Say nothing. Let him try.",
+       "to": "b4",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b3": {
+     "text": "Karna laughs bitterly, looks up at the sun, and lays down the bow. He will remember those words for the rest of his life.",
+     "next": "c"
+    },
+    "b4": {
+     "text": "Karna draws — and his arrow misses the eye by a hair’s breadth. He lays down the bow, smiling a little, and looks at you a long time.",
+     "next": "c"
+    },
+    "c": {
+     "text": "Then a young brahmin rises from among the priests. The kings jeer. Now you are Arjuna, still in disguise.",
+     "next": "g"
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "The Matsya Yantra",
+      "rule": "The fish turns on its wheel overhead. Watch only its reflection.",
+      "target": "Loose when the fish’s eye crosses the glow.",
+      "pattern": "fish",
+      "arrows": 7,
+      "need": 5,
+      "speed": 0.9,
+      "zone": 0.15,
+      "shrink": 0.94,
+      "boost": [
+       {
+        "relic": "ekalavya",
+        "arrows": 1
+       }
+      ],
+      "hitMsgs": [
+       "One arrow through the eye.",
+       "Two.",
+       "The kings fall silent.",
+       "Four.",
+       "Five — and the fish falls."
+      ]
+     },
+     "win": "d",
+     "mission": "m8:main"
+    },
+    "d": {
+     "text": "Draupadi garlands you. The furious kings attack; you and Bhima, who has torn up a tree, fight them off. You bring her home and shout from the door: “Mother, see what we have brought!” Without turning, Kunti answers: “Share it equally among you.”",
+     "next": "e"
+    },
+    "e": {
+     "label": "Five husbands",
+     "text": "Kunti turns, and sees Draupadi, and is stricken. Her word cannot be unsaid. Vyasa himself declares it destined. Draupadi will marry all five brothers.",
+     "choices": [
+      {
+       "t": "As Draupadi: accept, and set your own terms for the brothers.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "As Arjuna: look at your brothers’ faces, and agree for their sake.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "f": {
+     "text": "Among the guests, a dark-skinned prince of the Yadavas has recognised you all at once and come to meet you: Krishna, Kunti’s nephew. He smiles as if he has known you for many lifetimes.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m9",
+   "act": "mahabharata-act1",
+   "title": "Khandava and Indraprastha",
+   "genre": "Resource Management",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "gandiva",
+   "scene": "kamyaka",
+   "intro": "Half a kingdom — the half that is wilderness. Build a city worthy of Indra.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Back in Hastinapura, Dhritarashtra divides the kingdom: Duryodhana keeps the city; you get Khandavaprastha, a wild forest by the Yamuna.",
+     "next": "b"
+    },
+    "b": {
+     "text": "Agni, the fire god, comes to Arjuna and Krishna as a starving brahmin: he must consume the Khandava forest, but Indra keeps putting him out with rain. Varuna gives Arjuna the bow Gandiva; Krishna receives the Sudarshana discus. The forest burns for days.",
+     "next": "b2"
+    },
+    "b2": {
+     "label": "Maya",
+     "text": "An asura architect runs from the flames, Krishna’s discus raised against him: Maya. He begs you for refuge.",
+     "choices": [
+      {
+       "t": "Grant Maya refuge.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "flag",
+         "id": "mayaSpared",
+         "value": true
+        }
+       ]
+      },
+      {
+       "t": "Leave it to Krishna.",
+       "to": "b3"
+      }
+     ]
+    },
+    "b3": {
+     "text": "Krishna lowers the discus, smiling. “Arjuna has already spared him with his eyes.” Maya bows to you all.",
+     "next": "g"
+    },
+    "g": {
+     "game": "build",
+     "cfg": {
+      "title": "Raising Indraprastha",
+      "rule": "Assign 12 work crews each day. Each building crew uses 2 stone and 1 timber to raise 6 parts of the city. Every 2 crews eat 1 food a day.",
+      "days": 5,
+      "squads": 12,
+      "goal": 100,
+      "unit": "parts of the city",
+      "progName": "Indraprastha",
+      "squadName": "Crews",
+      "food": "food",
+      "dayName": "month",
+      "res": {
+       "stone": [
+        "Stone",
+        0
+       ],
+       "timber": [
+        "Timber",
+        2
+       ],
+       "food": [
+        "Food",
+        10
+       ]
+      },
+      "jobs": [
+       {
+        "id": "quarry",
+        "n": "Quarry stone",
+        "d": "+3 stone each",
+        "give": {
+         "stone": 3
+        }
+       },
+       {
+        "id": "clear",
+        "n": "Clear the burnt forest",
+        "d": "+3 timber each",
+        "give": {
+         "timber": 3
+        }
+       },
+       {
+        "id": "farm",
+        "n": "Plant the new fields",
+        "d": "+3 food each",
+        "give": {
+         "food": 3
+        }
+       }
+      ],
+      "build": {
+       "id": "build",
+       "n": "Build",
+       "d": "2 stone + 1 timber → +6",
+       "cost": {
+        "stone": 2,
+        "timber": 1
+       },
+       "gain": 6
+      },
+      "startAlloc": {
+       "quarry": 4,
+       "clear": 2,
+       "farm": 2,
+       "build": 4
+      },
+      "events": [
+       {
+        "t": "Maya designs a palace whose floors look like water and whose water looks like floor.",
+        "boost": 1
+       },
+       {
+        "t": "Settlers arrive from Panchala with grain.",
+        "fx": {
+         "food": 6
+        }
+       },
+       {
+        "t": "Monsoon floods wash away a new street.",
+        "prog": -8
+       },
+       {
+        "t": "Krishna sends Yadava masons.",
+        "fx": {
+         "stone": 8
+        }
+       },
+       {
+        "t": "A quiet month of honest labour."
+       }
+      ],
+      "win": "Indraprastha rises — white walls, wide streets, and at its heart Maya’s hall of wonders.",
+      "lose": "The city is still half-built. Begin the season again."
+     },
+     "win": "c",
+     "mission": "m9:main"
+    },
+    "c": {
+     "text": "Narada visits and warns you all: one wife, five husbands — quarrels destroyed brothers before you. You agree: whoever intrudes on Draupadi with another brother will go into exile for twelve years. Arjuna breaks the rule to save a brahmin’s cattle, and goes — and in those years marries the Naga princess Ulupi, Chitrangada of Manipura, and Krishna’s sister Subhadra.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m10",
+   "act": "mahabharata-act2",
+   "title": "The Rajasuya",
+   "genre": "Luck & Strategy",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "rajasuya",
+   "scene": "hastinapura",
+   "intro": "To be crowned emperor, every king of the earth must bow. Four brothers, four directions.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Krishna",
+     "char": "krishna",
+     "text": "“First, Jarasandha of Magadha. He holds eighty-six kings captive for a sacrifice. No army can beat him.” So Krishna, Bhima and Arjuna go to his city as brahmins, and ask for a duel. Jarasandha chooses Bhima.",
+     "next": "a2"
+    },
+    "a2": {
+     "label": "Fourteen days",
+     "text": "Bhima and Jarasandha wrestle for thirteen days. On the fourteenth, Krishna picks up a reed and splits it in two, tossing the halves in opposite directions.",
+     "choices": [
+      {
+       "t": "Bhima understands: tear him in two, and throw the halves apart.",
+       "to": "g"
+      },
+      {
+       "t": "Bhima tears him in two — and the halves rejoin. Then he remembers the reed.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "dicetrack",
+     "cfg": {
+      "title": "The Conquest of the Four Quarters",
+      "rule": "Bhima rides east, Arjuna north, Sahadeva south, Nakula west. Every quarter must submit before the sacrifice.",
+      "turns": 8,
+      "mode": "all",
+      "unit": "Season",
+      "goBtn": "Ride",
+      "tracks": [
+       {
+        "id": "E",
+        "n": "East",
+        "lead": "Bhima",
+        "len": 5
+       },
+       {
+        "id": "N",
+        "n": "North",
+        "lead": "Arjuna",
+        "len": 5
+       },
+       {
+        "id": "S",
+        "n": "South",
+        "lead": "Sahadeva",
+        "len": 5
+       },
+       {
+        "id": "W",
+        "n": "West",
+        "lead": "Nakula",
+        "len": 5
+       }
+      ],
+      "labels": {
+       "side": "Campaigning",
+       "done": "The kings bow"
+      },
+      "startMsg": "Every die must go. A quarter is won when its kings bring tribute.",
+      "win": "Every king of the earth comes to Indraprastha bearing tribute.",
+      "lose": "Some kings still refuse. Ride out again."
+     },
+     "win": "b",
+     "mission": "m10:main"
+    },
+    "b": {
+     "label": "The first honour",
+     "text": "At the sacrifice, one guest must be honoured first of all. Bhishma says: “Krishna.” King Shishupala of Chedi rises in fury and heaps insult after insult on Krishna.",
+     "choices": [
+      {
+       "t": "Try to silence Shishupala.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Watch Krishna. He is counting.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c": {
+     "who": "Krishna",
+     "char": "krishna",
+     "text": "“I promised his mother I would forgive him a hundred insults. That was the hundred and first.” The Sudarshana leaves his finger. Shishupala falls. You are crowned emperor. Duryodhana, wandering through Maya’s hall, walks into a pool he thought was floor — and hears Bhima laugh.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m11",
+   "act": "mahabharata-act2",
+   "title": "The Game of Dice",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Yudhishthira, then Draupadi",
+    "chars": [
+     "yudhishthira",
+     "draupadi"
+    ]
+   },
+   "key": "boons",
+   "scene": "court",
+   "intro": "An invitation you cannot refuse. A game you cannot win. And a question no one in the court can answer.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Shakuni of Gandhara, Duryodhana’s uncle, has a plan: invite Yudhishthira to a friendly game of dice. Yudhishthira has sworn never to refuse a challenge. Shakuni’s dice obey him.",
+     "next": "b"
+    },
+    "b": {
+     "label": "The first throws",
+     "text": "You lose your jewels. Your treasury. Your chariots. Your army. Shakuni smiles: “Do you have anything else?”",
+     "choices": [
+      {
+       "t": "Rise and leave the game.",
+       "to": "x",
+       "req": {
+        "never": true
+       },
+       "lockText": "Your vow never to refuse a challenge holds you in your seat."
+      },
+      {
+       "t": "Stake your kingdom.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "label": "The brothers",
+     "text": "You lose Indraprastha. Shakuni: “Your brothers are still yours.” You stake Nakula, Sahadeva, Arjuna, Bhima — one by one. You lose them all. Then you stake yourself. And lose.",
+     "choices": [
+      {
+       "t": "Stop. There is nothing left.",
+       "to": "x",
+       "req": {
+        "never": true
+       },
+       "lockText": "Shakuni has one more thing in mind."
+      },
+      {
+       "t": "Shakuni says: “You still have Draupadi.”",
+       "to": "d"
+      }
+     ]
+    },
+    "x": {
+     "text": "You cannot rise.",
+     "next": "d"
+    },
+    "d": {
+     "text": "You stake her. The dice fall. Vidura cries out. Duryodhana sends Dushasana to drag Draupadi, in a single garment, by her hair into the assembly of men. Now you are Draupadi. You lift your head and look at every elder in the hall.",
+     "next": "g"
+    },
+    "g": {
+     "game": "riddles",
+     "cfg": {
+      "title": "Draupadi’s Question",
+      "rule": "You stand alone before the Kuru court. Answer each man’s argument; the elders are listening, though they will not meet your eyes.",
+      "lives": 1,
+      "unit": "Argument",
+      "qs": [
+       {
+        "who": "Duryodhana",
+        "q": "“You are our slave now — won fairly at dice.”",
+        "a": [
+         "“Did my husband lose himself first? A slave owns nothing. Whose was I, then, to stake?”",
+         "“Please, let me go.”",
+         "“My husbands will kill you all.”"
+        ],
+        "k": 0,
+        "why": "Her question splits the court: a man who has lost himself has no rights over another."
+       },
+       {
+        "who": "Bhishma",
+        "q": "“Dharma is subtle, child. I cannot answer your question.”",
+        "a": [
+         "“Then the silence of the wise is itself the sin of this hall.”",
+         "“Then I accept your judgment.”",
+         "“You are old and tired.”"
+        ],
+        "k": 0,
+        "why": "She names the elders’ silence for what it is."
+       },
+       {
+        "who": "Vikarna",
+        "q": "Duryodhana’s young brother stands: “She is right! This stake is not lawful!” He waits for support.",
+        "a": [
+         "“Hear him — one Kaurava at least remembers dharma.”",
+         "“I need no Kaurava’s help.”",
+         "Say nothing."
+        ],
+        "k": 0,
+        "why": "Vikarna alone speaks for her; she honours him."
+       },
+       {
+        "who": "Karna",
+        "q": "“A woman with five husbands is no better than a harlot. Strip the Pandavas — and her.”",
+        "a": [
+         "“Your words shame the court, not me. Krishna — Govinda — hear me.”",
+         "“And you are a charioteer’s son.”",
+         "Weep."
+        ],
+        "k": 0,
+        "why": "As Dushasana pulls her garment, she turns not to the court but to Krishna — and the cloth never ends."
+       },
+       {
+        "who": "Dhritarashtra",
+        "q": "Jackals howl and omens fill the sky. The blind king, frightened, cries: “Ask a boon, daughter-in-law!”",
+        "a": [
+         "“Free Yudhishthira, so my son will never be called a slave’s son.”",
+         "“Kill Duryodhana.”",
+         "“Give us back the kingdom.”"
+        ],
+        "k": 0,
+        "why": "She asks first for Yudhishthira’s freedom, then for the four brothers and their weapons — and refuses a third boon."
+       }
+      ],
+      "okText": "Dhritarashtra grants a second boon: the four brothers and their weapons. A third? “A kshatriya woman asks for two boons, no more.” Karna himself says: “She has saved them like a boat.”",
+      "failText": "The court drowns your words. Gather yourself — and speak again."
+     },
+     "win": "e",
+     "mission": "m11:main"
+    },
+    "e": {
+     "label": "The vows",
+     "text": "Bhima swears in front of everyone that he will break Duryodhana’s thigh and drink Dushasana’s blood. Draupadi swears she will leave her hair unbound until it is washed in that blood.",
+     "choices": [
+      {
+       "t": "As Draupadi: unbind your hair.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "As Yudhishthira: bow your head in shame before your wife.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        },
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "f": {
+     "text": "Days later, Duryodhana calls you back for one more game. Loser: twelve years in the forest, a thirteenth in disguise — and if found, twelve more. Yudhishthira cannot refuse. He loses.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m12",
+   "act": "mahabharata-act3",
+   "title": "Twelve Years in the Forest",
+   "genre": "Life Simulation",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "akshaya",
+   "scene": "kamyaka",
+   "intro": "A pot that feeds a hundred guests, a sage who arrives at the worst moment, and the long patience of exile.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "In the Kamyaka forest, brahmins follow you in hundreds, and you cannot feed them. The priest Dhaumya teaches you the hundred and eight names of Surya. You pray until the Sun gives you the Akshaya Patra: it will feed any number of guests each day, until Draupadi herself has eaten.",
+     "next": "g"
+    },
+    "g": {
+     "game": "lifesim",
+     "cfg": {
+      "title": "The Years of Exile",
+      "rule": "Each year pick two pursuits. Keep the family’s wisdom, unity and strength growing — the thirteenth year is coming.",
+      "unit": "Year",
+      "turns": 8,
+      "picks": 2,
+      "energy": true,
+      "stats": {
+       "wisdom": "Wisdom",
+       "unity": "Unity",
+       "strength": "Strength",
+       "hosp": "Hospitality"
+      },
+      "need": {
+       "wisdom": 7,
+       "unity": 6,
+       "strength": 6
+      },
+      "acts": [
+       {
+        "n": "Hear the sages’ tales",
+        "fx": {
+         "wisdom": 2,
+         "energy": -1
+        }
+       },
+       {
+        "n": "Pilgrimage to sacred fords",
+        "fx": {
+         "wisdom": 1,
+         "unity": 1,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Train with weapons",
+        "fx": {
+         "strength": 2,
+         "energy": -2
+        }
+       },
+       {
+        "n": "Feed guests from the Akshaya Patra",
+        "fx": {
+         "hosp": 2,
+         "unity": 1,
+         "energy": -1
+        }
+       },
+       {
+        "n": "Rest by the lake",
+        "fx": {
+         "energy": 3,
+         "unity": 1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "The sage Markandeya tells you the story of Rama — another prince exiled, another wife stolen.",
+        "a": [
+         {
+          "n": "Listen through the night",
+          "fx": {
+           "wisdom": 2
+          }
+         },
+         {
+          "n": "Ask how Rama bore it",
+          "fx": {
+           "wisdom": 1,
+           "unity": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Draupadi rages: “You gambled us away and you call it dharma!”",
+        "a": [
+         {
+          "n": "Answer her with patience",
+          "fx": {
+           "wisdom": 1,
+           "unity": 1
+          }
+         },
+         {
+          "n": "Let Bhima take her side",
+          "fx": {
+           "strength": 1,
+           "unity": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Durvasa arrives with ten thousand disciples — after Draupadi has eaten. The pot is empty. She prays to Krishna, who eats a single leaf stuck to its rim — and the sage and all his disciples suddenly feel full.",
+        "a": [
+         {
+          "n": "Thank Krishna",
+          "fx": {
+           "hosp": 2,
+           "unity": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Jayadratha, Duryodhana’s brother-in-law, tries to carry off Draupadi while you are hunting.",
+        "a": [
+         {
+          "n": "Spare him, but shave his head in five tufts",
+          "fx": {
+           "unity": 2
+          }
+         },
+         {
+          "n": "Let Bhima beat him half to death",
+          "fx": {
+           "strength": 2,
+           "wisdom": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "The demon Kirmira, Baka’s brother, blocks your path.",
+        "a": [
+         {
+          "n": "Let Bhima fight",
+          "fx": {
+           "strength": 2,
+           "energy": -1
+          }
+         },
+         {
+          "n": "Go around",
+          "fx": {
+           "wisdom": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Nala’s story: a king who lost everything at dice, and won it back.",
+        "a": [
+         {
+          "n": "Learn the science of dice from the sage",
+          "fx": {
+           "wisdom": 2
+          }
+         },
+         {
+          "n": "Swear never to touch dice again",
+          "fx": {
+           "unity": 1
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "The years pass. The family is harder, wiser, closer than in any palace.",
+      "fail": "The forest wears you thin. The years must be lived again."
+     },
+     "win": "b",
+     "mission": "m12:main"
+    },
+    "b": {
+     "label": "The thousand-petalled flower",
+     "text": "A wind carries a golden lotus of unearthly fragrance to Draupadi’s feet. “Bring me more, Bhima.” Bhima storms off toward the mountains — and finds an old monkey lying across the path.",
+     "choices": [
+      {
+       "t": "As Bhima: “Move your tail, old one.” Then, when you cannot lift it, ask humbly who he is.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "item",
+         "id": "banner",
+         "add": 1
+        },
+        {
+         "op": "mission",
+         "id": "banner",
+         "status": "complete"
+        }
+       ]
+      },
+      {
+       "t": "As Bhima: leap over him.",
+       "to": "b3"
+      }
+     ]
+    },
+    "b2": {
+     "who": "Hanuman",
+     "char": "hanuman",
+     "text": "The old monkey grins and grows until he blots out the sky. “I am Hanuman — your brother, Bhima, son of the same Wind.” He embraces you, and promises to ride on Arjuna’s banner in the great war, roaring to terrify the enemy.",
+     "next": "c"
+    },
+    "b3": {
+     "text": "You leap over him, and the old monkey chuckles. Later you hear that Hanuman himself lies on that path. You never go back to ask.",
+     "next": "c"
+    },
+    "c": {
+     "label": "Saugandhika",
+     "text": "The golden lotuses grow on Kubera’s lake, guarded by yakshas. Among a thousand flowers, only one is the true Saugandhika.",
+     "choices": [
+      {
+       "t": "Search for the one true flower.",
+       "to": "h"
+      },
+      {
+       "t": "Pick an armful and go home.",
+       "to": "end"
+      }
+     ]
+    },
+    "h": {
+     "game": "seek",
+     "cfg": {
+      "title": "The Thousand-Petalled Flower",
+      "rule": "The true Saugandhika has five great petals, and glows when the breeze moves. Watch, then pick. Three tries.",
+      "found": "There — the scent fills the whole valley.",
+      "wait": "A breeze moves across the lake…",
+      "tint": "lotus"
+     },
+     "win": "h2",
+     "lose": "end",
+     "mission": "saugandhika",
+     "onWin": [
+      {
+       "op": "item",
+       "id": "saugandhika",
+       "add": 1
+      },
+      {
+       "op": "mission",
+       "id": "saugandhika",
+       "status": "complete"
+      }
+     ]
+    },
+    "h2": {
+     "text": "You bring Draupadi the true Saugandhika. She laughs for the first time in years.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m13",
+   "act": "mahabharata-act3",
+   "title": "The Hunter and the Lord",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "pashupata",
+   "scene": "himalaya",
+   "intro": "On a Himalayan peak, a boar, two arrows, and a hunter who will not give way.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Vyasa sends you to the Himalayas to win celestial weapons for the war that is coming. You stand on one foot on Indrakila mountain for months. One morning a demon in the form of a boar charges you. You loose an arrow — at the same moment as a wild hunter, a Kirata, with a woman beside him.",
+     "next": "b"
+    },
+    "b": {
+     "who": "The Kirata",
+     "char": "kirata",
+     "label": "Whose boar?",
+     "text": "“My arrow struck first,” says the hunter. “The kill is mine.”",
+     "choices": [
+      {
+       "t": "“The boar charged me. I will fight you for it.”",
+       "to": "g"
+      },
+      {
+       "t": "“Let us both look at the arrows.” Then, when he refuses, fight.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "The Kirata’s Duel",
+      "rule": "Your arrows vanish into the hunter like water into sand. Answer his weapons, and hold.",
+      "need": 6,
+      "armour": 3,
+      "time": 7,
+      "hits": [
+       "The hunter laughs.",
+       "Your arrows disappear into his body.",
+       "Your Gandiva is wrenched from your hands — you fight with your fists."
+      ],
+      "intro": "The hunter strings a bow carved of mountain pine.",
+      "startBtn": "Fight",
+      "finale": {
+       "btn": "Fall at the hunter’s feet",
+       "text": "Bruised, unconscious, you wake, make a garland, and offer it to a clay linga — and see it appear around the Kirata’s neck."
+      },
+      "lose": "You are knocked senseless. Wake, and stand again.",
+      "attacks": [
+       {
+        "n": "Agneyastra",
+        "d": "A rain of fire pours from the sky.",
+        "c": "varuna"
+       },
+       {
+        "n": "Nagastra",
+        "d": "Arrows become a thousand serpents.",
+        "c": "garuda"
+       },
+       {
+        "n": "Tamasastra",
+        "d": "Darkness swallows the battlefield.",
+        "c": "surya"
+       },
+       {
+        "n": "Vayavyastra",
+        "d": "A gale tears at your chariot.",
+        "c": "parvata"
+       }
+      ],
+      "counters": [
+       {
+        "id": "varuna",
+        "n": "Varunastra",
+        "d": "Water"
+       },
+       {
+        "id": "garuda",
+        "n": "Garudastra",
+        "d": "The eagle"
+       },
+       {
+        "id": "surya",
+        "n": "Suryastra",
+        "d": "The sun"
+       },
+       {
+        "id": "parvata",
+        "n": "Parvatastra",
+        "d": "The mountain"
+       }
+      ]
+     },
+     "win": "c",
+     "mission": "m13:main"
+    },
+    "c": {
+     "who": "Shiva",
+     "char": "kirata",
+     "text": "The hunter is Shiva; the woman, Parvati. “I am pleased with you, Arjuna.” He gives you the Pashupatastra, his own weapon, to be used only against the gods themselves. Then Indra takes you to heaven, where you learn the weapons of every god.",
+     "next": "d"
+    },
+    "d": {
+     "label": "Urvashi",
+     "text": "In Indra’s heaven, the apsara Urvashi comes to you. But she was once the wife of your ancestor Pururavas — to you she is like a mother.",
+     "choices": [
+      {
+       "t": "Bow and call her Mother.",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Turn away without a word.",
+       "to": "e"
+      }
+     ]
+    },
+    "e": {
+     "text": "Furious, Urvashi curses you to be a eunuch. Indra softens it: only for one year, a year you choose. You know exactly which year to choose.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m14",
+   "act": "mahabharata-act3",
+   "title": "The Yaksha’s Lake",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "yaksha",
+   "scene": "kamyaka",
+   "intro": "Four brothers lie dead beside a lake. A voice from a crane asks you questions.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The twelfth year is almost over. A deer runs off with a brahmin’s fire-sticks, and the brothers chase it far into the forest. Thirsty, Nakula goes to find water. He does not return. Then Sahadeva. Then Arjuna. Then Bhima. You find them all lying dead beside a clear lake.",
+     "next": "b"
+    },
+    "b": {
+     "who": "A voice from the water",
+     "text": "A crane speaks: “I warned them. Answer my questions before you drink, or you will join them.” The crane becomes a towering Yaksha.",
+     "next": "g"
+    },
+    "g": {
+     "game": "riddles",
+     "cfg": {
+      "title": "The Yaksha’s Questions",
+      "rule": "Answer as truly as you can. Your brothers’ lives hang on it.",
+      "lives": 2,
+      "unit": "Question",
+      "qs": [
+       {
+        "who": "Yaksha",
+        "q": "What is heavier than the earth?",
+        "a": [
+         "A mother",
+         "A mountain",
+         "A king’s crown"
+        ],
+        "k": 0,
+        "why": "A mother is heavier than the earth."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What is higher than the sky?",
+        "a": [
+         "A father",
+         "The stars",
+         "Ambition"
+        ],
+        "k": 0,
+        "why": "A father is higher than the sky."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What is swifter than the wind?",
+        "a": [
+         "The mind",
+         "An arrow",
+         "Time"
+        ],
+        "k": 0,
+        "why": "The mind is swifter than the wind."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What is more numerous than blades of grass?",
+        "a": [
+         "Thoughts",
+         "Stars",
+         "Grains of sand"
+        ],
+        "k": 0,
+        "why": "Thoughts outnumber the grass."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What enemy is invincible?",
+        "a": [
+         "Anger",
+         "Death",
+         "Time"
+        ],
+        "k": 0,
+        "why": "Anger is the enemy no one defeats."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What, when given up, makes a person loved?",
+        "a": [
+         "Pride",
+         "Wealth",
+         "Home"
+        ],
+        "k": 0,
+        "why": "Give up pride, and you are loved."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What is the greatest wonder?",
+        "a": [
+         "Every day creatures die, yet the living believe they will live forever",
+         "The sun rising each morning",
+         "The birth of a child"
+        ],
+        "k": 0,
+        "why": "That we watch death every day and still think ourselves immortal."
+       },
+       {
+        "who": "Yaksha",
+        "q": "What is the path?",
+        "a": [
+         "The path the great have walked",
+         "The path of the Vedas alone",
+         "The path of one’s own reason"
+        ],
+        "k": 0,
+        "why": "Arguments are unstable and scriptures differ; the path is the one the great have walked."
+       }
+      ],
+      "okText": "The Yaksha is silent a long time. “You have answered well. One of your brothers may live. Choose.”",
+      "failText": "The Yaksha’s eyes darken. You feel the lake pulling at you — but he allows you to begin again."
+     },
+     "win": "c",
+     "mission": "m14:main"
+    },
+    "c": {
+     "label": "One brother",
+     "text": "Bhima, who can defend you. Arjuna, who can win you a war. Or…",
+     "timed": 15,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“Nakula. Kunti has a living son in me; let Madri have one too.”",
+       "to": "d1",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        },
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "“Bhima.”",
+       "to": "d2"
+      },
+      {
+       "t": "“Arjuna.”",
+       "to": "d2"
+      }
+     ]
+    },
+    "d1": {
+     "who": "Dharma",
+     "text": "The Yaksha laughs, and becomes Dharma himself — your own father. “You chose fairness over strength. Let all four live.” Your brothers wake as if from sleep. “And in the thirteenth year, no one will know you, even face to face.”",
+     "next": "end"
+    },
+    "d2": {
+     "who": "Dharma",
+     "text": "The Yaksha sighs and becomes Dharma himself — your own father. “You chose strength. Many would. But Madri’s son would have been the fairer answer.” Still he wakes all four of them. “In the thirteenth year, no one will know you.”",
+     "next": "end",
+     "whatIf": true
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m15",
+   "act": "mahabharata-act4",
+   "title": "The Year in Disguise",
+   "genre": "Life Simulation",
+   "pov": {
+    "label": "Yudhishthira (as Kanka)",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "disguise",
+   "scene": "virata",
+   "intro": "Six famous faces in one small court. Twelve months. One mistake and it is twelve more years of exile.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "You wrap your weapons like a corpse and hide them in a shami tree outside the city of Virata. Then you walk in: Yudhishthira as Kanka, a dice-playing brahmin; Bhima as Ballava, the cook; Arjuna — under Urvashi’s curse — as Brihannala, dance-teacher to Princess Uttarā; Nakula as a horse-keeper; Sahadeva as a cowherd; Draupadi as Sairandhri, maid to the queen.",
+     "next": "g"
+    },
+    "g": {
+     "game": "lifesim",
+     "cfg": {
+      "title": "Twelve Months at Virata’s Court",
+      "rule": "Each month pick two things the family does. Win the king’s favour and gather news — but every bold act raises suspicion.",
+      "unit": "Month",
+      "turns": 12,
+      "picks": 2,
+      "stats": {
+       "favour": "King’s favour",
+       "news": "News of Hastinapura",
+       "suspicion": "Suspicion"
+      },
+      "need": {
+       "favour": 9,
+       "news": 5
+      },
+      "cap": {
+       "suspicion": 7
+      },
+      "acts": [
+       {
+        "n": "Kanka plays dice with King Virata",
+        "fx": {
+         "favour": 2,
+         "suspicion": 1
+        }
+       },
+       {
+        "n": "Ballava wins the wrestling festival",
+        "fx": {
+         "favour": 3,
+         "suspicion": 2
+        }
+       },
+       {
+        "n": "Brihannala teaches Uttarā to dance",
+        "fx": {
+         "favour": 1
+        }
+       },
+       {
+        "n": "Keep to the stables and pastures",
+        "fx": {
+         "suspicion": -2
+        }
+       },
+       {
+        "n": "Listen to travellers at the gate",
+        "fx": {
+         "news": 2,
+         "suspicion": 1
+        }
+       },
+       {
+        "n": "Sairandhri serves the queen quietly",
+        "fx": {
+         "favour": 1,
+         "suspicion": -1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "Kichaka, the queen’s powerful brother, harasses Sairandhri and kicks her before the court.",
+        "a": [
+         {
+          "n": "Bhima kills Kichaka in the dance hall at night",
+          "fx": {
+           "suspicion": 3,
+           "favour": -1
+          }
+         },
+         {
+          "n": "Endure — the year is nearly done",
+          "fx": {
+           "suspicion": -1,
+           "favour": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Virata, losing at dice, strikes Kanka in the face. Blood drips. If it touches the ground, Arjuna has sworn to kill whoever spilled it.",
+        "a": [
+         {
+          "n": "Sairandhri catches the blood in a golden cup",
+          "fx": {
+           "suspicion": -1
+          }
+         },
+         {
+          "n": "Let it fall",
+          "fx": {
+           "suspicion": 3
+          }
+         }
+        ]
+       },
+       {
+        "t": "Duryodhana’s spies are searching every kingdom for five brothers and a dark queen.",
+        "a": [
+         {
+          "n": "Lie low",
+          "fx": {
+           "suspicion": -2,
+           "news": 1
+          }
+         },
+         {
+          "n": "Mislead them with a rumour",
+          "fx": {
+           "news": 2,
+           "suspicion": 1
+          }
+         }
+        ]
+       },
+       {
+        "t": "A Malla wrestler challenges the court. No one will face him.",
+        "a": [
+         {
+          "n": "Ballava fights — and wins easily",
+          "fx": {
+           "favour": 2,
+           "suspicion": 2
+          }
+         },
+         {
+          "n": "Ballava pretends to sprain an ankle",
+          "fx": {
+           "favour": -1
+          }
+         }
+        ]
+       },
+       {
+        "t": "Uttarā asks Brihannala why her hands are scarred like an archer’s.",
+        "a": [
+         {
+          "n": "“From the drum.”",
+          "fx": {
+           "suspicion": -1
+          }
+         },
+         {
+          "n": "Say nothing, and smile",
+          "fx": {
+           "suspicion": 1,
+           "favour": 1
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "The year ends. No one has recognised you — though the queen has started to wonder.",
+      "fail": "You have not secured your place. Begin the year again.",
+      "broke": "Too many people are whispering about the giant cook and the dancing-master’s scars. Fall back and start again, more carefully."
+     },
+     "win": "b",
+     "mission": "m15:main"
+    },
+    "b": {
+     "text": "In the last days of the year, word comes that Kichaka is dead, killed by an invisible gandharva — and Duryodhana guesses at once who it was. He plans a raid on Virata’s cattle to flush you out.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m16",
+   "act": "mahabharata-act4",
+   "title": "The Cattle Raid",
+   "genre": "Skill & Archery",
+   "pov": {
+    "label": "Arjuna (as Brihannala)",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "shami",
+   "scene": "virata",
+   "intro": "The king is away. A boastful prince, a dancing-teacher as his charioteer, and the whole Kaurava army.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The Trigartas raid Virata’s southern herds; the king rides out with Kanka, Ballava and the twins. Then the Kauravas strike from the north — Bhishma, Drona, Karna, Duryodhana. Only young Prince Uttara is left. “If only I had a charioteer!” Sairandhri says: “Brihannala once drove for Arjuna.”",
+     "next": "b"
+    },
+    "b": {
+     "label": "The prince runs",
+     "text": "Uttara sees the Kaurava army and leaps from the chariot, running. You catch him by his hair.",
+     "choices": [
+      {
+       "t": "“Then you drive. I will fight.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Laugh, and carry him back like a child.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "At the shami tree, you have Uttara climb up and bring down the bundle. He unwraps it, terrified: the Gandiva, and five quivers. “Whose are these?” You tell him. Then you blow your conch, Devadatta, and the Kauravas know.",
+     "next": "g"
+    },
+    "g": {
+     "game": "aim",
+     "cfg": {
+      "title": "The Sammohana Astra",
+      "rule": "You loose the weapon of stupefaction: the whole Kaurava army falls asleep. Now, as Uttarā asked, take their cloths for her dolls — one arrow per champion.",
+      "target": "Strike each sleeping champion’s upper cloth as it crosses the glow.",
+      "pattern": "swing",
+      "arrows": 7,
+      "need": 4,
+      "speed": 1.25,
+      "zone": 0.12,
+      "boost": [
+       {
+        "relic": "ekalavya",
+        "arrows": 1
+       }
+      ],
+      "hitMsgs": [
+       "Drona’s white shawl.",
+       "Karna’s golden cloth.",
+       "Duryodhana’s blue silk.",
+       "Every cloth — but you leave Bhishma’s. He was only pretending to sleep."
+      ]
+     },
+     "win": "d",
+     "mission": "m16:main"
+    },
+    "d": {
+     "text": "The thirteenth year ended the day before — Bhishma counts it aloud as he wakes. You were not found in time. Virata, learning who his servants were, falls at Yudhishthira’s feet and offers his daughter Uttarā to Arjuna.",
+     "next": "d2"
+    },
+    "d2": {
+     "label": "Uttarā",
+     "text": "Virata offers Uttarā to you in marriage.",
+     "choices": [
+      {
+       "t": "“I taught her as a father would. Let her marry my son Abhimanyu.”",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Ask Uttarā what she wants.",
+       "to": "end",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m17",
+   "act": "mahabharata-act5",
+   "title": "The Gathering of Armies",
+   "genre": "Resource Management",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "charioteer",
+   "scene": "hastinapura",
+   "intro": "Two princes at a sleeping god’s bedside. Then every kingdom of the earth chooses a side.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "War is coming. Duryodhana and you both ride to Dwaraka to ask Krishna’s help, and find him asleep. Duryodhana sits proudly at his head. You stand at his feet. Krishna wakes and sees you first.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Krishna",
+     "char": "krishna",
+     "label": "The choice",
+     "text": "“On one side, my Narayani army — a million warriors. On the other, me alone. I will not lift a weapon. Arjuna, you saw me first; you choose first.”",
+     "timed": 15,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“You. Only you.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "“The army — no, wait. You.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c": {
+     "text": "Duryodhana leaves delighted with his army. Krishna asks what you want him to do, then. “Be my charioteer.” Meanwhile Duryodhana tricks your uncle Shalya with hospitality into fighting for the Kauravas. Shalya promises Yudhishthira one thing in secret: if he drives Karna’s chariot, he will demoralise him.",
+     "next": "g"
+    },
+    "g": {
+     "game": "build",
+     "cfg": {
+      "title": "Seven Akshauhinis",
+      "rule": "Muster an army. Each mustering company uses 2 allies and 1 weapon-store to add 6 to your strength. Every 2 companies eat 1 food a day.",
+      "days": 5,
+      "squads": 12,
+      "goal": 100,
+      "unit": "strength",
+      "progName": "Army strength",
+      "squadName": "Companies",
+      "food": "food",
+      "dayName": "week",
+      "res": {
+       "allies": [
+        "Allies",
+        2
+       ],
+       "weapons": [
+        "Weapons",
+        0
+       ],
+       "food": [
+        "Food",
+        10
+       ]
+      },
+      "jobs": [
+       {
+        "id": "envoys",
+        "n": "Send envoys to kings",
+        "d": "+3 allies each",
+        "give": {
+         "allies": 3
+        }
+       },
+       {
+        "id": "forge",
+        "n": "Forge weapons",
+        "d": "+3 weapons each",
+        "give": {
+         "weapons": 3
+        }
+       },
+       {
+        "id": "grain",
+        "n": "Gather grain",
+        "d": "+3 food each",
+        "give": {
+         "food": 3
+        }
+       }
+      ],
+      "build": {
+       "id": "muster",
+       "n": "Muster troops",
+       "d": "2 allies + 1 weapons → +6",
+       "cost": {
+        "allies": 2,
+        "weapons": 1
+       },
+       "gain": 6,
+       "verb": "muster"
+      },
+      "startAlloc": {
+       "envoys": 4,
+       "forge": 2,
+       "grain": 2,
+       "muster": 4
+      },
+      "events": [
+       {
+        "t": "Drupada of Panchala arrives with his sons and an akshauhini.",
+        "fx": {
+         "allies": 6
+        }
+       },
+       {
+        "t": "Virata pledges his whole army.",
+        "boost": 1
+       },
+       {
+        "t": "A king you counted on goes over to Duryodhana.",
+        "prog": -8
+       },
+       {
+        "t": "Your son Ghatotkacha arrives with rakshasas from the forest.",
+        "fx": {
+         "allies": 4
+        }
+       },
+       {
+        "t": "A quiet week of drilling."
+       }
+      ],
+      "win": "Seven akshauhinis stand under your banners. Duryodhana has eleven.",
+      "lose": "The army is still too small. Keep gathering."
+     },
+     "win": "d",
+     "mission": "m17:main"
+    },
+    "d": {
+     "text": "Duryodhana has eleven akshauhinis; you have seven. Everyone knows it. Everyone also knows who is holding your reins.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m18",
+   "act": "mahabharata-act5",
+   "title": "The Peace Mission",
+   "genre": "Mystery & Investigation",
+   "pov": {
+    "label": "Krishna",
+    "chars": [
+     "krishna"
+    ]
+   },
+   "key": "vishvarupa",
+   "scene": "court",
+   "intro": "One last embassy to Hastinapura — and a plan to take the envoy prisoner.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Now you are Krishna. You go to Hastinapura as the Pandavas’ envoy. Duryodhana prepares a feast; you eat instead at Vidura’s humble house. Vidura’s wife is so overjoyed she feeds you banana peels and throws away the fruit — and you eat them with delight.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Draupadi",
+     "char": "draupadi",
+     "label": "Before you left",
+     "text": "Before you set out, Draupadi showed you her unbound hair. “If my husbands make peace, Krishna, remember this.”",
+     "choices": [
+      {
+       "t": "“The heavens will fall before my words fail you.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "“I go for peace. But I go remembering.”",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "investigate",
+     "cfg": {
+      "title": "The Plot in the Court",
+      "rule": "Something is being arranged in Hastinapura besides a peace talk. Find out what before you walk into the assembly.",
+      "time": 6,
+      "bg": {
+       "sky": "#4a2a3a",
+       "ground": "#3a2430",
+       "dark": "#22121b",
+       "deco": "pillars"
+      },
+      "unitName": "moments",
+      "spots": [
+       {
+        "id": "satyaki",
+        "x": 120,
+        "y": 220,
+        "n": "Satyaki’s report",
+        "c": 1,
+        "clue": "Your cousin Satyaki saw armed men hiding behind the pillars of the assembly hall before dawn."
+       },
+       {
+        "id": "ropes",
+        "x": 260,
+        "y": 290,
+        "n": "A storeroom",
+        "c": 1,
+        "clue": "Ropes and chains — new — enough to bind a man and keep him."
+       },
+       {
+        "id": "whisper",
+        "x": 420,
+        "y": 200,
+        "n": "A whisper in the corridor",
+        "c": 1,
+        "clue": "Dushasana and Shakuni: “Once the cowherd is chained, the Pandavas are nothing.”"
+       },
+       {
+        "id": "karna",
+        "x": 560,
+        "y": 260,
+        "n": "Karna’s silence",
+        "c": 1,
+        "clue": "Karna does not join the whisperers. He only says: “I will fight them in battle. I will not bind an envoy.”"
+       },
+       {
+        "id": "vidura",
+        "x": 680,
+        "y": 160,
+        "n": "Vidura’s warning",
+        "c": 1,
+        "clue": "“Do not go to the court, Krishna. They mean to take you.”"
+       },
+       {
+        "id": "blind",
+        "x": 330,
+        "y": 130,
+        "n": "Dhritarashtra",
+        "c": 2,
+        "clue": "The blind king knows. He has said nothing. He loves his son more than he fears what is right."
+       },
+       {
+        "id": "gandhari",
+        "x": 470,
+        "y": 320,
+        "n": "Gandhari",
+        "c": 1,
+        "clue": "Gandhari pleads with Duryodhana in front of everyone: “Make peace.” He walks out on his own mother."
+       },
+       {
+        "id": "villages",
+        "x": 740,
+        "y": 300,
+        "n": "The Pandavas’ terms",
+        "c": 1,
+        "clue": "Yudhishthira asks for only five villages — one for each brother."
+       }
+      ],
+      "qs": [
+       {
+        "q": "What does Duryodhana plan?",
+        "a": [
+         "To poison the Pandavas",
+         "To seize and bind Krishna in the assembly",
+         "To flee"
+        ],
+        "k": 1
+       },
+       {
+        "q": "Who is with him in it?",
+        "a": [
+         "Bhishma and Drona",
+         "Dushasana and Shakuni",
+         "Karna alone"
+        ],
+        "k": 1
+       },
+       {
+        "q": "Who refuses to take part?",
+        "a": [
+         "Karna",
+         "Shakuni",
+         "Dushasana"
+        ],
+        "k": 0
+       },
+       {
+        "q": "What do the Pandavas ask for?",
+        "a": [
+         "Half the kingdom",
+         "Five villages",
+         "Nothing"
+        ],
+        "k": 1
+       }
+      ],
+      "need": 3,
+      "okText": "You know everything. You will walk in anyway.",
+      "failText": "You do not yet see the whole of it. Look again."
+     },
+     "win": "c",
+     "mission": "m18:main"
+    },
+    "c": {
+     "text": "You offer peace: five villages. Duryodhana answers: “Not even as much land as the point of a needle covers.” Then his men close in with ropes. You laugh — and for one moment the whole court sees you as you are: gods, sages, armies, suns, all within your body. Dhritarashtra, blind, is granted sight to see it, and begs to be blind again. You walk out unbound.",
+     "next": "d"
+    },
+    "d": {
+     "who": "Karna",
+     "char": "karna",
+     "label": "Kunti and Karna",
+     "text": "Now you are Karna. Krishna has told you who your mother is. By the river, Kunti herself comes. “You are my eldest. Come to your brothers. You will be king.”",
+     "choices": [
+      {
+       "t": "“I promise you: I will spare four of your sons. Not Arjuna. You will always have five.”",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Refuse her entirely.",
+       "to": "e",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": -1
+        }
+       ]
+      },
+      {
+       "t": "“I will spare all five.”",
+       "to": "e",
+       "req": {
+        "never": true
+       },
+       "lockText": "Your word to Duryodhana forbids it."
+      }
+     ]
+    },
+    "e": {
+     "text": "“Where were you when they called me a charioteer’s son?” But you bow at her feet before you leave. And before that, at dawn, when Indra came disguised as a brahmin to beg your golden armour and earrings — you cut them from your own body and gave them. You have never refused anyone who asked.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m19",
+   "act": "mahabharata-act6",
+   "title": "The Song of the Lord",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Krishna",
+    "chars": [
+     "krishna"
+    ]
+   },
+   "key": "gita",
+   "scene": "kurukshetra",
+   "intro": "Two armies drawn up on the field of Kurukshetra. Between them, one chariot — and a warrior who will not fight.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Conches blow: Krishna’s Panchajanya, Arjuna’s Devadatta, Bhima’s Paundra, a thousand others. Before the battle, Yudhishthira lays down his armour and walks alone across to the Kaurava lines.",
+     "next": "a2"
+    },
+    "a2": {
+     "label": "Yudhishthira crosses",
+     "text": "He touches the feet of Bhishma, Drona, Kripa and Shalya and asks their blessing to fight them. Each gives it, and tells him how they may be defeated.",
+     "choices": [
+      {
+       "t": "Be glad of it.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Feel how terrible it is.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b": {
+     "who": "Arjuna",
+     "char": "arjuna",
+     "text": "“Krishna, take my chariot between the armies.” You do. He sees grandfathers, teachers, uncles, cousins, friends. The Gandiva slips from his hand. “I will not fight.” Now you are Krishna, and you begin to speak.",
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "The Bhagavad Gita",
+      "rule": "Arjuna is drowning in grief and confusion. Answer what he is truly feeling, until his despair is gone.",
+      "target": "Arjuna",
+      "meters": [
+       "His despair",
+       "His distress"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 40
+      },
+      "turns": 8,
+      "tells": {
+       "grief": [
+        "“How can I kill Bhishma, who held me on his knee?”",
+        "His bow lies at his feet; his skin burns.",
+        "“I do not want victory, or kingdom, or pleasure — not like this.”"
+       ],
+       "fear": [
+        "“Killing one’s own family is a sin. We will go to hell.”",
+        "“When families die, dharma dies with them.”",
+        "He trembles, afraid of what he would become."
+       ],
+       "confusion": [
+        "“My mind is clouded. I do not know what my duty is.”",
+        "“Is it better to beg in the street than to win this?”",
+        "“Tell me clearly, Krishna — which is better?”"
+       ],
+       "doubt": [
+        "“Who are you, Krishna, really?”",
+        "“You speak of eternal things. Show me.”",
+        "“How can I know you are not just my friend speaking?”"
+       ]
+      },
+      "moodNames": {
+       "grief": "Grief",
+       "fear": "Fear of sin",
+       "confusion": "Confusion",
+       "doubt": "Doubt"
+      },
+      "approaches": [
+       {
+        "id": "self",
+        "n": "“The Self is never born and never dies”",
+        "s": "Knowledge"
+       },
+       {
+        "id": "karma",
+        "n": "“Act — but without clinging to the result”",
+        "s": "Action"
+       },
+       {
+        "id": "surrender",
+        "n": "“Abandon all dharmas; take refuge in me alone”",
+        "s": "Devotion"
+       },
+       {
+        "id": "form",
+        "n": "Show him your universal form",
+        "s": "Revelation"
+       }
+      ],
+      "eff": {
+       "grief": {
+        "self": 2,
+        "surrender": 1,
+        "karma": 1,
+        "form": 0
+       },
+       "fear": {
+        "surrender": 2,
+        "self": 1,
+        "karma": 1,
+        "form": 0
+       },
+       "confusion": {
+        "karma": 2,
+        "self": 1,
+        "surrender": 1,
+        "form": 0
+       },
+       "doubt": {
+        "form": 2,
+        "surrender": 1,
+        "self": 1,
+        "karma": 0
+       }
+      },
+      "replies": [
+       [
+        "He covers his face.",
+        "“That only makes it worse.”",
+        "He turns away."
+       ],
+       [
+        "“I hear you,” he says, “but I do not yet understand.”",
+        "He picks up a handful of earth and lets it fall."
+       ],
+       [
+        "His breath steadies.",
+        "He looks at you as if for the first time.",
+        "“Say more.”"
+       ]
+      ],
+      "winFx": {
+       "krishna": 1
+      },
+      "winText": "“My delusion is destroyed, Krishna. By your grace I remember who I am. I will do as you say.” He lifts the Gandiva.",
+      "loseText": "Arjuna is still lost. Both armies wait. Begin again — time is standing still for you two.",
+      "breakText": "Arjuna sits down in the chariot and weeps. Hold him, and begin again."
+     },
+     "win": "c",
+     "mission": "m19:main"
+    },
+    "c": {
+     "text": "Sanjaya, granted divine sight, has been describing everything to blind Dhritarashtra. He ends: “Wherever there is Krishna, lord of yoga, and wherever there is Arjuna with his bow — there, I think, are fortune, victory, prosperity and justice.” The battle begins.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m20",
+   "act": "mahabharata-act6",
+   "title": "The Fall of Bhishma",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "arrowbed",
+   "scene": "kurukshetra",
+   "intro": "Nine days of slaughter. A grandfather who cannot be killed — and who tells you how.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "For nine days Bhishma destroys your army, ten thousand a day. You cannot bring yourself to fight him fully. On the third day Krishna, in fury, leaps from the chariot with a chariot wheel to kill Bhishma himself — breaking his own vow not to fight. Bhishma lays down his bow, delighted. You drag Krishna back.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Bhishma",
+     "char": "bhishma",
+     "label": "The night visit",
+     "text": "That night you all go to Bhishma’s tent. He welcomes you warmly. “I will not fight a woman, or one who was a woman. Put Shikhandi before you — Drupada’s child, who was born Amba — and shoot from behind.”",
+     "alt": [
+      {
+       "if": {
+        "flag": "ambaPromise"
+       },
+       "text": "That night you all go to Bhishma’s tent. He smiles. “Long ago I promised Amba that I would know her when she came. Put Shikhandi before you. I will lay down my bow.”"
+      }
+     ],
+     "choices": [
+      {
+       "t": "“Grandfather, I cannot.”",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Accept in silence.",
+       "to": "g"
+      }
+     ]
+    },
+    "b2": {
+     "who": "Krishna",
+     "char": "krishna",
+     "text": "“He has chosen this, Arjuna. He is giving you permission to let him go.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "Grandfather",
+      "rule": "Shikhandi rides before you. Bhishma will not shoot at Shikhandi — but he will at you.",
+      "need": 8,
+      "needIf": {
+       "if": "f:ambaPromise",
+       "need": 5
+      },
+      "armour": 3,
+      "time": 7,
+      "hits": [
+       "Bhishma smiles at your counter.",
+       "Your arrows pierce his armour.",
+       "He barely moves."
+      ],
+      "intro": "The tenth day. Bhishma’s banner, a palm tree, rises over the field.",
+      "startBtn": "Advance",
+      "boost": [
+       {
+        "relic": "banner",
+        "armour": 1
+       }
+      ],
+      "finale": {
+       "btn": "Loose the arrows from behind Shikhandi",
+       "text": "Bhishma sees Shikhandi and lowers his bow.",
+       "textIf": {
+        "if": "f:ambaPromise",
+        "text": "Bhishma sees Shikhandi and says softly: “Amba.” He lowers his bow."
+       }
+      },
+      "lose": "Bhishma’s arrows drive your chariot back. Advance again.",
+      "attacks": [
+       {
+        "n": "Agneyastra",
+        "d": "A rain of fire pours from the sky.",
+        "c": "varuna"
+       },
+       {
+        "n": "Nagastra",
+        "d": "Arrows become a thousand serpents.",
+        "c": "garuda"
+       },
+       {
+        "n": "Tamasastra",
+        "d": "Darkness swallows the battlefield.",
+        "c": "surya"
+       },
+       {
+        "n": "Vayavyastra",
+        "d": "A gale tears at your chariot.",
+        "c": "parvata"
+       }
+      ],
+      "counters": [
+       {
+        "id": "varuna",
+        "n": "Varunastra",
+        "d": "Water"
+       },
+       {
+        "id": "garuda",
+        "n": "Garudastra",
+        "d": "The eagle"
+       },
+       {
+        "id": "surya",
+        "n": "Suryastra",
+        "d": "The sun"
+       },
+       {
+        "id": "parvata",
+        "n": "Parvatastra",
+        "d": "The mountain"
+       }
+      ]
+     },
+     "win": "c",
+     "mission": "m20:main"
+    },
+    "c": {
+     "label": "The bed of arrows",
+     "text": "Bhishma falls — but so many arrows are in him that his body never touches the ground. He will wait for the sun to turn north before he chooses to die. “My head hangs, Arjuna.”",
+     "choices": [
+      {
+       "t": "Shoot three arrows into the ground as his pillow.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Bring him a silk pillow.",
+       "to": "d2"
+      }
+     ]
+    },
+    "d2": {
+     "text": "He smiles and shakes his head. “A warrior’s pillow, child.” You understand, and shoot three arrows to hold his head. He nods.",
+     "next": "d"
+    },
+    "d": {
+     "text": "“I thirst.” You shoot an arrow into the earth, and a stream of pure water leaps into his mouth — Ganga, his mother, come to him. Both armies stop fighting to watch. That night, Karna comes alone and touches his feet, and Bhishma tells him: “I know who you are. I always knew.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m21",
+   "act": "mahabharata-act7",
+   "title": "The Chakravyuha",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Abhimanyu",
+    "chars": [
+     "abhimanyu"
+    ]
+   },
+   "key": "abhimanyu",
+   "scene": "kurukshetra",
+   "intro": "A wheel-shaped battle formation no one can break but Arjuna — and his sixteen-year-old son, who knows only half the secret.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Drona, commander now, swears to capture Yudhishthira. He lures Arjuna far away to fight the Samshaptakas — warriors sworn to kill him or die — and forms the Chakravyuha, the spinning wheel. Now you are Abhimanyu, Arjuna’s son by Subhadra.",
+     "next": "b"
+    },
+    "b": {
+     "label": "In the womb",
+     "text": "Long ago, before you were born, your father told your mother how to break the Chakravyuha. She fell asleep halfway through.",
+     "choices": [
+      {
+       "t": "Close your eyes and try to remember his voice.",
+       "to": "h"
+      },
+      {
+       "t": "There is no time. Tell Yudhishthira you will break in.",
+       "to": "c"
+      }
+     ]
+    },
+    "h": {
+     "game": "simon",
+     "cfg": {
+      "title": "A Story Told in the Dark",
+      "rule": "Your father’s words, heard from the womb. Hold them in order.",
+      "tokens": [
+       "First gate",
+       "Turn left",
+       "Strike the axle",
+       "Second gate",
+       "The inner wheel",
+       "Hold"
+      ],
+      "len": 5
+     },
+     "win": "h2",
+     "lose": "c",
+     "mission": "vyuha",
+     "onWin": [
+      {
+       "op": "item",
+       "id": "vyuha",
+       "add": 1
+      },
+      {
+       "op": "mission",
+       "id": "vyuha",
+       "status": "complete"
+      }
+     ]
+    },
+    "h2": {
+     "text": "You remember more than you knew you did — though the way out is still missing.",
+     "next": "c"
+    },
+    "c": {
+     "who": "Yudhishthira",
+     "char": "yudhishthira",
+     "text": "“Break in, child, and we will follow through the gap.” You smile. “Watch me.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "rings",
+     "cfg": {
+      "title": "The Chakravyuha",
+      "rule": "Seven rotating rings of warriors. Open a road through every ring to the heart of the formation.",
+      "rings": 7,
+      "slack": 7,
+      "centre": "⚔",
+      "ringNames": [
+       "Outer ring",
+       "Second ring",
+       "Third ring",
+       "Fourth ring",
+       "Fifth ring",
+       "Sixth ring",
+       "Inner ring"
+      ],
+      "boost": [
+       {
+        "relic": "vyuha",
+        "moves": 6
+       }
+      ]
+     },
+     "win": "d",
+     "mission": "m21:main"
+    },
+    "d": {
+     "text": "You break through ring after ring, to the very heart. You turn to see your uncles follow — and see the gap closed behind you. Jayadratha, by a boon from Shiva, holds back all the Pandavas for this one day.",
+     "next": "e"
+    },
+    "e": {
+     "label": "Six against one",
+     "text": "Drona, Karna, Kripa, Ashwatthama, Kritavarma and Duryodhana surround you at once, against every rule of war. Karna breaks your bow from behind. Your chariot is shattered.",
+     "choices": [
+      {
+       "t": "Lift a chariot wheel and fight on.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "Call out your father’s name.",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "f": {
+     "text": "You fight with the wheel until it breaks, then with a mace, until Dushasana’s son strikes you down. You were sixteen. When Arjuna hears, that night, he makes a vow.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m22",
+   "act": "mahabharata-act7",
+   "title": "Before the Sun Sets",
+   "genre": "Luck & Strategy",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "sunset",
+   "scene": "kurukshetra",
+   "intro": "Kill Jayadratha before sunset — or walk into the fire yourself.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "who": "Arjuna",
+     "char": "arjuna",
+     "label": "The vow",
+     "text": "“If I have not killed Jayadratha by tomorrow’s sunset, I will enter the fire.” The whole Kaurava army forms around one man to protect him.",
+     "choices": [
+      {
+       "t": "Ask Krishna to drive as he has never driven.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Spend the night in prayer to Shiva.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "dicetrack",
+     "cfg": {
+      "title": "One Day",
+      "rule": "Your chariot must cut through the whole army to reach Jayadratha. Satyaki and Bhima hold off Drona and Karna; when they break through, they join your charge.",
+      "turns": 8,
+      "mode": "main",
+      "mainBonus": true,
+      "unit": "Hour",
+      "goBtn": "Charge",
+      "tracks": [
+       {
+        "id": "A",
+        "n": "Arjuna’s chariot",
+        "lead": "Krishna driving",
+        "len": 36,
+        "main": true
+       },
+       {
+        "id": "S",
+        "n": "Satyaki",
+        "lead": "against Drona",
+        "len": 4
+       },
+       {
+        "id": "B",
+        "n": "Bhima",
+        "lead": "against Karna",
+        "len": 4
+       },
+       {
+        "id": "D",
+        "n": "Dhrishtadyumna",
+        "lead": "against Kripa",
+        "len": 4
+       }
+      ],
+      "labels": {
+       "main": "To Jayadratha",
+       "side": "Holding them off",
+       "done": "Broken through"
+      },
+      "gift": 2,
+      "giftText": "{n} breaks through and rides to your side (+2).",
+      "boost": [
+       {
+        "relic": "banner",
+        "rerolls": 1
+       }
+      ],
+      "mid": {
+       "at": 14,
+       "gain": 4,
+       "text": "Your horses are exhausted. You shoot an arrow into the earth and a lake appears; Krishna unyokes and waters them in the middle of the battle, under a roof of your arrows."
+      },
+      "win": "You see Jayadratha at last — but the sun is touching the horizon.",
+      "lose": "The day burns away. Krishna says: “Again — the sun has not set yet.”"
+     },
+     "win": "b",
+     "mission": "m22:main"
+    },
+    "b": {
+     "text": "Krishna raises his discus and hides the sun. The Kaurava army cheers — sunset! Jayadratha steps out from behind his guards to watch you burn. Krishna lowers the discus. The sun is still up. “Now.”",
+     "next": "c"
+    },
+    "c": {
+     "who": "Krishna",
+     "char": "krishna",
+     "label": "The head",
+     "text": "“His father granted that whoever makes Jayadratha’s head fall to the ground will have his own head shatter. His father is praying in the forest, right now.”",
+     "choices": [
+      {
+       "t": "Shoot the head so it flies into his father’s lap.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Ask Krishna what to do.",
+       "to": "d"
+      }
+     ]
+    },
+    "d": {
+     "text": "Your arrow carries the head for miles and drops it into old Vriddhakshatra’s lap. He starts up, and it falls to the ground — and his own head bursts. The sun sets.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m23",
+   "act": "mahabharata-act7",
+   "title": "Ashwatthama Is Dead",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Krishna",
+    "chars": [
+     "krishna"
+    ]
+   },
+   "key": "halftruth",
+   "scene": "kurunight",
+   "intro": "A battle that does not stop at night. A teacher who cannot be beaten. A man who has never lied.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "The fighting goes on into the night. Bhima’s son Ghatotkacha, strongest in darkness, rains destruction on the Kauravas. Desperate, Karna uses the one weapon he was saving for Arjuna — Indra’s Vasavi Shakti, given in exchange for his armour. Ghatotkacha dies, and as he falls he grows enormous, crushing an akshauhini.",
+     "next": "a2"
+    },
+    "a2": {
+     "label": "Krishna’s joy",
+     "text": "The Pandavas weep. You — Krishna — dance in the chariot.",
+     "choices": [
+      {
+       "t": "“Arjuna is safe now. That weapon was meant for him.”",
+       "to": "b",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Weep with them, then explain.",
+       "to": "b",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b": {
+     "text": "Drona is unstoppable, killing with brahmastras even ordinary soldiers. You know only one thing will stop him: if he believes his son Ashwatthama is dead. Bhima kills an elephant named Ashwatthama, and shouts it. Drona does not believe him. “Only Yudhishthira never lies. I will ask him.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "The One Lie",
+      "rule": "Yudhishthira has never spoken a falsehood. Find the words that will move him to say it.",
+      "target": "Yudhishthira",
+      "meters": [
+       "His refusal",
+       "His torment"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 35
+      },
+      "turns": 7,
+      "tells": {
+       "horror": [
+        "“I have never lied. Not once, not in my whole life.”",
+        "He grips the chariot rail until his knuckles whiten.",
+        "“You ask me to kill my teacher with a lie?”"
+       ],
+       "fear": [
+        "“My dharma is the only armour I have.”",
+        "“What will I be, afterwards?”",
+        "His eyes go to the sky as if expecting a curse."
+       ],
+       "grief": [
+        "He watches Drona cut down another line of Panchalas.",
+        "“Abhimanyu was sixteen.”",
+        "“How many more?”"
+       ],
+       "duty": [
+        "“A king’s first duty is to protect his people.”",
+        "He looks at the army breaking under Drona’s weapons.",
+        "“Tell me what is right, Krishna.”"
+       ]
+      },
+      "moodNames": {
+       "horror": "Horror",
+       "fear": "Fear",
+       "grief": "Grief",
+       "duty": "Duty"
+      },
+      "approaches": [
+       {
+        "id": "lives",
+        "n": "Count the lives Drona will take before dusk",
+        "s": "Consequence"
+       },
+       {
+        "id": "drona",
+        "n": "Remind him how Drona fought Abhimanyu",
+        "s": "Justice"
+       },
+       {
+        "id": "truth",
+        "n": "“The elephant is dead. Say that, and it is true.”",
+        "s": "The letter of truth"
+       },
+       {
+        "id": "sin",
+        "n": "“If there is sin, let it fall on me.”",
+        "s": "Grace"
+       }
+      ],
+      "eff": {
+       "horror": {
+        "truth": 2,
+        "sin": 1,
+        "lives": 1,
+        "drona": 0
+       },
+       "fear": {
+        "sin": 2,
+        "truth": 1,
+        "lives": 1,
+        "drona": 0
+       },
+       "grief": {
+        "drona": 2,
+        "lives": 1,
+        "sin": 1,
+        "truth": 0
+       },
+       "duty": {
+        "lives": 2,
+        "drona": 1,
+        "truth": 1,
+        "sin": 0
+       }
+      },
+      "winText": "Yudhishthira closes his eyes. “I will say it.”",
+      "loseText": "He will not. Drona’s weapons keep falling. Try again.",
+      "breakText": "Yudhishthira turns his chariot away. You catch the reins."
+     },
+     "win": "c",
+     "mission": "m23:main"
+    },
+    "c": {
+     "label": "The half-truth",
+     "text": "Drona calls across the field: “Yudhishthira! Is my son dead?”",
+     "timed": 10,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“Ashwatthama is dead” — and softly — “the elephant.” Krishna blows his conch over the last words.",
+       "to": "d"
+      },
+      {
+       "t": "Say all of it, loudly — and let Krishna’s conch decide.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "Drona hears only the first words. He lays down his weapons and sits in meditation on his chariot floor. Dhrishtadyumna — born from the fire to do this — leaps up and beheads him. And Yudhishthira’s chariot, which always rode a finger’s width above the earth, sinks down and touches the ground.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m24",
+   "act": "mahabharata-act8",
+   "title": "Karna",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "wheel",
+   "scene": "kurukshetra",
+   "intro": "The two greatest archers alive, born of the same mother — and only one of them knows it.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Karna is commander now. Shalya drives his chariot and mocks him at every turn. Karna has carried three curses all his life: his guru Parashurama, learning he was not a brahmin, cursed him to forget his mantras at the moment he needed them most; a brahmin whose cow he killed by accident cursed his chariot wheel to sink; and Indra took his armour.",
+     "next": "b"
+    },
+    "b": {
+     "label": "Dushasana",
+     "text": "Before the duel, Bhima meets Dushasana — the one who dragged Draupadi by her hair — and keeps his vow. The whole field goes silent.",
+     "choices": [
+      {
+       "t": "Look away.",
+       "to": "g"
+      },
+      {
+       "t": "Send word to Draupadi.",
+       "to": "g",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "attacks": [
+       {
+        "n": "Agneyastra",
+        "d": "A rain of fire pours from the sky.",
+        "c": "varuna"
+       },
+       {
+        "n": "Nagastra",
+        "d": "Arrows become a thousand serpents.",
+        "c": "garuda"
+       },
+       {
+        "n": "Tamasastra",
+        "d": "Darkness swallows the battlefield.",
+        "c": "surya"
+       },
+       {
+        "n": "Vayavyastra",
+        "d": "A gale tears at your chariot.",
+        "c": "parvata"
+       }
+      ],
+      "counters": [
+       {
+        "id": "varuna",
+        "n": "Varunastra",
+        "d": "Water"
+       },
+       {
+        "id": "garuda",
+        "n": "Garudastra",
+        "d": "The eagle"
+       },
+       {
+        "id": "surya",
+        "n": "Suryastra",
+        "d": "The sun"
+       },
+       {
+        "id": "parvata",
+        "n": "Parvatastra",
+        "d": "The mountain"
+       }
+      ],
+      "title": "Arjuna and Karna",
+      "rule": "Karna answers every weapon you know with one of his own. Survive his.",
+      "need": 7,
+      "armour": 3,
+      "time": 6,
+      "hits": [
+       "Karna laughs and nods: well struck.",
+       "Krishna presses the chariot down with his foot — Karna’s serpent-arrow takes only your crown.",
+       "The gods themselves are watching from the sky."
+      ],
+      "intro": "Karna’s banner, the elephant-rope, comes toward you through the dust.",
+      "startBtn": "Advance",
+      "boost": [
+       {
+        "relic": "banner",
+        "armour": 1
+       }
+      ],
+      "finale": {
+       "btn": "Decide",
+       "text": "Karna’s chariot wheel sinks into the earth. He leaps down to free it — and turns to you: “Wait. A warrior does not strike one who is unarmed.”"
+      },
+      "lose": "Karna’s arrows drive you back. Krishna wheels the chariot round. Again."
+     },
+     "win": "c",
+     "mission": "m24:main"
+    },
+    "c": {
+     "who": "Krishna",
+     "char": "krishna",
+     "label": "The wheel",
+     "text": "“Now he remembers dharma? Where was it when Draupadi was dragged into the hall? When six men killed Abhimanyu?” Karna tries the Brahmastra — and the mantra will not come. He has forgotten it.",
+     "timed": 12,
+     "def": 0,
+     "choices": [
+      {
+       "t": "Loose the Anjalika astra.",
+       "to": "d"
+      },
+      {
+       "t": "Wait until he frees the wheel.",
+       "to": "c2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 2
+        },
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c2": {
+     "text": "You lower the Gandiva. Karna stares at you, and nearly smiles. He heaves; the wheel will not move. The sun is setting. Krishna says, very quietly: “Arjuna. This is his own curse, not your cruelty.” At last, weeping, you loose the Anjalika.",
+     "next": "d",
+     "whatIf": true
+    },
+    "d": {
+     "text": "Karna falls. A light leaves his body and goes into the sun. That evening his mother Kunti is seen sitting alone on the battlefield, and no one understands why.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m25",
+   "act": "mahabharata-act9",
+   "title": "The Mace Duel",
+   "genre": "Astra Duel",
+   "pov": {
+    "label": "Bhima",
+    "chars": [
+     "bhima"
+    ]
+   },
+   "key": "mace",
+   "scene": "kurukshetra",
+   "intro": "Eighteen days. Eighteen akshauhinis gone. One Kaurava left, hiding at the bottom of a lake.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Shalya falls to Yudhishthira. Sahadeva kills Shakuni, who began it all with his dice. Duryodhana flees and hides beneath the waters of the Dvaipayana lake by magic. You find him and taunt him out.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Yudhishthira",
+     "char": "yudhishthira",
+     "label": "A rash offer",
+     "text": "“Choose any one of us and any weapon. If you win, keep the kingdom.” Krishna groans. Duryodhana could choose a twin and win. He chooses the mace — and you.",
+     "choices": [
+      {
+       "t": "Step forward, grinning.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Remember the dice hall, and say nothing.",
+       "to": "b2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "b2": {
+     "text": "Before the war, Gandhari unbound her eyes once and looked at her son, naked, to make his body adamantine. Krishna teased him into covering his loins with a cloth. His thighs alone are mortal. Balarama, your teacher and his, arrives just in time to watch.",
+     "next": "g"
+    },
+    "g": {
+     "game": "astra",
+     "cfg": {
+      "title": "Mace Against Mace",
+      "rule": "Duryodhana is the better technician. Read each blow and answer it.",
+      "need": 8,
+      "armour": 3,
+      "time": 6,
+      "armourName": "Stamina",
+      "hits": [
+       "Your maces meet with a sound like thunder.",
+       "Sparks fly.",
+       "Balarama shouts in admiration."
+      ],
+      "intro": "Two maces. One lake. Everyone is watching.",
+      "startBtn": "Raise your mace",
+      "boost": [
+       {
+        "relic": "nagaloka",
+        "armour": 1
+       }
+      ],
+      "attacks": [
+       {
+        "n": "Overhead blow",
+        "d": "His mace comes down like a falling mountain.",
+        "c": "side"
+       },
+       {
+        "n": "Sweeping strike",
+        "d": "A low sweep at your legs.",
+        "c": "leap"
+       },
+       {
+        "n": "Straight thrust",
+        "d": "A thrust at your chest.",
+        "c": "parry"
+       },
+       {
+        "n": "Feint and spin",
+        "d": "He fakes left and whirls.",
+        "c": "hold"
+       }
+      ],
+      "counters": [
+       {
+        "id": "side",
+        "n": "Sidestep",
+        "d": "Let it pass"
+       },
+       {
+        "id": "leap",
+        "n": "Leap",
+        "d": "Over the sweep"
+       },
+       {
+        "id": "parry",
+        "n": "Parry",
+        "d": "Mace on mace"
+       },
+       {
+        "id": "hold",
+        "n": "Hold steady",
+        "d": "Do not bite"
+       }
+      ],
+      "finale": {
+       "btn": "Strike the thigh",
+       "text": "Across the field, Arjuna slaps his own thigh, looking at you. You remember your vow in the dice hall."
+      },
+      "lose": "Duryodhana’s mace knocks you to your knees. Rise again."
+     },
+     "win": "c",
+     "mission": "m25:main"
+    },
+    "c": {
+     "who": "Balarama",
+     "char": "balarama",
+     "label": "Below the waist",
+     "text": "Duryodhana falls, his thigh shattered. Balarama raises his plough in fury: “A blow below the navel is forbidden!” Krishna holds him back.",
+     "choices": [
+      {
+       "t": "“I kept my vow.”",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Kneel before your teacher in shame.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "who": "Duryodhana",
+     "char": "duryodhana",
+     "text": "Dying, Duryodhana speaks: “I lived as a king, ruled as a king, and die as a king. Every one of you won by tricks.” Flowers fall from the sky — on him. Krishna answers: “Every trick was an answer to one of yours.”",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m26",
+   "act": "mahabharata-act10",
+   "title": "The Night Raid",
+   "genre": "Memory & Mantra",
+   "pov": {
+    "label": "Arjuna",
+    "chars": [
+     "arjuna"
+    ]
+   },
+   "key": "gem",
+   "scene": "kurunight",
+   "intro": "The war is won. That night, the war is lost again.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "That night, Drona’s son Ashwatthama watches an owl slaughter sleeping crows. He creeps into the Pandava camp. With Kritavarma and Kripa guarding the gates, he kills Dhrishtadyumna in his sleep, Shikhandi, and all five sons of Draupadi. You and your brothers are away with Krishna. You are alive only because of it.",
+     "next": "b"
+    },
+    "b": {
+     "who": "Draupadi",
+     "char": "draupadi",
+     "label": "Draupadi",
+     "text": "Draupadi has lost her father, her brothers, and all five of her children. “I will fast until I die, unless Ashwatthama pays.”",
+     "choices": [
+      {
+       "t": "“We will bring him to you.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "Hold her, and say nothing.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 2
+        }
+       ]
+      }
+     ]
+    },
+    "c": {
+     "text": "You find Ashwatthama by the Ganga with Vyasa. Cornered, he looses the Brahmashira at you — a weapon that can end the world. You answer with your own. Two suns blaze on the riverbank. Narada and Vyasa stand between them: “Withdraw them — both of you!”",
+     "next": "g"
+    },
+    "g": {
+     "game": "simon",
+     "cfg": {
+      "title": "Calling the Weapon Back",
+      "rule": "Only a pure mind can recall a Brahmastra. Hold the mantra of withdrawal perfectly.",
+      "tokens": [
+       "ॐ",
+       "ब्र",
+       "ह्म",
+       "शि",
+       "रः",
+       "शा"
+      ],
+      "len": 6
+     },
+     "win": "d",
+     "mission": "m26:main"
+    },
+    "d": {
+     "text": "Your weapon returns to you. Ashwatthama cannot recall his. He turns it instead toward the wombs of the Pandava women — toward Uttarā, carrying Abhimanyu’s child. Krishna promises the child will live, and curses Ashwatthama to wander the earth for three thousand years, alone, his wounds never healing.",
+     "next": "e"
+    },
+    "e": {
+     "who": "Draupadi",
+     "char": "draupadi",
+     "label": "The gem",
+     "text": "Ashwatthama is brought before Draupadi. He wears a gem on his forehead that protects him from hunger, weapons and fear. Bhima’s mace is raised.",
+     "choices": [
+      {
+       "t": "As Draupadi: “Spare him. He is our guru’s son. Take only the gem.”",
+       "to": "f",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 2
+        },
+        {
+         "op": "stat",
+         "id": "draupadi",
+         "add": 1
+        }
+       ]
+      },
+      {
+       "t": "As Draupadi: “Kill him.”",
+       "to": "f2"
+      }
+     ]
+    },
+    "f": {
+     "text": "Bhima cuts the gem from his forehead and gives it to you. Ashwatthama goes into the forest bleeding. Draupadi fastens the gem in Yudhishthira’s crown and finally eats.",
+     "next": "end"
+    },
+    "f2": {
+     "text": "Arjuna steps between Bhima and Ashwatthama. “Not a brahmin. Not our guru’s son.” In the end the gem is cut from his forehead and he is driven into the forest, bleeding. Draupadi looks at you a long time before she eats.",
+     "next": "end",
+     "whatIf": true
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m27",
+   "act": "mahabharata-act11",
+   "title": "The Women’s Lament",
+   "genre": "Psychological Strategy",
+   "pov": {
+    "label": "Krishna, then Yudhishthira",
+    "chars": [
+     "krishna",
+     "yudhishthira"
+    ]
+   },
+   "key": "tarpana",
+   "scene": "kurukshetra",
+   "intro": "The battlefield belongs to the widows now. A mother who lost a hundred sons is coming.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Dhritarashtra embraces Bhima — but Krishna slips an iron statue into his arms instead, and the blind king crushes it to powder. Then Gandhari, blindfolded, walks onto the field of Kurukshetra with the widows. Her anger could burn the Pandavas to ash. Now you are Krishna, and you go to meet her.",
+     "next": "g"
+    },
+    "g": {
+     "game": "persuade",
+     "cfg": {
+      "title": "Gandhari",
+      "rule": "A mother who has lost a hundred sons. Turn her curse away from the Pandavas.",
+      "target": "Gandhari",
+      "meters": [
+       "Her fury at the Pandavas",
+       "Her grief overwhelming her"
+      ],
+      "start": {
+       "resolve": 100,
+       "anguish": 45
+      },
+      "turns": 7,
+      "tells": {
+       "rage": [
+        "A glance from under her blindfold at Yudhishthira’s feet — and his toenail turns black.",
+        "“Which of you killed my Duryodhana with a trick?”",
+        "Her voice could split stone."
+       ],
+       "bitterness": [
+        "“Not one. You could not leave me one son.”",
+        "“You, Krishna — you could have stopped all of it.”",
+        "“A hundred sons. A hundred.”"
+       ],
+       "grief": [
+        "She kneels by Duryodhana and touches his face.",
+        "She finds Dushasana and does not know what to say.",
+        "She weeps for Karna too, though no one told her why."
+       ],
+       "love": [
+        "She lets Kunti hold her hand.",
+        "“I told him. I told him to make peace.”",
+        "She asks after Uttarā’s unborn child."
+       ]
+      },
+      "moodNames": {
+       "rage": "Rage",
+       "bitterness": "Bitterness",
+       "grief": "Grief",
+       "love": "Love"
+      },
+      "approaches": [
+       {
+        "id": "truth",
+        "n": "Remind her of what Duryodhana did",
+        "s": "Truth"
+       },
+       {
+        "id": "share",
+        "n": "Kneel and grieve with her",
+        "s": "Compassion"
+       },
+       {
+        "id": "blame",
+        "n": "“If you must curse someone, curse me.”",
+        "s": "Sacrifice"
+       },
+       {
+        "id": "dharma",
+        "n": "“You yourself said: where there is dharma, there is victory.”",
+        "s": "Her own words"
+       }
+      ],
+      "eff": {
+       "rage": {
+        "blame": 2,
+        "share": 1,
+        "dharma": 1,
+        "truth": 0
+       },
+       "bitterness": {
+        "blame": 2,
+        "dharma": 1,
+        "share": 1,
+        "truth": 0
+       },
+       "grief": {
+        "share": 2,
+        "blame": 1,
+        "dharma": 1,
+        "truth": 0
+       },
+       "love": {
+        "dharma": 2,
+        "share": 1,
+        "truth": 1,
+        "blame": 0
+       }
+      },
+      "winText": "Gandhari turns from the Pandavas to you. “Then you, Krishna. In thirty-six years your own Yadavas will destroy each other, and you will die alone in a forest.” You fold your hands. “I know, Mother. I accept.”",
+      "loseText": "She has not yet turned. Stay with her.",
+      "breakText": "Gandhari collapses into the widows’ arms. Wait, and begin again."
+     },
+     "win": "b",
+     "mission": "m27:main"
+    },
+    "b": {
+     "who": "Kunti",
+     "char": "kunti",
+     "label": "The secret",
+     "text": "At the river, while you offer water to the dead, Kunti speaks at last. “Offer water for Karna too. He was my eldest son. Your brother.” Now you are Yudhishthira.",
+     "choices": [
+      {
+       "t": "“From today, may no woman be able to keep a secret.”",
+       "to": "c"
+      },
+      {
+       "t": "Embrace your mother, and say nothing.",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "karna",
+         "add": 2
+        },
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "c": {
+     "text": "You offer water to Karna with your own hands. You had played dice against your own brother’s friend; insulted him; killed him. You had wanted, all your life, an elder brother to obey. He was right there.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m28",
+   "act": "mahabharata-act12",
+   "title": "The Bed of Arrows",
+   "genre": "Competitive Puzzle",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "shanti",
+   "scene": "kurukshetra",
+   "intro": "You want to give it all up and go to the forest. Bhishma, dying on his arrows, has one more thing to teach.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "You do not want the throne. You want to renounce everything. Your brothers, Draupadi, Vyasa and Krishna all argue with you. At last Krishna says: “Go to Bhishma. When he dies, all knowledge of kingship dies with him.”",
+     "next": "g"
+    },
+    "g": {
+     "game": "riddles",
+     "cfg": {
+      "title": "The Teachings of Bhishma",
+      "rule": "For fifty-eight days Bhishma teaches from his bed of arrows. Show him you have understood.",
+      "lives": 2,
+      "unit": "Teaching",
+      "qs": [
+       {
+        "who": "Bhishma",
+        "q": "What is a king’s first duty?",
+        "a": [
+         "To protect his people",
+         "To expand his kingdom",
+         "To perform sacrifices"
+        ],
+        "k": 0,
+        "why": "Protection of the people is the root of rajadharma."
+       },
+       {
+        "who": "Bhishma",
+        "q": "How should a king take taxes?",
+        "a": [
+         "As a bee takes honey, without harming the flower",
+         "As much as the treasury needs",
+         "Only in times of war"
+        ],
+        "k": 0,
+        "why": "Take as the bee does, leaving the flower whole."
+       },
+       {
+        "who": "Bhishma",
+        "q": "When is a king allowed to set aside ordinary rules?",
+        "a": [
+         "In real calamity, to preserve life — and then return to them",
+         "Whenever it profits the kingdom",
+         "Never, under any circumstance"
+        ],
+        "k": 0,
+        "why": "Apad-dharma: rules for emergencies, and only for emergencies."
+       },
+       {
+        "who": "Bhishma",
+        "q": "Whom should a king trust as a minister?",
+        "a": [
+         "One who tells him unpleasant truths",
+         "One who always agrees",
+         "One from his own family"
+        ],
+        "k": 0,
+        "why": "A counsellor who only pleases is an enemy in friendly clothes."
+       },
+       {
+        "who": "Bhishma",
+        "q": "What is the greatest dharma?",
+        "a": [
+         "Non-harm, joined with truth and kindness",
+         "Victory in battle",
+         "Strict ritual"
+        ],
+        "k": 0,
+        "why": "Ahimsa, truth and compassion — the dharma over all dharmas."
+       },
+       {
+        "who": "Bhishma",
+        "q": "Who is a king’s real wealth?",
+        "a": [
+         "His contented people",
+         "His treasury",
+         "His army"
+        ],
+        "k": 0,
+        "why": "A kingdom of unhappy people is a granary full of fire."
+       }
+      ],
+      "okText": "Bhishma smiles. “Now you are ready.”",
+      "failText": "Bhishma closes his eyes. “Again, child. I still have time.”"
+     },
+     "win": "b",
+     "mission": "m28:main"
+    },
+    "b": {
+     "text": "When the sun turns north, Bhishma chants the thousand names of Vishnu, gazing at Krishna. Then he wills the arrows out of his body one by one, and leaves it. You go to Hastinapura to be crowned.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m29",
+   "act": "mahabharata-act13",
+   "title": "The Reign of Yudhishthira",
+   "genre": "Empire Building",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "horse",
+   "scene": "hastinapura",
+   "intro": "Thirty-six years on the throne of a kingdom made of widows. Then the old leave, one by one.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "Uttarā’s son is born dead — and Krishna, touching him, brings him to life. You name him Parikshit, “the tested one”. Then you sit on the throne of Hastinapura, and begin.",
+     "next": "g"
+    },
+    "g": {
+     "game": "kingdom",
+     "cfg": {
+      "title": "Rebuilding the Kurus",
+      "rule": "A kingdom emptied by war. Rebuild it. Spend gold on works, set a fair tax, and answer each year’s petitions.",
+      "years": 12,
+      "goal": 55,
+      "start": {
+       "pop": 8,
+       "pros": 25,
+       "happy": 40
+      },
+      "builds": [
+       {
+        "id": "field",
+        "n": "Fields & canals",
+        "c": 6,
+        "d": "+4 grain a year",
+        "y": {
+         "grain": 4
+        }
+       },
+       {
+        "id": "market",
+        "n": "Market",
+        "c": 10,
+        "d": "+3 gold, +1 prosperity a year",
+        "y": {
+         "gold": 3,
+         "pros": 1
+        }
+       },
+       {
+        "id": "school",
+        "n": "School of the Vedas",
+        "c": 10,
+        "d": "+1 dharma, +1 prosperity a year",
+        "y": {
+         "dharma": 1,
+         "pros": 1
+        }
+       },
+       {
+        "id": "temple",
+        "n": "Temple",
+        "c": 12,
+        "d": "+2 dharma, +1 happiness a year",
+        "y": {
+         "dharma": 2,
+         "happy": 1
+        }
+       },
+       {
+        "id": "widows",
+        "n": "Homes for the widows",
+        "c": 8,
+        "d": "+2 happiness a year",
+        "y": {
+         "happy": 2
+        }
+       },
+       {
+        "id": "granary",
+        "n": "Granary & wells",
+        "c": 8,
+        "d": "Protects against drought",
+        "y": {}
+       },
+       {
+        "id": "camp",
+        "n": "Border garrison",
+        "c": 9,
+        "d": "Protects against raids",
+        "y": {}
+       }
+      ],
+      "own": {
+       "field": 1
+      },
+      "events": [
+       {
+        "t": "Drought in the north.",
+        "ifOwn": "granary",
+        "okA": [
+         {
+          "n": "The granaries hold.",
+          "fx": {
+           "happy": 3
+          }
+         }
+        ],
+        "a": [
+         {
+          "n": "Open the treasury (−8 gold)",
+          "fx": {
+           "gold": -8,
+           "happy": 2
+          }
+         },
+         {
+          "n": "Ration",
+          "fx": {
+           "happy": -10,
+           "pros": -4
+          }
+         }
+        ]
+       },
+       {
+        "t": "Bandits prey on roads emptied of soldiers.",
+        "ifOwn": "camp",
+        "okA": [
+         {
+          "n": "The garrison clears them.",
+          "fx": {
+           "pros": 2
+          }
+         }
+        ],
+        "a": [
+         {
+          "n": "Send Nakula and Sahadeva",
+          "fx": {
+           "pros": -3,
+           "happy": 2
+          }
+         },
+         {
+          "n": "Ignore it",
+          "fx": {
+           "happy": -6
+          }
+         }
+        ]
+       },
+       {
+        "t": "A Kaurava widow asks for her husband’s lands.",
+        "a": [
+         {
+          "n": "Grant them, fully",
+          "fx": {
+           "dharma": 6,
+           "gold": -3
+          }
+         },
+         {
+          "n": "They belong to the crown now",
+          "fx": {
+           "dharma": -5,
+           "gold": 3
+          }
+         }
+        ]
+       },
+       {
+        "t": "Dhritarashtra and Gandhari ask to retire to the forest, with Kunti and Vidura.",
+        "a": [
+         {
+          "n": "Let them go with honour",
+          "fx": {
+           "dharma": 4,
+           "happy": -2
+          }
+         },
+         {
+          "n": "Beg them to stay",
+          "fx": {
+           "happy": 2
+          }
+         }
+        ]
+       },
+       {
+        "t": "Vyasa urges you to perform the Ashwamedha, to cleanse the kingdom of the war.",
+        "a": [
+         {
+          "n": "Send the horse out with Arjuna (−6 gold)",
+          "fx": {
+           "gold": -6,
+           "pros": 8,
+           "dharma": 3
+          }
+         },
+         {
+          "n": "The people need bread first",
+          "fx": {
+           "happy": 4
+          }
+         }
+        ]
+       },
+       {
+        "t": "Bhima, bored, terrorises the cooks.",
+        "a": [
+         {
+          "n": "Make him minister of kitchens",
+          "fx": {
+           "happy": 4
+          }
+         },
+         {
+          "n": "Send him on patrol",
+          "fx": {
+           "pros": 2
+          }
+         }
+        ]
+       }
+      ],
+      "pass": "Hastinapura is whole again. Children play in streets where widows once walked.",
+      "good": "The kingdom stands — scarred, but standing.",
+      "fail": "The kingdom is still broken. Begin the reign again."
+     },
+     "win": "b",
+     "mission": "m29:main"
+    },
+    "b": {
+     "text": "On the Ashwamedha, Arjuna is killed in battle by his own son Babhruvahana of Manipura, who did not know him — and revived by the Naga princess Ulupi with a serpent-jewel. In the forest, Dhritarashtra, Gandhari and Kunti walk calmly into a forest fire. Vidura dies standing against a tree, and his spirit enters you.",
+     "next": "c"
+    },
+    "c": {
+     "label": "Thirty-six years",
+     "text": "Thirty-six years after the war, as Gandhari foretold, the Yadavas of Dwaraka destroy one another with iron-hard reeds. Balarama leaves his body by the sea. Krishna sits under a tree, and a hunter named Jara, mistaking his foot for a deer, shoots him.",
+     "choices": [
+      {
+       "t": "As Arjuna: race to Dwaraka.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "krishna",
+         "add": 2
+        }
+       ]
+      },
+      {
+       "t": "As Yudhishthira: understand that the age is over.",
+       "to": "d",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "d": {
+     "text": "Arjuna leads the Yadava women out of Dwaraka as the sea swallows the city. Robbers attack the column — and he cannot lift the Gandiva. The astras do not come. When Krishna left, all of it left with him.",
+     "next": "end"
+    },
+    "end": {
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "m30",
+   "act": "mahabharata-act14",
+   "title": "The Great Journey",
+   "genre": "Survival",
+   "pov": {
+    "label": "Yudhishthira",
+    "chars": [
+     "yudhishthira"
+    ]
+   },
+   "key": "svarga",
+   "scene": "himalaya",
+   "intro": "Five brothers, one wife, and a dog, walking north into the snow. Only one will reach the top.",
+   "start": "a",
+   "stages": {
+    "a": {
+     "text": "You crown Parikshit and lay down every possession. You, your brothers and Draupadi set out north toward Mount Meru, in bark, as you once went to the forest. A dog follows you from Hastinapura and will not be sent away.",
+     "next": "g"
+    },
+    "g": {
+     "game": "survival",
+     "cfg": {
+      "title": "The Climb",
+      "rule": "Each day Yudhishthira and Bhima take one task. The mountain takes warmth and strength every night. One by one, the others will fall — keep walking.",
+      "days": 10,
+      "unit": "Day",
+      "actors": [
+       "Yudhishthira",
+       "Bhima"
+      ],
+      "life": "resolve",
+      "spirit": "warmth",
+      "spiritMsg": "The cold cuts to the bone.",
+      "endBtn": "Night on the ice",
+      "res": [
+       {
+        "k": "warmth",
+        "n": "Warmth",
+        "start": 6
+       },
+       {
+        "k": "strength",
+        "n": "Strength",
+        "start": 6
+       },
+       {
+        "k": "resolve",
+        "n": "Resolve",
+        "start": 12,
+        "max": 16
+       },
+       {
+        "k": "detach",
+        "n": "Detachment",
+        "start": 3
+       }
+      ],
+      "drain": {
+       "warmth": 1,
+       "strength": 1
+      },
+      "starve": {
+       "strength": "Your legs give way in the snow."
+      },
+      "acts": [
+       {
+        "id": "fire",
+        "n": "Make a fire from scrub",
+        "d": "+3 warmth",
+        "fx": {
+         "warmth": 3
+        }
+       },
+       {
+        "id": "rest",
+        "n": "Rest in a cave",
+        "d": "+3 strength",
+        "fx": {
+         "strength": 3
+        }
+       },
+       {
+        "id": "walk",
+        "n": "Walk on, fixed on the summit",
+        "d": "+2 detachment",
+        "fx": {
+         "detach": 2
+        }
+       },
+       {
+        "id": "carry",
+        "n": "Carry a fallen one a while",
+        "d": "+2 resolve, −1 strength",
+        "fx": {
+         "resolve": 2,
+         "strength": -1
+        }
+       },
+       {
+        "id": "dog",
+        "n": "Share your food with the dog",
+        "d": "+1 resolve, +1 detachment",
+        "fx": {
+         "resolve": 1,
+         "detach": 1
+        }
+       }
+      ],
+      "events": [
+       {
+        "t": "A blizzard.",
+        "fx": {
+         "warmth": -2,
+         "resolve": -1
+        }
+       },
+       {
+        "t": "Clear sky over the snow peaks.",
+        "fx": {
+         "resolve": 1
+        }
+       },
+       {
+        "t": "The dog finds a hidden spring.",
+        "fx": {
+         "strength": 2
+        }
+       },
+       {
+        "t": "A frozen night.",
+        "fx": {
+         "warmth": -1
+        }
+       }
+      ],
+      "fixed": {
+       "3": {
+        "t": "Draupadi falls. Bhima asks why. “She loved Arjuna more than the rest of us.” You do not look back.",
+        "fx": {
+         "resolve": -3,
+         "detach": 2
+        }
+       },
+       "5": {
+        "t": "Sahadeva falls — he was proud that no one was wiser than he.",
+        "fx": {
+         "resolve": -2,
+         "detach": 1
+        }
+       },
+       "6": {
+        "t": "Nakula falls — he was proud of his beauty.",
+        "fx": {
+         "resolve": -2,
+         "detach": 1
+        }
+       },
+       "8": {
+        "t": "Arjuna falls — he swore to destroy every enemy in a single day, and scorned other archers.",
+        "fx": {
+         "resolve": -3,
+         "detach": 2
+        }
+       },
+       "9": {
+        "t": "Bhima falls. “Why me, brother?” “You ate too much, and boasted of your strength.” Now you walk alone, with the dog.",
+        "fx": {
+         "resolve": -2,
+         "detach": 2
+        }
+       }
+      },
+      "boost": [
+       {
+        "relic": "saugandhika",
+        "res": {
+         "resolve": 2,
+         "warmth": 2
+        }
+       }
+      ],
+      "win": "On the tenth day you stand on the summit. Indra’s chariot descends in a blaze of light.",
+      "lose": "The mountain defeats you. You wake in a shepherd’s hut, far below. Climb again."
+     },
+     "win": "b",
+     "mission": "m30:main"
+    },
+    "b": {
+     "who": "Indra",
+     "label": "The dog",
+     "text": "“Come, Yudhishthira — in your own body, to heaven. But there is no place in heaven for dogs. Leave it.”",
+     "timed": 15,
+     "def": 0,
+     "choices": [
+      {
+       "t": "“This dog has been faithful to me. I will not abandon one who is devoted to me — not for heaven.”",
+       "to": "c",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 3
+        }
+       ]
+      },
+      {
+       "t": "Kneel and say goodbye to the dog, and step into the chariot.",
+       "to": "x1"
+      }
+     ]
+    },
+    "x1": {
+     "who": "Dharma",
+     "text": "The dog becomes Dharma himself, your father. “You passed every test of your life but this one, my son. Go up, then.” The chariot rises. You are alone at the gate of heaven, and it is very quiet.",
+     "next": "end2",
+     "whatIf": true
+    },
+    "c": {
+     "who": "Dharma",
+     "text": "The dog becomes Dharma, your father, shining with pride. “Once more you chose fairness over your own gain.” You ride up in Indra’s chariot. In heaven you find — Duryodhana, enthroned in glory. Your brothers, Draupadi and Karna are nowhere.",
+     "next": "d"
+    },
+    "d": {
+     "label": "Heaven",
+     "text": "A messenger leads you down a stinking dark road to a place of torment. You hear voices: “Stay, Yudhishthira! While you are here, our pain stops.” Karna’s voice. Bhima’s. Arjuna’s. Draupadi’s.",
+     "choices": [
+      {
+       "t": "“Go back to the gods. I will stay here with my brothers.”",
+       "to": "e1",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "brothers",
+         "add": 3
+        }
+       ]
+      },
+      {
+       "t": "Return to heaven — and go first to Duryodhana, and embrace him.",
+       "to": "e2",
+       "effects": [
+        {
+         "op": "stat",
+         "id": "dharma",
+         "add": 1
+        }
+       ]
+      }
+     ]
+    },
+    "e1": {
+     "text": "The darkness vanishes. It was illusion — a last test, Indra says, for the half-truth at Drona’s death. You bathe in the heavenly Ganga, leave your human body, and find your brothers, Draupadi and Karna shining among the gods. Karna smiles at you as an elder brother should.",
+     "next": "end1"
+    },
+    "e2": {
+     "text": "You walk up to Duryodhana and take him in your arms. He stiffens, then laughs. “Cousin. Even here.” The torment-road vanishes behind you — it was illusion. Your brothers and Draupadi and Karna are already there, and for the first time all of them, all hundred and six, sit in one hall.",
+     "next": "end3",
+     "whatIf": true
+    },
+    "end1": {
+     "end": true,
+     "ending": "dharma"
+    },
+    "end2": {
+     "end": true,
+     "ending": "alone"
+    },
+    "end3": {
+     "end": true,
+     "ending": "forgive"
+    }
+   }
+  }
+ ]
+}
